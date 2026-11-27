@@ -1,0 +1,197 @@
+model,process,weights,calibration,KS,CvM,degenerate
+intercepts,F,indicator,gauss,0.439,0.417,false
+intercepts,F,c=1,gauss,0.439,0.417,false
+intercepts,F,c=2,gauss,0.439,0.417,false
+intercepts,F,c=10,gauss,0.439,0.417,false
+intercepts,F,c=100,gauss,0.439,0.417,false
+intercepts,F,c=1000,gauss,0.439,0.417,false
+intercepts,F,minp,gauss,0.439,0.417,false
+intercepts,O,indicator,gauss,0.001,0.001,false
+intercepts,O,c=1,gauss,0.006,0.01,false
+intercepts,O,c=2,gauss,0.002,0.001,false
+intercepts,O,c=10,gauss,0.001,0.002,false
+intercepts,O,c=100,gauss,0.001,0.001,false
+intercepts,O,c=1000,gauss,0.001,0.001,false
+intercepts,O,minp,gauss,0.003,0.003,false
+intercepts,O,indicator,exact,0.001,0.001,false
+intercepts,O,c=1,exact,0.005,0.011,false
+intercepts,O,c=2,exact,0.002,0.001,false
+intercepts,O,c=10,exact,0.001,0.002,false
+intercepts,O,c=100,exact,0.001,0.001,false
+intercepts,O,c=1000,exact,0.001,0.001,false
+intercepts,O,minp,exact,0.003,0.003,false
+intercepts,O_county,indicator,gauss,0.323,0.234,false
+intercepts,O_county,c=1,gauss,0.477,0.743,false
+intercepts,O_county,c=2,gauss,0.368,0.422,false
+intercepts,O_county,c=10,gauss,0.499,0.251,false
+intercepts,O_county,c=100,gauss,0.288,0.227,false
+intercepts,O_county,c=1000,gauss,0.32,0.242,false
+intercepts,O_county,minp,gauss,0.393,0.3,false
+intercepts,O_county,indicator,exact,0.321,0.235,false
+intercepts,O_county,c=1,exact,0.477,0.743,false
+intercepts,O_county,c=2,exact,0.368,0.422,false
+intercepts,O_county,c=10,exact,0.5,0.253,false
+intercepts,O_county,c=100,exact,0.291,0.227,false
+intercepts,O_county,c=1000,exact,0.318,0.241,false
+intercepts,O_county,minp,exact,0.398,0.298,false
+intercepts,O_state,indicator,gauss,0.001,0.009,false
+intercepts,O_state,c=1,gauss,0.015,0.021,false
+intercepts,O_state,c=2,gauss,0.016,0.018,false
+intercepts,O_state,c=10,gauss,0.011,0.021,false
+intercepts,O_state,c=100,gauss,0.001,0.009,false
+intercepts,O_state,c=1000,gauss,0.001,0.009,false
+intercepts,O_state,minp,gauss,0.002,0.018,false
+intercepts,O_state,indicator,exact,0.001,0.009,false
+intercepts,O_state,c=1,exact,0.017,0.021,false
+intercepts,O_state,c=2,exact,0.017,0.018,false
+intercepts,O_state,c=10,exact,0.011,0.021,false
+intercepts,O_state,c=100,exact,0.001,0.009,false
+intercepts,O_state,c=1000,exact,0.001,0.009,false
+intercepts,O_state,minp,exact,0.003,0.018,false
+state slope,F,indicator,gauss,0.408,0.38,false
+state slope,F,c=1,gauss,0.408,0.38,false
+state slope,F,c=2,gauss,0.408,0.38,false
+state slope,F,c=10,gauss,0.408,0.38,false
+state slope,F,c=100,gauss,0.408,0.38,false
+state slope,F,c=1000,gauss,0.408,0.38,false
+state slope,F,minp,gauss,0.408,0.38,false
+state slope,O,indicator,gauss,0.029,0.183,false
+state slope,O,c=1,gauss,0.241,0.237,false
+state slope,O,c=2,gauss,0.138,0.166,false
+state slope,O,c=10,gauss,0.034,0.133,false
+state slope,O,c=100,gauss,0.031,0.221,false
+state slope,O,c=1000,gauss,0.029,0.193,false
+state slope,O,minp,gauss,0.053,0.202,false
+state slope,O,indicator,exact,0.029,0.18,false
+state slope,O,c=1,exact,0.243,0.238,false
+state slope,O,c=2,exact,0.14,0.165,false
+state slope,O,c=10,exact,0.033,0.133,false
+state slope,O,c=100,exact,0.032,0.222,false
+state slope,O,c=1000,exact,0.029,0.193,false
+state slope,O,minp,exact,0.054,0.203,false
+state slope,O_county,indicator,gauss,0.086,0.079,false
+state slope,O_county,c=1,gauss,0.112,0.366,false
+state slope,O_county,c=2,gauss,0.072,0.137,false
+state slope,O_county,c=10,gauss,0.088,0.078,false
+state slope,O_county,c=100,gauss,0.075,0.082,false
+state slope,O_county,c=1000,gauss,0.084,0.083,false
+state slope,O_county,minp,gauss,0.106,0.115,false
+state slope,O_county,indicator,exact,0.086,0.08,false
+state slope,O_county,c=1,exact,0.109,0.369,false
+state slope,O_county,c=2,exact,0.072,0.136,false
+state slope,O_county,c=10,exact,0.087,0.077,false
+state slope,O_county,c=100,exact,0.08,0.082,false
+state slope,O_county,c=1000,exact,0.085,0.082,false
+state slope,O_county,minp,exact,0.105,0.114,false
+state slope,O_state,indicator,gauss,0.179,0.202,true
+state slope,O_state,c=1,gauss,0.125,0.332,true
+state slope,O_state,c=2,gauss,0.146,0.393,true
+state slope,O_state,c=10,gauss,0.009,0.01,true
+state slope,O_state,c=100,gauss,0.503,0.21,true
+state slope,O_state,c=1000,gauss,0.178,0.203,true
+state slope,O_state,minp,gauss,0.04,0.036,true
+state slope,O_state,indicator,exact,0.001,0.001,true
+state slope,O_state,c=1,exact,0.697,0.351,true
+state slope,O_state,c=2,exact,0.061,0.146,true
+state slope,O_state,c=10,exact,0.001,0.001,true
+state slope,O_state,c=100,exact,0.084,0.001,true
+state slope,O_state,c=1000,exact,0.001,0.001,true
+state slope,O_state,minp,exact,0.003,0.002,true
+county slope,F,indicator,gauss,0.705,0.678,false
+county slope,F,c=1,gauss,0.705,0.678,false
+county slope,F,c=2,gauss,0.705,0.678,false
+county slope,F,c=10,gauss,0.705,0.678,false
+county slope,F,c=100,gauss,0.705,0.678,false
+county slope,F,c=1000,gauss,0.705,0.678,false
+county slope,F,minp,gauss,0.705,0.678,false
+county slope,O,indicator,gauss,0.607,0.559,false
+county slope,O,c=1,gauss,0.554,0.553,false
+county slope,O,c=2,gauss,0.554,0.554,false
+county slope,O,c=10,gauss,0.576,0.555,false
+county slope,O,c=100,gauss,0.607,0.558,false
+county slope,O,c=1000,gauss,0.607,0.559,false
+county slope,O,minp,gauss,0.59,0.556,false
+county slope,O,indicator,exact,0.831,0.773,false
+county slope,O,c=1,exact,0.763,0.761,false
+county slope,O,c=2,exact,0.767,0.762,false
+county slope,O,c=10,exact,0.823,0.765,false
+county slope,O,c=100,exact,0.831,0.771,false
+county slope,O,c=1000,exact,0.831,0.773,false
+county slope,O,minp,exact,0.831,0.773,false
+county slope,O_county,indicator,gauss,0.597,0.564,false
+county slope,O_county,c=1,gauss,0.557,0.556,false
+county slope,O_county,c=2,gauss,0.563,0.558,false
+county slope,O_county,c=10,gauss,0.594,0.563,false
+county slope,O_county,c=100,gauss,0.597,0.566,false
+county slope,O_county,c=1000,gauss,0.597,0.564,false
+county slope,O_county,minp,gauss,0.587,0.56,false
+county slope,O_county,indicator,exact,0.886,0.789,false
+county slope,O_county,c=1,exact,0.77,0.762,false
+county slope,O_county,c=2,exact,0.792,0.765,false
+county slope,O_county,c=10,exact,0.881,0.781,false
+county slope,O_county,c=100,exact,0.886,0.789,false
+county slope,O_county,c=1000,exact,0.886,0.789,false
+county slope,O_county,minp,exact,0.838,0.779,false
+county slope,O_state,indicator,gauss,0.618,0.563,false
+county slope,O_state,c=1,gauss,0.554,0.553,false
+county slope,O_state,c=2,gauss,0.556,0.553,false
+county slope,O_state,c=10,gauss,0.6,0.559,false
+county slope,O_state,c=100,gauss,0.605,0.56,false
+county slope,O_state,c=1000,gauss,0.618,0.563,false
+county slope,O_state,minp,gauss,0.595,0.562,false
+county slope,O_state,indicator,exact,0.833,0.792,false
+county slope,O_state,c=1,exact,0.763,0.762,false
+county slope,O_state,c=2,exact,0.764,0.763,false
+county slope,O_state,c=10,exact,0.845,0.781,false
+county slope,O_state,c=100,exact,0.844,0.787,false
+county slope,O_state,c=1000,exact,0.833,0.792,false
+county slope,O_state,minp,exact,0.841,0.791,false
+county and state slopes,F,indicator,gauss,0.633,0.607,false
+county and state slopes,F,c=1,gauss,0.633,0.607,false
+county and state slopes,F,c=2,gauss,0.633,0.607,false
+county and state slopes,F,c=10,gauss,0.633,0.607,false
+county and state slopes,F,c=100,gauss,0.633,0.607,false
+county and state slopes,F,c=1000,gauss,0.633,0.607,false
+county and state slopes,F,minp,gauss,0.633,0.607,false
+county and state slopes,O,indicator,gauss,0.558,0.51,false
+county and state slopes,O,c=1,gauss,0.51,0.51,false
+county and state slopes,O,c=2,gauss,0.51,0.51,false
+county and state slopes,O,c=10,gauss,0.534,0.51,false
+county and state slopes,O,c=100,gauss,0.558,0.51,false
+county and state slopes,O,c=1000,gauss,0.558,0.51,false
+county and state slopes,O,minp,gauss,0.545,0.511,false
+county and state slopes,O,indicator,exact,0.831,0.773,false
+county and state slopes,O,c=1,exact,0.763,0.761,false
+county and state slopes,O,c=2,exact,0.769,0.763,false
+county and state slopes,O,c=10,exact,0.817,0.765,false
+county and state slopes,O,c=100,exact,0.831,0.773,false
+county and state slopes,O,c=1000,exact,0.831,0.773,false
+county and state slopes,O,minp,exact,0.832,0.773,false
+county and state slopes,O_county,indicator,gauss,0.554,0.518,false
+county and state slopes,O_county,c=1,gauss,0.513,0.51,false
+county and state slopes,O_county,c=2,gauss,0.517,0.512,false
+county and state slopes,O_county,c=10,gauss,0.552,0.517,false
+county and state slopes,O_county,c=100,gauss,0.554,0.518,false
+county and state slopes,O_county,c=1000,gauss,0.554,0.518,false
+county and state slopes,O_county,minp,gauss,0.543,0.516,false
+county and state slopes,O_county,indicator,exact,0.886,0.791,false
+county and state slopes,O_county,c=1,exact,0.77,0.762,false
+county and state slopes,O_county,c=2,exact,0.793,0.765,false
+county and state slopes,O_county,c=10,exact,0.882,0.783,false
+county and state slopes,O_county,c=100,exact,0.886,0.793,false
+county and state slopes,O_county,c=1000,exact,0.886,0.791,false
+county and state slopes,O_county,minp,exact,0.838,0.779,false
+county and state slopes,O_state,indicator,gauss,0.567,0.514,false
+county and state slopes,O_state,c=1,gauss,0.51,0.51,false
+county and state slopes,O_state,c=2,gauss,0.512,0.51,false
+county and state slopes,O_state,c=10,gauss,0.55,0.511,false
+county and state slopes,O_state,c=100,gauss,0.567,0.514,false
+county and state slopes,O_state,c=1000,gauss,0.567,0.514,false
+county and state slopes,O_state,minp,gauss,0.549,0.517,false
+county and state slopes,O_state,indicator,exact,0.833,0.792,false
+county and state slopes,O_state,c=1,exact,0.763,0.763,false
+county and state slopes,O_state,c=2,exact,0.764,0.76,false
+county and state slopes,O_state,c=10,exact,0.845,0.784,false
+county and state slopes,O_state,c=100,exact,0.833,0.792,false
+county and state slopes,O_state,c=1000,exact,0.833,0.792,false
+county and state slopes,O_state,minp,exact,0.841,0.79,false

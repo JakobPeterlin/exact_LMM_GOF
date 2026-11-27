@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{The leverage quantities $\ell_n=\max_i\sum_jH_{ij}^2$ and $\kappa_n=\max_i\sum_jH_{ij}^2|R_{ij}|$ of the $O$ process ($S$ all levels): the study designs at their generating parameters ($H_0$, one replicate), the one-level designs of Figure~\ref{fig:ng-groupsize} at $n=4000$ (the block structure makes them independent of $n$ up to the fixed-effect part), and the education data at the fitted parameters. $\ell$, $\kappa$ and $h$ are the maxima over observations, with the medians in parentheses for $\ell$ and $h$; the last column is $\max_i|\sum_jH_{ij}^2R_{ij}|$, the signed row sum that enters the drift of the mechanism described in the companion paper.}
+\label{tab:ng-leverage}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrcccc@{}}
+\toprule
+Design & $n$ & $\ell_n$ & $\kappa_n$ & $h_n$ & signed \\
+\midrule
+single-level ($m=5$) & 1000 & 0.147 (0.087) & 0.052 & 0.771 (0.176) & 0.011 \\
+single-level ($m=5$) & 4000 & 0.152 (0.087) & 0.055 & 0.876 (0.173) & 0.012 \\
+nested ($m=5$, clusters of 10) & 1000 & 0.237 (0.159) & 0.087 & 0.996 (0.368) & 0.020 \\
+nested ($m=5$, clusters of 10) & 4000 & 0.241 (0.158) & 0.086 & 0.997 (0.371) & 0.024 \\
+crossed ($\sqrt n\times\sqrt n$) & 1000 & 0.122 (0.076) & 0.027 & 0.266 (0.122) & 0.013 \\
+crossed ($\sqrt n\times\sqrt n$) & 4000 & 0.086 (0.046) & 0.013 & 0.151 (0.061) & 0.007 \\
+five-centre ($m=5$) & 1000 & 0.147 (0.088) & 0.052 & 0.771 (0.176) & 0.011 \\
+five-centre ($m=5$) & 4000 & 0.152 (0.087) & 0.055 & 0.876 (0.173) & 0.012 \\
+three-level & 1000 & 0.187 (0.127) & 0.058 & 0.784 (0.230) & 0.022 \\
+three-level & 4000 & 0.183 (0.114) & 0.059 & 0.883 (0.213) & 0.023 \\
+one-level, intercept and slope, $m=5$ & 4000 & 0.213 (0.144) & 0.082 & 0.997 (0.348) & 0.008 \\
+one-level, intercept and slope, $m=10$ & 4000 & 0.152 (0.087) & 0.055 & 0.876 (0.173) & 0.012 \\
+one-level, intercept and slope, $m=20$ & 4000 & 0.106 (0.052) & 0.034 & 0.334 (0.087) & 0.007 \\
+one-level, intercept and slope, $m=40$ & 4000 & 0.068 (0.031) & 0.012 & 0.148 (0.044) & 0.003 \\
+one-level, intercept and slope, $m=80$ & 4000 & 0.041 (0.018) & 0.004 & 0.062 (0.022) & $8\,10^{-4}$ \\
+one-level, intercept and slope, $m=160$ & 4000 & 0.023 (0.010) & 0.001 & 0.030 (0.011) & $2\,10^{-4}$ \\
+one-level, intercept only, $m=5$ & 4000 & 0.139 (0.139) & 0.044 & 0.203 (0.200) & 0 \\
+one-level, intercept only, $m=10$ & 4000 & 0.083 (0.083) & 0.015 & 0.102 (0.100) & 0 \\
+one-level, intercept only, $m=20$ & 4000 & 0.045 (0.045) & 0.004 & 0.052 (0.050) & 0 \\
+one-level, intercept only, $m=40$ & 4000 & 0.024 (0.024) & 0.001 & 0.027 (0.025) & 0 \\
+one-level, intercept only, $m=80$ & 4000 & 0.012 (0.012) & 0.000 & 0.014 (0.013) & 0 \\
+one-level, intercept only, $m=160$ & 4000 & 0.006 (0.006) & 0.000 & 0.008 (0.007) & 0 \\
+education study, intercepts & 7230 & 0.322 (0.165) & 0.161 & 0.500 (0.200) & 0 \\
+education study, slopes & 7230 & 0.420 (0.200) & 0.120 & 1.000 (0.333) & 0.013 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,491 @@
+fit,model,process,weights,calibration,KS,CvM,degenerate
+ML,intercepts,F,indicator,gauss,0.852,0.838,false
+ML,intercepts,F,c=1,gauss,0.876,0.89,false
+ML,intercepts,F,c=2,gauss,0.82,0.827,false
+ML,intercepts,F,c=10,gauss,0.848,0.834,false
+ML,intercepts,F,c=100,gauss,0.852,0.838,false
+ML,intercepts,F,c=1000,gauss,0.852,0.838,false
+ML,intercepts,F,minp,gauss,0.837,0.852,false
+ML,intercepts,O,indicator,gauss,0.001,0.001,false
+ML,intercepts,O,c=1,gauss,0.001,0.003,false
+ML,intercepts,O,c=2,gauss,0.001,0.001,false
+ML,intercepts,O,c=10,gauss,0.001,0.001,false
+ML,intercepts,O,c=100,gauss,0.001,0.001,false
+ML,intercepts,O,c=1000,gauss,0.001,0.001,false
+ML,intercepts,O,minp,gauss,0.001,0.002,false
+ML,intercepts,O,indicator,exact,0.001,0.001,false
+ML,intercepts,O,c=1,exact,0.001,0.003,false
+ML,intercepts,O,c=2,exact,0.001,0.001,false
+ML,intercepts,O,c=10,exact,0.001,0.001,false
+ML,intercepts,O,c=100,exact,0.001,0.001,false
+ML,intercepts,O,c=1000,exact,0.001,0.001,false
+ML,intercepts,O,minp,exact,0.001,0.002,false
+ML,intercepts,O_subj,indicator,gauss,0.897,0.961,false
+ML,intercepts,O_subj,c=1,gauss,0.743,0.703,false
+ML,intercepts,O_subj,c=2,gauss,0.837,0.801,false
+ML,intercepts,O_subj,c=10,gauss,0.917,0.964,false
+ML,intercepts,O_subj,c=100,gauss,0.937,0.969,false
+ML,intercepts,O_subj,c=1000,gauss,0.899,0.959,false
+ML,intercepts,O_subj,minp,gauss,0.871,0.821,false
+ML,intercepts,O_subj,indicator,exact,0.898,0.96,false
+ML,intercepts,O_subj,c=1,exact,0.745,0.709,false
+ML,intercepts,O_subj,c=2,exact,0.841,0.804,false
+ML,intercepts,O_subj,c=10,exact,0.918,0.962,false
+ML,intercepts,O_subj,c=100,exact,0.94,0.971,false
+ML,intercepts,O_subj,c=1000,exact,0.899,0.961,false
+ML,intercepts,O_subj,minp,exact,0.87,0.826,false
+ML,intercepts,O_item,indicator,gauss,0.001,0.001,false
+ML,intercepts,O_item,c=1,gauss,0.001,0.001,false
+ML,intercepts,O_item,c=2,gauss,0.001,0.001,false
+ML,intercepts,O_item,c=10,gauss,0.001,0.001,false
+ML,intercepts,O_item,c=100,gauss,0.001,0.001,false
+ML,intercepts,O_item,c=1000,gauss,0.001,0.001,false
+ML,intercepts,O_item,minp,gauss,0.001,0.001,false
+ML,intercepts,O_item,indicator,exact,0.001,0.001,false
+ML,intercepts,O_item,c=1,exact,0.001,0.001,false
+ML,intercepts,O_item,c=2,exact,0.001,0.001,false
+ML,intercepts,O_item,c=10,exact,0.001,0.001,false
+ML,intercepts,O_item,c=100,exact,0.001,0.001,false
+ML,intercepts,O_item,c=1000,exact,0.001,0.001,false
+ML,intercepts,O_item,minp,exact,0.001,0.001,false
+REML,intercepts,F,indicator,gauss,0.854,0.84,false
+REML,intercepts,F,c=1,gauss,0.877,0.889,false
+REML,intercepts,F,c=2,gauss,0.823,0.827,false
+REML,intercepts,F,c=10,gauss,0.851,0.836,false
+REML,intercepts,F,c=100,gauss,0.854,0.84,false
+REML,intercepts,F,c=1000,gauss,0.854,0.84,false
+REML,intercepts,F,minp,gauss,0.84,0.853,false
+REML,intercepts,O,indicator,gauss,0.001,0.001,false
+REML,intercepts,O,c=1,gauss,0.001,0.003,false
+REML,intercepts,O,c=2,gauss,0.001,0.001,false
+REML,intercepts,O,c=10,gauss,0.001,0.001,false
+REML,intercepts,O,c=100,gauss,0.001,0.001,false
+REML,intercepts,O,c=1000,gauss,0.001,0.001,false
+REML,intercepts,O,minp,gauss,0.001,0.002,false
+REML,intercepts,O,indicator,exact,0.001,0.001,false
+REML,intercepts,O,c=1,exact,0.001,0.003,false
+REML,intercepts,O,c=2,exact,0.001,0.001,false
+REML,intercepts,O,c=10,exact,0.001,0.001,false
+REML,intercepts,O,c=100,exact,0.001,0.001,false
+REML,intercepts,O,c=1000,exact,0.001,0.001,false
+REML,intercepts,O,minp,exact,0.001,0.002,false
+REML,intercepts,O_subj,indicator,gauss,0.899,0.961,false
+REML,intercepts,O_subj,c=1,gauss,0.744,0.706,false
+REML,intercepts,O_subj,c=2,gauss,0.838,0.802,false
+REML,intercepts,O_subj,c=10,gauss,0.918,0.964,false
+REML,intercepts,O_subj,c=100,gauss,0.939,0.969,false
+REML,intercepts,O_subj,c=1000,gauss,0.9,0.96,false
+REML,intercepts,O_subj,minp,gauss,0.871,0.823,false
+REML,intercepts,O_subj,indicator,exact,0.898,0.96,false
+REML,intercepts,O_subj,c=1,exact,0.745,0.709,false
+REML,intercepts,O_subj,c=2,exact,0.842,0.804,false
+REML,intercepts,O_subj,c=10,exact,0.918,0.962,false
+REML,intercepts,O_subj,c=100,exact,0.941,0.971,false
+REML,intercepts,O_subj,c=1000,exact,0.898,0.96,false
+REML,intercepts,O_subj,minp,exact,0.871,0.826,false
+REML,intercepts,O_item,indicator,gauss,0.001,0.001,false
+REML,intercepts,O_item,c=1,gauss,0.001,0.001,false
+REML,intercepts,O_item,c=2,gauss,0.001,0.001,false
+REML,intercepts,O_item,c=10,gauss,0.001,0.001,false
+REML,intercepts,O_item,c=100,gauss,0.001,0.001,false
+REML,intercepts,O_item,c=1000,gauss,0.001,0.001,false
+REML,intercepts,O_item,minp,gauss,0.001,0.001,false
+REML,intercepts,O_item,indicator,exact,0.001,0.001,false
+REML,intercepts,O_item,c=1,exact,0.001,0.001,false
+REML,intercepts,O_item,c=2,exact,0.001,0.001,false
+REML,intercepts,O_item,c=10,exact,0.001,0.001,false
+REML,intercepts,O_item,c=100,exact,0.001,0.001,false
+REML,intercepts,O_item,c=1000,exact,0.001,0.001,false
+REML,intercepts,O_item,minp,exact,0.001,0.001,false
+ML,item slope,F,indicator,gauss,0.261,0.308,false
+ML,item slope,F,c=1,gauss,0.321,0.371,false
+ML,item slope,F,c=2,gauss,0.283,0.308,false
+ML,item slope,F,c=10,gauss,0.304,0.309,false
+ML,item slope,F,c=100,gauss,0.261,0.308,false
+ML,item slope,F,c=1000,gauss,0.261,0.308,false
+ML,item slope,F,minp,gauss,0.301,0.345,false
+ML,item slope,O,indicator,gauss,0.52,0.601,false
+ML,item slope,O,c=1,gauss,0.213,0.137,false
+ML,item slope,O,c=2,gauss,0.367,0.202,false
+ML,item slope,O,c=10,gauss,0.666,0.57,false
+ML,item slope,O,c=100,gauss,0.548,0.595,false
+ML,item slope,O,c=1000,gauss,0.505,0.605,false
+ML,item slope,O,minp,gauss,0.339,0.22,false
+ML,item slope,O,indicator,exact,0.526,0.599,false
+ML,item slope,O,c=1,exact,0.212,0.139,false
+ML,item slope,O,c=2,exact,0.376,0.206,false
+ML,item slope,O,c=10,exact,0.666,0.565,false
+ML,item slope,O,c=100,exact,0.548,0.596,false
+ML,item slope,O,c=1000,exact,0.51,0.606,false
+ML,item slope,O,minp,exact,0.334,0.222,false
+ML,item slope,O_item,indicator,gauss,0.866,0.826,false
+ML,item slope,O_item,c=1,gauss,0.903,0.862,false
+ML,item slope,O_item,c=2,gauss,0.919,0.845,false
+ML,item slope,O_item,c=10,gauss,0.965,0.91,false
+ML,item slope,O_item,c=100,gauss,0.936,0.858,false
+ML,item slope,O_item,c=1000,gauss,0.856,0.835,false
+ML,item slope,O_item,minp,gauss,0.97,0.952,false
+ML,item slope,O_item,indicator,exact,0.865,0.83,false
+ML,item slope,O_item,c=1,exact,0.905,0.86,false
+ML,item slope,O_item,c=2,exact,0.922,0.843,false
+ML,item slope,O_item,c=10,exact,0.963,0.917,false
+ML,item slope,O_item,c=100,exact,0.937,0.863,false
+ML,item slope,O_item,c=1000,exact,0.851,0.842,false
+ML,item slope,O_item,minp,exact,0.968,0.955,false
+ML,item slope,O_subj,indicator,gauss,0.884,0.955,false
+ML,item slope,O_subj,c=1,gauss,0.815,0.8,false
+ML,item slope,O_subj,c=2,gauss,0.89,0.868,false
+ML,item slope,O_subj,c=10,gauss,0.859,0.947,false
+ML,item slope,O_subj,c=100,gauss,0.885,0.956,false
+ML,item slope,O_subj,c=1000,gauss,0.884,0.955,false
+ML,item slope,O_subj,minp,gauss,0.923,0.9,false
+ML,item slope,O_subj,indicator,exact,0.883,0.959,false
+ML,item slope,O_subj,c=1,exact,0.816,0.801,false
+ML,item slope,O_subj,c=2,exact,0.892,0.867,false
+ML,item slope,O_subj,c=10,exact,0.854,0.95,false
+ML,item slope,O_subj,c=100,exact,0.891,0.961,false
+ML,item slope,O_subj,c=1000,exact,0.893,0.959,false
+ML,item slope,O_subj,minp,exact,0.925,0.901,false
+REML,item slope,F,indicator,gauss,0.266,0.31,false
+REML,item slope,F,c=1,gauss,0.324,0.374,false
+REML,item slope,F,c=2,gauss,0.289,0.31,false
+REML,item slope,F,c=10,gauss,0.311,0.31,false
+REML,item slope,F,c=100,gauss,0.266,0.31,false
+REML,item slope,F,c=1000,gauss,0.266,0.31,false
+REML,item slope,F,minp,gauss,0.309,0.346,false
+REML,item slope,O,indicator,gauss,0.53,0.603,false
+REML,item slope,O,c=1,gauss,0.214,0.138,false
+REML,item slope,O,c=2,gauss,0.371,0.204,false
+REML,item slope,O,c=10,gauss,0.668,0.571,false
+REML,item slope,O,c=100,gauss,0.524,0.596,false
+REML,item slope,O,c=1000,gauss,0.505,0.602,false
+REML,item slope,O,minp,gauss,0.342,0.221,false
+REML,item slope,O,indicator,exact,0.531,0.599,false
+REML,item slope,O,c=1,exact,0.212,0.139,false
+REML,item slope,O,c=2,exact,0.377,0.206,false
+REML,item slope,O,c=10,exact,0.668,0.564,false
+REML,item slope,O,c=100,exact,0.524,0.597,false
+REML,item slope,O,c=1000,exact,0.502,0.599,false
+REML,item slope,O,minp,exact,0.339,0.222,false
+REML,item slope,O_item,indicator,gauss,0.866,0.828,false
+REML,item slope,O_item,c=1,gauss,0.902,0.862,false
+REML,item slope,O_item,c=2,gauss,0.926,0.845,false
+REML,item slope,O_item,c=10,gauss,0.967,0.912,false
+REML,item slope,O_item,c=100,gauss,0.937,0.871,false
+REML,item slope,O_item,c=1000,gauss,0.856,0.83,false
+REML,item slope,O_item,minp,gauss,0.968,0.949,false
+REML,item slope,O_item,indicator,exact,0.859,0.83,false
+REML,item slope,O_item,c=1,exact,0.902,0.857,false
+REML,item slope,O_item,c=2,exact,0.929,0.845,false
+REML,item slope,O_item,c=10,exact,0.965,0.918,false
+REML,item slope,O_item,c=100,exact,0.937,0.872,false
+REML,item slope,O_item,c=1000,exact,0.852,0.832,false
+REML,item slope,O_item,minp,exact,0.966,0.952,false
+REML,item slope,O_subj,indicator,gauss,0.893,0.962,false
+REML,item slope,O_subj,c=1,gauss,0.815,0.8,false
+REML,item slope,O_subj,c=2,gauss,0.889,0.868,false
+REML,item slope,O_subj,c=10,gauss,0.86,0.947,false
+REML,item slope,O_subj,c=100,gauss,0.897,0.955,false
+REML,item slope,O_subj,c=1000,gauss,0.89,0.961,false
+REML,item slope,O_subj,minp,gauss,0.923,0.9,false
+REML,item slope,O_subj,indicator,exact,0.889,0.965,false
+REML,item slope,O_subj,c=1,exact,0.816,0.798,false
+REML,item slope,O_subj,c=2,exact,0.892,0.869,false
+REML,item slope,O_subj,c=10,exact,0.855,0.951,false
+REML,item slope,O_subj,c=100,exact,0.9,0.959,false
+REML,item slope,O_subj,c=1000,exact,0.897,0.964,false
+REML,item slope,O_subj,minp,exact,0.926,0.899,false
+ML,subject and item slopes,F,indicator,gauss,0.287,0.332,false
+ML,subject and item slopes,F,c=1,gauss,0.336,0.405,false
+ML,subject and item slopes,F,c=2,gauss,0.305,0.326,false
+ML,subject and item slopes,F,c=10,gauss,0.317,0.33,false
+ML,subject and item slopes,F,c=100,gauss,0.287,0.332,false
+ML,subject and item slopes,F,c=1000,gauss,0.287,0.332,false
+ML,subject and item slopes,F,minp,gauss,0.319,0.359,false
+ML,subject and item slopes,O,indicator,gauss,0.25,0.394,false
+ML,subject and item slopes,O,c=1,gauss,0.079,0.052,false
+ML,subject and item slopes,O,c=2,gauss,0.109,0.079,false
+ML,subject and item slopes,O,c=10,gauss,0.305,0.341,false
+ML,subject and item slopes,O,c=100,gauss,0.188,0.372,false
+ML,subject and item slopes,O,c=1000,gauss,0.222,0.387,false
+ML,subject and item slopes,O,minp,gauss,0.147,0.091,false
+ML,subject and item slopes,O,indicator,exact,0.253,0.388,false
+ML,subject and item slopes,O,c=1,exact,0.079,0.048,false
+ML,subject and item slopes,O,c=2,exact,0.112,0.077,false
+ML,subject and item slopes,O,c=10,exact,0.304,0.341,false
+ML,subject and item slopes,O,c=100,exact,0.193,0.373,false
+ML,subject and item slopes,O,c=1000,exact,0.23,0.382,false
+ML,subject and item slopes,O,minp,exact,0.145,0.084,false
+ML,subject and item slopes,O_subj,indicator,gauss,0.815,0.622,false
+ML,subject and item slopes,O_subj,c=1,gauss,0.708,0.533,false
+ML,subject and item slopes,O_subj,c=2,gauss,0.893,0.862,false
+ML,subject and item slopes,O_subj,c=10,gauss,0.731,0.691,false
+ML,subject and item slopes,O_subj,c=100,gauss,0.813,0.705,false
+ML,subject and item slopes,O_subj,c=1000,gauss,0.803,0.638,false
+ML,subject and item slopes,O_subj,minp,gauss,0.904,0.743,false
+ML,subject and item slopes,O_subj,indicator,exact,0.823,0.628,false
+ML,subject and item slopes,O_subj,c=1,exact,0.708,0.531,false
+ML,subject and item slopes,O_subj,c=2,exact,0.892,0.863,false
+ML,subject and item slopes,O_subj,c=10,exact,0.74,0.693,false
+ML,subject and item slopes,O_subj,c=100,exact,0.814,0.706,false
+ML,subject and item slopes,O_subj,c=1000,exact,0.805,0.642,false
+ML,subject and item slopes,O_subj,minp,exact,0.909,0.746,false
+ML,subject and item slopes,O_item,indicator,gauss,0.742,0.855,false
+ML,subject and item slopes,O_item,c=1,gauss,0.817,0.784,false
+ML,subject and item slopes,O_item,c=2,gauss,0.896,0.866,false
+ML,subject and item slopes,O_item,c=10,gauss,0.96,0.884,false
+ML,subject and item slopes,O_item,c=100,gauss,0.787,0.894,false
+ML,subject and item slopes,O_item,c=1000,gauss,0.828,0.867,false
+ML,subject and item slopes,O_item,minp,gauss,0.952,0.931,false
+ML,subject and item slopes,O_item,indicator,exact,0.742,0.855,false
+ML,subject and item slopes,O_item,c=1,exact,0.816,0.787,false
+ML,subject and item slopes,O_item,c=2,exact,0.894,0.868,false
+ML,subject and item slopes,O_item,c=10,exact,0.96,0.888,false
+ML,subject and item slopes,O_item,c=100,exact,0.792,0.899,false
+ML,subject and item slopes,O_item,c=1000,exact,0.827,0.877,false
+ML,subject and item slopes,O_item,minp,exact,0.953,0.931,false
+REML,subject and item slopes,F,indicator,gauss,0.291,0.335,false
+REML,subject and item slopes,F,c=1,gauss,0.341,0.408,false
+REML,subject and item slopes,F,c=2,gauss,0.312,0.328,false
+REML,subject and item slopes,F,c=10,gauss,0.323,0.333,false
+REML,subject and item slopes,F,c=100,gauss,0.291,0.335,false
+REML,subject and item slopes,F,c=1000,gauss,0.291,0.335,false
+REML,subject and item slopes,F,minp,gauss,0.321,0.36,false
+REML,subject and item slopes,O,indicator,gauss,0.241,0.391,false
+REML,subject and item slopes,O,c=1,gauss,0.081,0.052,false
+REML,subject and item slopes,O,c=2,gauss,0.11,0.081,false
+REML,subject and item slopes,O,c=10,gauss,0.31,0.344,false
+REML,subject and item slopes,O,c=100,gauss,0.191,0.374,false
+REML,subject and item slopes,O,c=1000,gauss,0.226,0.389,false
+REML,subject and item slopes,O,minp,gauss,0.151,0.091,false
+REML,subject and item slopes,O,indicator,exact,0.244,0.385,false
+REML,subject and item slopes,O,c=1,exact,0.08,0.048,false
+REML,subject and item slopes,O,c=2,exact,0.112,0.077,false
+REML,subject and item slopes,O,c=10,exact,0.309,0.341,false
+REML,subject and item slopes,O,c=100,exact,0.194,0.372,false
+REML,subject and item slopes,O,c=1000,exact,0.232,0.382,false
+REML,subject and item slopes,O,minp,exact,0.146,0.084,false
+REML,subject and item slopes,O_subj,indicator,gauss,0.783,0.634,false
+REML,subject and item slopes,O_subj,c=1,gauss,0.706,0.534,false
+REML,subject and item slopes,O_subj,c=2,gauss,0.89,0.862,false
+REML,subject and item slopes,O_subj,c=10,gauss,0.734,0.694,false
+REML,subject and item slopes,O_subj,c=100,gauss,0.812,0.703,false
+REML,subject and item slopes,O_subj,c=1000,gauss,0.8,0.646,false
+REML,subject and item slopes,O_subj,minp,gauss,0.903,0.745,false
+REML,subject and item slopes,O_subj,indicator,exact,0.786,0.636,false
+REML,subject and item slopes,O_subj,c=1,exact,0.707,0.531,false
+REML,subject and item slopes,O_subj,c=2,exact,0.892,0.862,false
+REML,subject and item slopes,O_subj,c=10,exact,0.741,0.693,false
+REML,subject and item slopes,O_subj,c=100,exact,0.808,0.702,false
+REML,subject and item slopes,O_subj,c=1000,exact,0.806,0.65,false
+REML,subject and item slopes,O_subj,minp,exact,0.907,0.748,false
+REML,subject and item slopes,O_item,indicator,gauss,0.739,0.862,false
+REML,subject and item slopes,O_item,c=1,gauss,0.816,0.784,false
+REML,subject and item slopes,O_item,c=2,gauss,0.897,0.868,false
+REML,subject and item slopes,O_item,c=10,gauss,0.963,0.886,false
+REML,subject and item slopes,O_item,c=100,gauss,0.809,0.912,false
+REML,subject and item slopes,O_item,c=1000,gauss,0.734,0.867,false
+REML,subject and item slopes,O_item,minp,gauss,0.923,0.93,false
+REML,subject and item slopes,O_item,indicator,exact,0.743,0.863,false
+REML,subject and item slopes,O_item,c=1,exact,0.815,0.786,false
+REML,subject and item slopes,O_item,c=2,exact,0.896,0.867,false
+REML,subject and item slopes,O_item,c=10,exact,0.965,0.886,false
+REML,subject and item slopes,O_item,c=100,exact,0.814,0.913,false
+REML,subject and item slopes,O_item,c=1000,exact,0.735,0.867,false
+REML,subject and item slopes,O_item,minp,exact,0.92,0.932,false
+ML,"item slopes, all factors",F,indicator,gauss,0.218,0.244,false
+ML,"item slopes, all factors",F,c=1,gauss,0.267,0.319,false
+ML,"item slopes, all factors",F,c=2,gauss,0.238,0.248,false
+ML,"item slopes, all factors",F,c=10,gauss,0.254,0.244,false
+ML,"item slopes, all factors",F,c=100,gauss,0.218,0.244,false
+ML,"item slopes, all factors",F,c=1000,gauss,0.218,0.244,false
+ML,"item slopes, all factors",F,minp,gauss,0.247,0.272,false
+ML,"item slopes, all factors",O,indicator,gauss,0.696,0.575,false
+ML,"item slopes, all factors",O,c=1,gauss,0.13,0.08,false
+ML,"item slopes, all factors",O,c=2,gauss,0.325,0.156,false
+ML,"item slopes, all factors",O,c=10,gauss,0.586,0.512,false
+ML,"item slopes, all factors",O,c=100,gauss,0.671,0.57,false
+ML,"item slopes, all factors",O,c=1000,gauss,0.674,0.573,false
+ML,"item slopes, all factors",O,minp,gauss,0.232,0.142,false
+ML,"item slopes, all factors",O,indicator,exact,0.695,0.578,false
+ML,"item slopes, all factors",O,c=1,exact,0.132,0.084,false
+ML,"item slopes, all factors",O,c=2,exact,0.332,0.158,false
+ML,"item slopes, all factors",O,c=10,exact,0.589,0.513,false
+ML,"item slopes, all factors",O,c=100,exact,0.673,0.57,false
+ML,"item slopes, all factors",O,c=1000,exact,0.668,0.578,false
+ML,"item slopes, all factors",O,minp,exact,0.236,0.147,false
+ML,"item slopes, all factors",O_item,indicator,gauss,0.564,0.674,false
+ML,"item slopes, all factors",O_item,c=1,gauss,0.796,0.812,false
+ML,"item slopes, all factors",O_item,c=2,gauss,0.743,0.827,false
+ML,"item slopes, all factors",O_item,c=10,gauss,0.497,0.809,false
+ML,"item slopes, all factors",O_item,c=100,gauss,0.513,0.744,false
+ML,"item slopes, all factors",O_item,c=1000,gauss,0.543,0.703,false
+ML,"item slopes, all factors",O_item,minp,gauss,0.755,0.902,false
+ML,"item slopes, all factors",O_item,indicator,exact,0.563,0.679,false
+ML,"item slopes, all factors",O_item,c=1,exact,0.798,0.811,false
+ML,"item slopes, all factors",O_item,c=2,exact,0.742,0.828,false
+ML,"item slopes, all factors",O_item,c=10,exact,0.501,0.814,false
+ML,"item slopes, all factors",O_item,c=100,exact,0.517,0.745,false
+ML,"item slopes, all factors",O_item,c=1000,exact,0.541,0.708,false
+ML,"item slopes, all factors",O_item,minp,exact,0.759,0.905,false
+ML,"item slopes, all factors",O_subj,indicator,gauss,0.834,0.916,false
+ML,"item slopes, all factors",O_subj,c=1,gauss,0.64,0.621,false
+ML,"item slopes, all factors",O_subj,c=2,gauss,0.835,0.74,false
+ML,"item slopes, all factors",O_subj,c=10,gauss,0.821,0.889,false
+ML,"item slopes, all factors",O_subj,c=100,gauss,0.783,0.904,false
+ML,"item slopes, all factors",O_subj,c=1000,gauss,0.824,0.916,false
+ML,"item slopes, all factors",O_subj,minp,gauss,0.798,0.732,false
+ML,"item slopes, all factors",O_subj,indicator,exact,0.841,0.916,false
+ML,"item slopes, all factors",O_subj,c=1,exact,0.643,0.623,false
+ML,"item slopes, all factors",O_subj,c=2,exact,0.837,0.737,false
+ML,"item slopes, all factors",O_subj,c=10,exact,0.823,0.892,false
+ML,"item slopes, all factors",O_subj,c=100,exact,0.787,0.908,false
+ML,"item slopes, all factors",O_subj,c=1000,exact,0.83,0.921,false
+ML,"item slopes, all factors",O_subj,minp,exact,0.801,0.736,false
+REML,"item slopes, all factors",F,indicator,gauss,0.219,0.254,false
+REML,"item slopes, all factors",F,c=1,gauss,0.272,0.326,false
+REML,"item slopes, all factors",F,c=2,gauss,0.242,0.255,false
+REML,"item slopes, all factors",F,c=10,gauss,0.265,0.254,false
+REML,"item slopes, all factors",F,c=100,gauss,0.219,0.254,false
+REML,"item slopes, all factors",F,c=1000,gauss,0.219,0.254,false
+REML,"item slopes, all factors",F,minp,gauss,0.251,0.282,false
+REML,"item slopes, all factors",O,indicator,gauss,0.614,0.577,false
+REML,"item slopes, all factors",O,c=1,gauss,0.131,0.081,false
+REML,"item slopes, all factors",O,c=2,gauss,0.327,0.158,false
+REML,"item slopes, all factors",O,c=10,gauss,0.586,0.517,false
+REML,"item slopes, all factors",O,c=100,gauss,0.672,0.575,false
+REML,"item slopes, all factors",O,c=1000,gauss,0.608,0.579,false
+REML,"item slopes, all factors",O,minp,gauss,0.234,0.144,false
+REML,"item slopes, all factors",O,indicator,exact,0.614,0.576,false
+REML,"item slopes, all factors",O,c=1,exact,0.132,0.085,false
+REML,"item slopes, all factors",O,c=2,exact,0.333,0.159,false
+REML,"item slopes, all factors",O,c=10,exact,0.584,0.514,false
+REML,"item slopes, all factors",O,c=100,exact,0.672,0.572,false
+REML,"item slopes, all factors",O,c=1000,exact,0.615,0.578,false
+REML,"item slopes, all factors",O,minp,exact,0.237,0.148,false
+REML,"item slopes, all factors",O_item,indicator,gauss,0.518,0.657,false
+REML,"item slopes, all factors",O_item,c=1,gauss,0.804,0.816,false
+REML,"item slopes, all factors",O_item,c=2,gauss,0.745,0.83,false
+REML,"item slopes, all factors",O_item,c=10,gauss,0.495,0.803,false
+REML,"item slopes, all factors",O_item,c=100,gauss,0.532,0.725,false
+REML,"item slopes, all factors",O_item,c=1000,gauss,0.555,0.665,false
+REML,"item slopes, all factors",O_item,minp,gauss,0.756,0.876,false
+REML,"item slopes, all factors",O_item,indicator,exact,0.518,0.657,false
+REML,"item slopes, all factors",O_item,c=1,exact,0.803,0.813,false
+REML,"item slopes, all factors",O_item,c=2,exact,0.749,0.829,false
+REML,"item slopes, all factors",O_item,c=10,exact,0.486,0.808,false
+REML,"item slopes, all factors",O_item,c=100,exact,0.533,0.725,false
+REML,"item slopes, all factors",O_item,c=1000,exact,0.549,0.659,false
+REML,"item slopes, all factors",O_item,minp,exact,0.745,0.876,false
+REML,"item slopes, all factors",O_subj,indicator,gauss,0.837,0.918,false
+REML,"item slopes, all factors",O_subj,c=1,gauss,0.639,0.62,false
+REML,"item slopes, all factors",O_subj,c=2,gauss,0.837,0.741,false
+REML,"item slopes, all factors",O_subj,c=10,gauss,0.825,0.889,false
+REML,"item slopes, all factors",O_subj,c=100,gauss,0.791,0.905,false
+REML,"item slopes, all factors",O_subj,c=1000,gauss,0.825,0.92,false
+REML,"item slopes, all factors",O_subj,minp,gauss,0.792,0.729,false
+REML,"item slopes, all factors",O_subj,indicator,exact,0.843,0.922,false
+REML,"item slopes, all factors",O_subj,c=1,exact,0.639,0.62,false
+REML,"item slopes, all factors",O_subj,c=2,exact,0.836,0.735,false
+REML,"item slopes, all factors",O_subj,c=10,exact,0.826,0.892,false
+REML,"item slopes, all factors",O_subj,c=100,exact,0.789,0.905,false
+REML,"item slopes, all factors",O_subj,c=1000,exact,0.83,0.921,false
+REML,"item slopes, all factors",O_subj,minp,exact,0.797,0.729,false
+ML,"maximal, zero correlations",F,indicator,gauss,0.422,0.49,false
+ML,"maximal, zero correlations",F,c=1,gauss,0.488,0.617,false
+ML,"maximal, zero correlations",F,c=2,gauss,0.425,0.487,false
+ML,"maximal, zero correlations",F,c=10,gauss,0.449,0.483,false
+ML,"maximal, zero correlations",F,c=100,gauss,0.422,0.49,false
+ML,"maximal, zero correlations",F,c=1000,gauss,0.422,0.49,false
+ML,"maximal, zero correlations",F,minp,gauss,0.461,0.535,false
+ML,"maximal, zero correlations",O,indicator,gauss,0.091,0.104,false
+ML,"maximal, zero correlations",O,c=1,gauss,0.026,0.026,false
+ML,"maximal, zero correlations",O,c=2,gauss,0.157,0.071,false
+ML,"maximal, zero correlations",O,c=10,gauss,0.09,0.135,false
+ML,"maximal, zero correlations",O,c=100,gauss,0.076,0.1,false
+ML,"maximal, zero correlations",O,c=1000,gauss,0.082,0.107,false
+ML,"maximal, zero correlations",O,minp,gauss,0.058,0.052,false
+ML,"maximal, zero correlations",O,indicator,exact,0.092,0.098,false
+ML,"maximal, zero correlations",O,c=1,exact,0.028,0.029,false
+ML,"maximal, zero correlations",O,c=2,exact,0.163,0.071,false
+ML,"maximal, zero correlations",O,c=10,exact,0.095,0.134,false
+ML,"maximal, zero correlations",O,c=100,exact,0.078,0.1,false
+ML,"maximal, zero correlations",O,c=1000,exact,0.084,0.098,false
+ML,"maximal, zero correlations",O,minp,exact,0.061,0.057,false
+ML,"maximal, zero correlations",O_subj,indicator,gauss,0.957,0.995,true
+ML,"maximal, zero correlations",O_subj,c=1,gauss,0.697,0.935,true
+ML,"maximal, zero correlations",O_subj,c=2,gauss,0.523,0.755,true
+ML,"maximal, zero correlations",O_subj,c=10,gauss,0.405,0.495,true
+ML,"maximal, zero correlations",O_subj,c=100,gauss,0.951,0.992,true
+ML,"maximal, zero correlations",O_subj,c=1000,gauss,0.96,0.999,true
+ML,"maximal, zero correlations",O_subj,minp,gauss,0.9,0.864,true
+ML,"maximal, zero correlations",O_subj,indicator,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_subj,c=1,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_subj,c=2,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_subj,c=10,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_subj,c=100,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_subj,c=1000,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_subj,minp,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,indicator,gauss,0.827,0.917,true
+ML,"maximal, zero correlations",O_item,c=1,gauss,0.098,0.325,true
+ML,"maximal, zero correlations",O_item,c=2,gauss,0.024,0.072,true
+ML,"maximal, zero correlations",O_item,c=10,gauss,0.197,0.692,true
+ML,"maximal, zero correlations",O_item,c=100,gauss,0.548,0.881,true
+ML,"maximal, zero correlations",O_item,c=1000,gauss,0.627,0.926,true
+ML,"maximal, zero correlations",O_item,minp,gauss,0.116,0.209,true
+ML,"maximal, zero correlations",O_item,indicator,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,c=1,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,c=2,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,c=10,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,c=100,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,c=1000,exact,0.001,0.001,true
+ML,"maximal, zero correlations",O_item,minp,exact,0.001,0.001,true
+REML,"maximal, zero correlations",F,indicator,gauss,0.432,0.497,false
+REML,"maximal, zero correlations",F,c=1,gauss,0.498,0.633,false
+REML,"maximal, zero correlations",F,c=2,gauss,0.437,0.498,false
+REML,"maximal, zero correlations",F,c=10,gauss,0.465,0.498,false
+REML,"maximal, zero correlations",F,c=100,gauss,0.432,0.497,false
+REML,"maximal, zero correlations",F,c=1000,gauss,0.432,0.497,false
+REML,"maximal, zero correlations",F,minp,gauss,0.471,0.55,false
+REML,"maximal, zero correlations",O,indicator,gauss,0.065,0.091,false
+REML,"maximal, zero correlations",O,c=1,gauss,0.024,0.025,false
+REML,"maximal, zero correlations",O,c=2,gauss,0.158,0.068,false
+REML,"maximal, zero correlations",O,c=10,gauss,0.083,0.123,false
+REML,"maximal, zero correlations",O,c=100,gauss,0.082,0.093,false
+REML,"maximal, zero correlations",O,c=1000,gauss,0.087,0.091,false
+REML,"maximal, zero correlations",O,minp,gauss,0.052,0.052,false
+REML,"maximal, zero correlations",O,indicator,exact,0.069,0.097,false
+REML,"maximal, zero correlations",O,c=1,exact,0.027,0.027,false
+REML,"maximal, zero correlations",O,c=2,exact,0.164,0.069,false
+REML,"maximal, zero correlations",O,c=10,exact,0.088,0.125,false
+REML,"maximal, zero correlations",O,c=100,exact,0.079,0.096,false
+REML,"maximal, zero correlations",O,c=1000,exact,0.088,0.097,false
+REML,"maximal, zero correlations",O,minp,exact,0.061,0.056,false
+REML,"maximal, zero correlations",O_subj,indicator,gauss,0.979,0.886,true
+REML,"maximal, zero correlations",O_subj,c=1,gauss,0.333,0.607,true
+REML,"maximal, zero correlations",O_subj,c=2,gauss,0.611,0.525,true
+REML,"maximal, zero correlations",O_subj,c=10,gauss,0.618,0.944,true
+REML,"maximal, zero correlations",O_subj,c=100,gauss,0.48,0.813,true
+REML,"maximal, zero correlations",O_subj,c=1000,gauss,0.969,0.887,true
+REML,"maximal, zero correlations",O_subj,minp,gauss,0.819,0.887,true
+REML,"maximal, zero correlations",O_subj,indicator,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_subj,c=1,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_subj,c=2,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_subj,c=10,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_subj,c=100,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_subj,c=1000,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_subj,minp,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,indicator,gauss,0.272,0.266,true
+REML,"maximal, zero correlations",O_item,c=1,gauss,0.731,0.751,true
+REML,"maximal, zero correlations",O_item,c=2,gauss,0.185,0.249,true
+REML,"maximal, zero correlations",O_item,c=10,gauss,0.415,0.309,true
+REML,"maximal, zero correlations",O_item,c=100,gauss,0.43,0.314,true
+REML,"maximal, zero correlations",O_item,c=1000,gauss,0.333,0.268,true
+REML,"maximal, zero correlations",O_item,minp,gauss,0.629,0.586,true
+REML,"maximal, zero correlations",O_item,indicator,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,c=1,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,c=2,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,c=10,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,c=100,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,c=1000,exact,0.001,0.001,true
+REML,"maximal, zero correlations",O_item,minp,exact,0.001,0.001,true

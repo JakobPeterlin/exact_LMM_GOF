@@ -1,0 +1,12 @@
+{
+  "baseline_configuration": "reml",
+  "corrected_configuration": "reml_corrected",
+  "source_fingerprint": "599a9284a93023ee41f29aa69a2679e1701dd1974ea87a46676b241ed691f1e5",
+  "summary_sha256": "e66b35d1ab4376397a9b71cd519b731deb9f409d2625f1ee73bec4e0388c4c9c",
+  "csv_sha256": {
+    "rejection_rates.csv": "668ffb706cd2dc8db73c9fad5969973f31f81622c125aa3e4251ed79c7b124dc",
+    "selected_scales.csv": "6d0b0b102e58788dee7a53b463e4f38778e684edffe499ba415a2cb4e6902185",
+    "failures.csv": "3eded0c36be5b0b5472b7b336f506c996ba2c583f4313954240bcc1cd02374ae",
+    "timings.csv": "4caa05989a836d31e42cba8dbb22e21f020c46d53429791fad22d6da260b9f83"
+  }
+}

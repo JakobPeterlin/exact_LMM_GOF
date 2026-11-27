@@ -1,0 +1,163 @@
+\begin{thebibliography}{35}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
+
+\bibitem[{Baayen et~al.(2008)Baayen, Davidson, and Bates}]{Baayen2008}
+Baayen RH, Davidson DJ, Bates DM (2008) Mixed-effects modeling with crossed
+  random effects for subjects and items. Journal of Memory and Language
+  59(4):390--412
+
+\bibitem[{Bates et~al.(2015)Bates, M{\"a}chler, Bolker, and Walker}]{lme4}
+Bates D, M{\"a}chler M, Bolker B, et~al (2015) Fitting linear mixed-effects
+  models using {\texttt{lme4}}. Journal of Statistical Software 67(1):1--48
+
+\bibitem[{Box(1950)}]{Box1950}
+Box GEP (1950) Problems in the analysis of growth and wear curves. Biometrics
+  6(4):362--389. \doi{10.2307/3001781}
+
+\bibitem[{Christensen and Sun(2010)}]{Christensen10}
+Christensen R, Sun SK (2010) Alternative goodness-of-fit tests for linear
+  models. Journal of the American Statistical Association 105:291--301
+
+\bibitem[{Crainiceanu and Ruppert(2004)}]{CrainiceanuRuppert2004}
+Crainiceanu CM, Ruppert D (2004) Likelihood ratio tests in linear mixed models
+  with one variance component. Journal of the Royal Statistical Society, Series
+  B 66:165--185. \doi{10.1111/j.1467-9868.2004.00438.x}
+
+\bibitem[{Drikvandi et~al.(2017)Drikvandi, Verbeke, and
+  Molenberghs}]{Drikvandi2017}
+Drikvandi R, Verbeke G, Molenberghs G (2017) Diagnosing misspecification of the
+  random-effects distribution in mixed models. Biometrics 73(1):63--71
+
+\bibitem[{Engen and Lilleg{\aa}rd(1997)}]{Engen1997}
+Engen S, Lilleg{\aa}rd M (1997) Stochastic simulations conditioned on
+  sufficient statistics. Biometrika 84(1):235--240
+
+\bibitem[{Ferrari and Cribari-Neto(2004)}]{FerrariCribariNeto2004}
+Ferrari SLP, Cribari-Neto F (2004) Beta regression for modelling rates and
+  proportions. Journal of Applied Statistics 31(7):799--815.
+  \doi{10.1080/0266476042000214501}
+
+\bibitem[{Fitzmaurice et~al.(2011)Fitzmaurice, Laird, and
+  Ware}]{Fitzmaurice2011}
+Fitzmaurice GM, Laird NM, Ware JH (2011) Applied Longitudinal Analysis, 2nd
+  edn. Wiley, Hoboken, \doi{10.1002/9781119513469}
+
+\bibitem[{Gelman and Hill(2007)}]{GelmanHill2007}
+Gelman A, Hill J (2007) Data Analysis Using Regression and
+  Multilevel/Hierarchical Models. Cambridge University Press, Cambridge,
+  \doi{10.1017/CBO9780511790942}
+
+\bibitem[{Hilden-Minton(1995)}]{HildenMinton1995}
+Hilden-Minton JA (1995) Multilevel diagnostics for mixed and hierarchical
+  linear models. PhD thesis, University of California, Los Angeles, Los Angeles
+
+\bibitem[{Horowitz and Spokoiny(2001)}]{Horowitz2001}
+Horowitz JL, Spokoiny VG (2001) An adaptive, rate-optimal test of a parametric
+  mean-regression model against a nonparametric alternative. Econometrica
+  69(3):599--631
+
+\bibitem[{Kronm{\"u}ller and Barr(2007)}]{Kronmuller2007}
+Kronm{\"u}ller E, Barr DJ (2007) Perspective-free pragmatics: broken precedents
+  and the recovery-from-preemption hypothesis. Journal of Memory and Language
+  56(3):436--455. \doi{10.1016/j.jml.2006.05.002}
+
+\bibitem[{Laird and Ware(1982)}]{Laird82}
+Laird NM, Ware JH (1982) Random-effects models for longitudinal data.
+  Biometrics 38:963--974
+
+\bibitem[{Langsrud(2005)}]{langsrud2005}
+Langsrud {\O} (2005) Rotation tests. Statistics and Computing 15:53--60.
+  \doi{10.1007/s11222-005-4789-5}
+
+\bibitem[{Lin et~al.(2002)Lin, Wei, and Ying}]{Lin02}
+Lin DY, Wei LJ, Ying Z (2002) Model-checking techniques based on cumulative
+  residuals. Biometrics 58:1--12
+
+\bibitem[{Lindqvist and Taraldsen(2005)}]{Lindqvist2005}
+Lindqvist BH, Taraldsen G (2005) Monte {C}arlo conditioning on a sufficient
+  statistic. Biometrika 92(2):451--464
+
+\bibitem[{Loy et~al.(2017)Loy, Hofmann, and Cook}]{Loy2017}
+Loy A, Hofmann H, Cook D (2017) Model choice and diagnostics for linear
+  mixed-effects models using statistics on street corners. Journal of
+  Computational and Graphical Statistics 26(3):478--492
+
+\bibitem[{Nobre and Singer(2007)}]{Nobre2007}
+Nobre JS, Singer JM (2007) Residual analysis for linear mixed models.
+  Biometrical Journal 49(6):863--875
+
+\bibitem[{{\"O}fversten(1993)}]{Ofversten1993}
+{\"O}fversten J (1993) Exact tests for variance components in unbalanced mixed
+  linear models. Biometrics 49(1):45--57
+
+\bibitem[{Pan and Lin(2005)}]{Pan05}
+Pan Z, Lin DY (2005) Goodness-of-fit methods for generalized linear mixed
+  models. Biometrics 61:1000--1009
+
+\bibitem[{Peterlin(2026)}]{asymptoticcalibration}
+Peterlin J (2026) Asymptotic calibration of projected residual processes in
+  multilevel linear mixed models, companion manuscript
+
+\bibitem[{Peterlin et~al.(2023)Peterlin, Kej{\v z}ar, and Blagus}]{LMMpaper}
+Peterlin J, Kej{\v z}ar N, Blagus R (2023) Correct specification of design
+  matrices in linear mixed effects models: tests with graphical representation.
+  TEST 32(1):184--210. \doi{10.1007/s11749-022-00830-1}
+
+\bibitem[{Pinheiro and Bates(2000)}]{Pinheiro2000}
+Pinheiro JC, Bates DM (2000) Mixed-Effects Models in {S} and {S-PLUS}.
+  Springer, New York
+
+\bibitem[{Prater(1956)}]{Prater1956}
+Prater NH (1956) Estimate gasoline yields from crudes. Petroleum Refiner
+  35(5):236--238
+
+\bibitem[{Robinson(1991)}]{Robinson91}
+Robinson GK (1991) That {BLUP} is a good thing: the estimation of random
+  effects. Statistical Science 6:15--32
+
+\bibitem[{Scheipl et~al.(2008)Scheipl, Greven, and
+  K{\"u}chenhoff}]{Scheipl2008}
+Scheipl F, Greven S, K{\"u}chenhoff H (2008) Size and power of tests for a zero
+  random effect variance or polynomial regression in additive and linear mixed
+  models. Computational Statistics \& Data Analysis 52:3283--3299.
+  \doi{10.1016/j.csda.2007.10.022}
+
+\bibitem[{Sch{\"u}tzenmeister and Piepho(2012)}]{Schutzenmeister2012}
+Sch{\"u}tzenmeister A, Piepho HP (2012) Residual analysis of linear mixed
+  models using a simulation approach. Computational Statistics \& Data Analysis
+  56(6):1405--1416
+
+\bibitem[{Searle et~al.(1992)Searle, Casella, and McCulloch}]{Searle1992}
+Searle SR, Casella G, McCulloch CE (1992) Variance Components. Wiley, New York
+
+\bibitem[{Seely and El-Bassiouni(1983)}]{Seely1983}
+Seely JF, El-Bassiouni Y (1983) Applying {W}ald's variance component test. The
+  Annals of Statistics 11(1):197--201
+
+\bibitem[{Stute(1997)}]{stute97}
+Stute W (1997) Nonparametric model checks for regression. The Annals of
+  Statistics 25:613--641
+
+\bibitem[{Su and Wei(1991)}]{Su91}
+Su JQ, Wei LJ (1991) A lack-of-fit test for the mean function in a generalized
+  linear model. Journal of the American Statistical Association 86:420--426
+
+\bibitem[{Venables and Ripley(2002)}]{Venables2002}
+Venables WN, Ripley BD (2002) Modern Applied Statistics with {S}, 4th edn.
+  Springer, New York, \doi{10.1007/978-0-387-21706-2}
+
+\bibitem[{Verbeke and Molenberghs(2013)}]{Verbeke2013}
+Verbeke G, Molenberghs G (2013) The gradient function as an exploratory
+  goodness-of-fit assessment of the random-effects distribution in mixed
+  models. Biostatistics 14(3):477--490
+
+\bibitem[{Westfall and Young(1993)}]{WestfallYoung1993}
+Westfall PH, Young SS (1993) Resampling-Based Multiple Testing: Examples and
+  Methods for $p$-Value Adjustment. Wiley, New York
+
+\end{thebibliography}

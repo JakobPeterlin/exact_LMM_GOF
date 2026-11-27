@@ -1,0 +1,2 @@
+blas,host,julia,threads,files,first_date,last_date,max_rss_GiB
+"LBTConfig([ILP64] libopenblas64_.dylib, [LP64] Accelerate, [ILP64] Accelerate)",Cube.mef.uni-lj.si,1.12.7,1,3840,2026-10-23T17:14:26.322,2026-10-23T21:59:23.181,2.888427734375

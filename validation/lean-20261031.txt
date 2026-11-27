@@ -1,0 +1,13 @@
+Fresh Lean verification — 31 October 2026
+
+Command: PYTHONDONTWRITEBYTECODE=1 make lean
+Both repositories were checked sequentially because their .lake cache is shared.
+
+Build completed successfully (9350 jobs).
+Axiom audit passed for all 3741 project theorems.
+Only propext, Classical.choice, and Quot.sound are permitted.
+PROOF_MAP.md: 1988 mapped theorems audited; all 20 labels of the paper and supplement mapped.
+Environment axiom audit passed for 7248 project declarations.
+
+Audit regression tests: 2 passed (python3 -m unittest discover -s Lean -p test_audit.py).
+No Lean source was changed; manuscript qualifications do not enlarge formal claims.

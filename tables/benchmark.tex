@@ -1,0 +1,39 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Rejection rates at $\alpha=0.05$ of the exact tests $F_E$, $O_E$ and the factor-specific $O_E$ tests with CvM (minimum-$p$ rule over $\lambda=c/I$, $c\in\{1,2,10,100,1000\}$), from this paper's study (the minimum-$p$ CvM entries of Tables~\ref{tab:exact-nested} and~\ref{tab:exact-crossed}), and of the tests that name the alternative, computed by the companion paper on the same 1000 replicates (ML fits, $B=999$): the Wald $z$-test of the $x_1^2$ coefficient in the fitted model augmented by $x_1^2$, and the likelihood-ratio tests $\mathrm{LRT}_l$ of one additional correlated random slope for factor $l$ (reference $\tfrac12\chi^2_k+\tfrac12\chi^2_{k+1}$, $k$ the number of random coefficients of the factor in the fitted model).}
+\label{tab:benchmark}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+design & hypothesis & $n$ & $F_E$ & $O$ & $O_{1}$ & $O_{2}$ & Wald $x_1^2$ & $\mathrm{LRT}_1$ & $\mathrm{LRT}_2$ \\
+\midrule
+\multirow{8}{*}{nested} & \multirow{2}{*}{$H_0$} & 1000 & 0.035 & 0.048 & 0.048 & 0.044 & 0.044 & 0.044$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.056 & 0.048 & 0.050 & 0.035 & 0.053 & 0.042$^{\dagger}$ & 0.032$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted $x_1^2$} & 1000 & 0.191 & 0.063 & 0.068 & 0.067 & 0.536 & 0.042$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.606 & 0.081 & 0.148 & 0.173 & 0.986 & 0.043$^{\dagger}$ & 0.032$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 1} & 1000 & 0.052 & 0.114 & 0.195 & 0.073 & 0.042 & 0.632 & 0.069$^{\dagger}$ \\
+ &  & 4000 & 0.051 & 0.280 & 0.480 & 0.077 & 0.064 & 0.997 & 0.148$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 2} & 1000 & 0.038 & 0.217 & 0.060 & 0.390 & 0.047 & 0.310$^{\dagger}$ & 0.881 \\
+ &  & 4000 & 0.056 & 0.507 & 0.065 & 0.713 & 0.052 & 0.801$^{\dagger}$ & 1.000 \\
+\midrule
+\multirow{8}{*}{crossed} & \multirow{2}{*}{$H_0$} & 1000 & 0.043 & 0.047 & 0.050 & 0.069 & 0.064 & 0.029$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.051 & 0.051 & 0.055 & 0.058 & 0.050 & 0.032$^{\dagger}$ & 0.042$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted $x_1^2$} & 1000 & 0.298 & 0.052 & 0.099 & 0.068 & 0.620 & 0.030$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.815 & 0.068 & 0.304 & 0.131 & 0.998 & 0.030$^{\dagger}$ & 0.043$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 1} & 1000 & 0.045 & 0.072 & 0.292 & 0.063 & 0.069 & 0.916 & 0.028$^{\dagger}$ \\
+ &  & 4000 & 0.059 & 0.163 & 0.691 & 0.056 & 0.061 & 1.000 & 0.041$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 2} & 1000 & 0.051 & 0.084 & 0.044 & 0.279 & 0.061 & 0.032$^{\dagger}$ & 0.917 \\
+ &  & 4000 & 0.056 & 0.159 & 0.053 & 0.695 & 0.050 & 0.031$^{\dagger}$ & 1.000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Monte Carlo standard errors: at most 0.016 (rate 0.5), 0.007 at the nominal level. $O_1$ indexes subjects, $O_2$ centres (nested) or items (crossed). $\mathrm{LRT}_l$ adds the omitted slope of factor $l$ ($x_1$ for subjects, $x_2$ for centres or items; $k=1$, reference $\tfrac12\chi^2_1+\tfrac12\chi^2_2$) when the fitted model lacks it; $^{\dagger}$: the fitted model already contains that slope and a slope of the other covariate, whose true variance is zero, is added ($k=2$, reference $\tfrac12\chi^2_2+\tfrac12\chi^2_3$), so these entries are sizes, or the reaction of the test to a misspecification elsewhere; in the nested design a subject-level slope of $x_2$ contains the omitted centre slope of $x_2$, so $\mathrm{LRT}_1$ in the row ``omitted slope, level 2'' attributes that slope to the wrong level.
+\end{minipage}
+\end{table}

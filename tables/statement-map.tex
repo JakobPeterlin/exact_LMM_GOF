@@ -1,0 +1,23 @@
+\begingroup\footnotesize\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{@{}p{.17\textwidth}>{\raggedright\arraybackslash}p{.78\textwidth}@{}}
+\caption{Statements of the main paper and the Lean modules that verify them; the S-numbered counterparts are listed in the guide at the start of this supplement, \texttt{lean/PROOF\_MAP.md} lists the theorem names and \texttt{lean/STATEMENT\_CHANGES.md} the recorded differences.}
+\label{tab:statement-map}\\
+\toprule
+Main text & Lean modules\\
+\midrule
+\endfirsthead
+\caption[]{(continued)}\\\toprule
+Main text & Lean modules\\
+\midrule
+\endhead
+\bottomrule\endfoot
+Lemma 1 & GLSProjections.\allowbreak combined\_\allowbreak covariance, \allowbreak GLSProjections.\allowbreak inverse\_\allowbreak fixes\_\allowbreak combined, \allowbreak DiagnosticDecomposition.\allowbreak sqrt\_\allowbreak fixes\_\allowbreak combined, \allowbreak DiagnosticDecomposition.\allowbreak whitening\_\allowbreak fixes\_\allowbreak combined, \allowbreak GLSProjections.\allowbreak estimator\_\allowbreak annihilates\_\allowbreak combined, \allowbreak GLSProjections.\allowbreak residual\_\allowbreak fixes\_\allowbreak combined, \allowbreak GLSProjections.\allowbreak predictor\_\allowbreak annihilates\_\allowbreak combined, \allowbreak GeneralProjection.\allowbreak residual\_\allowbreak matrix\_\allowbreak annihilates, \allowbreak ProjectedLikelihood.\allowbreak residual\_\allowbreak quadratic\_\allowbreak decomposition, \allowbreak LikelihoodSummaries.\allowbreak profiled\_\allowbreak quadratic\_\allowbreak summary, \allowbreak LikelihoodSummaries.\allowbreak ml\_\allowbreak objective\_\allowbreak summary, \allowbreak LikelihoodSummaries.\allowbreak reml\_\allowbreak objective\_\allowbreak summary\\
+Proposition 2 & EP.\allowbreak ExactLaw.\allowbreak exact\_\allowbreak main\_\allowbreak prop, \allowbreak EP.\allowbreak ExactLaw.\allowbreak exact\_\allowbreak main\_\allowbreak prop\_\allowbreak fit, \allowbreak EP.\allowbreak ExactLaw.\allowbreak symmetric\_\allowbreak root\_\allowbreak admissible\\
+Proposition 3 & WeakRankCalibration.\allowbreak minp\_\allowbreak exchangeable; the numerical example after it: EP.\allowbreak minp\_\allowbreak example\_\allowbreak B999\\
+Theorem 4 & EP.\allowbreak ExactInstances.\allowbreak exact\_\allowbreak main\_\allowbreak single, \allowbreak EP.\allowbreak ExactInstances.\allowbreak exact\_\allowbreak main\_\allowbreak minp\\
+Corollary 5 & EP.\allowbreak ExactInstances.\allowbreak joint\_\allowbreak main\\
+Corollary 6 & EP.\allowbreak ExactInstances.\allowbreak blind\_\allowbreak main, \allowbreak EP.\allowbreak ExactInstances.\allowbreak blind\_\allowbreak main\_\allowbreak single\\
+Proposition 7 & EP.\allowbreak ExactMean.\allowbreak prop\_\allowbreak mean\_\allowbreak main\\
+Theorem 8 & bound: EP.\allowbreak RateML.\allowbreak power\_\allowbreak whole\_\allowbreak line\_\allowbreak ml, \allowbreak EP.\allowbreak RateML.\allowbreak power\_\allowbreak grid\_\allowbreak ml, \allowbreak EP.\allowbreak RateML.\allowbreak power\_\allowbreak bound\_\allowbreak rms\_\allowbreak ml; consistency: EP.\allowbreak RateJoint.\allowbreak ks\_\allowbreak joint, \allowbreak EP.\allowbreak RateJoint.\allowbreak grid\_\allowbreak joint, \allowbreak EP.\allowbreak RateJoint.\allowbreak rms\_\allowbreak joint; minimum-p rule: EP.\allowbreak RateML.\allowbreak power\_\allowbreak bound\_\allowbreak minp\_\allowbreak ml, \allowbreak EP.\allowbreak RateColumns.\allowbreak minp\_\allowbreak ks\_\allowbreak joint, \allowbreak EP.\allowbreak RateColumns.\allowbreak minp\_\allowbreak grid\_\allowbreak joint, \allowbreak EP.\allowbreak RateColumns.\allowbreak minp\_\allowbreak rms\_\allowbreak joint\\
+\end{longtable}
+\endgroup

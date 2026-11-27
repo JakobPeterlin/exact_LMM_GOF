@@ -1,0 +1,80 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Barr et~al.(2013)Barr, Levy, Scheepers, and Tily]{Barr2013}
+D.~J. Barr, R.~Levy, C.~Scheepers, and H.~J. Tily.
+\newblock Random effects structure for confirmatory hypothesis testing: keep it
+  maximal.
+\newblock \emph{Journal of Memory and Language}, 68\penalty0 (3):\penalty0
+  255--278, 2013.
+\newblock \doi{10.1016/j.jml.2012.11.001}.
+
+\bibitem[Bates et~al.(2015)Bates, Kliegl, Vasishth, and Baayen]{Bates2015}
+D.~Bates, R.~Kliegl, S.~Vasishth, and H.~Baayen.
+\newblock Parsimonious mixed models.
+\newblock arXiv:1506.04967, 2015.
+\newblock Version 2, revised 26 May 2018.
+
+\bibitem[Box(1950)]{Box1950}
+G.~E.~P. Box.
+\newblock Problems in the analysis of growth and wear curves.
+\newblock \emph{Biometrics}, 6\penalty0 (4):\penalty0 362--389, 1950.
+\newblock \doi{10.2307/3001781}.
+
+\bibitem[{de Moura} and Ullrich(2021)]{Moura2021}
+L.~{de Moura} and S.~Ullrich.
+\newblock The {Lean} 4 theorem prover and programming language.
+\newblock In A.~Platzer and G.~Sutcliffe, editors, \emph{Automated Deduction --
+  CADE 28}, volume 12699 of \emph{Lecture Notes in Computer Science}, pages
+  625--635, Cham, 2021. Springer.
+
+\bibitem[Fitzmaurice et~al.(2011)Fitzmaurice, Laird, and Ware]{Fitzmaurice2011}
+G.~M. Fitzmaurice, N.~M. Laird, and J.~H. Ware.
+\newblock \emph{Applied Longitudinal Analysis}.
+\newblock Wiley, Hoboken, 2nd edition, 2011.
+\newblock \doi{10.1002/9781119513469}.
+
+\bibitem[Kronm{\"u}ller and Barr(2007)]{Kronmuller2007}
+E.~Kronm{\"u}ller and D.~J. Barr.
+\newblock Perspective-free pragmatics: broken precedents and the
+  recovery-from-preemption hypothesis.
+\newblock \emph{Journal of Memory and Language}, 56\penalty0 (3):\penalty0
+  436--455, 2007.
+\newblock \doi{10.1016/j.jml.2006.05.002}.
+
+\bibitem[Peterlin et~al.(2023)Peterlin, Kej{\v z}ar, and Blagus]{LMMpaper}
+J.~Peterlin, N.~Kej{\v z}ar, and R.~Blagus.
+\newblock Correct specification of design matrices in linear mixed effects
+  models: tests with graphical representation.
+\newblock \emph{TEST}, 32\penalty0 (1):\penalty0 184--210, 2023.
+\newblock \doi{10.1007/s11749-022-00830-1}.
+
+\bibitem[Peterlin(2026)]{asymptoticcalibration}
+Jakob Peterlin.
+\newblock Asymptotic calibration of projected residual processes in multilevel
+  linear mixed models.
+\newblock Companion manuscript, 2026.
+
+\bibitem[{The mathlib Community}(2020)]{Mathlib2020}
+{The mathlib Community}.
+\newblock The {Lean} mathematical library.
+\newblock In \emph{Proceedings of the 9th ACM SIGPLAN International Conference
+  on Certified Programs and Proofs}, pages 367--381, New York, 2020. ACM.
+
+\bibitem[van~der Vaart and Wellner(1996)]{vdVW}
+A.~W. van~der Vaart and J.~A. Wellner.
+\newblock \emph{Weak Convergence and Empirical Processes: With Applications to
+  Statistics}.
+\newblock Springer, New York, 1996.
+
+\bibitem[Venables and Ripley(2002)]{Venables2002}
+W.~N. Venables and B.~D. Ripley.
+\newblock \emph{Modern Applied Statistics with {S}}.
+\newblock Springer, New York, 4th edition, 2002.
+\newblock \doi{10.1007/978-0-387-21706-2}.
+
+\end{thebibliography}

@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Goodness-of-fit $p$-values for \texttt{kb07} with REML fits (Kolmogorov--Smirnov/Cram\'er--von Mises, $B=999$, the same secondary draws as the ML analysis). I denotes indicator weights and D the data-driven scale (minimum-$p$ rule).}
+\label{tab:kb07-reml}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Model & Weights & $F$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ \\
+\midrule
+Intercepts & I & 0.801/0.804 & 0.001/0.001 & 0.900/0.961 & 0.001/0.001 \\
+ & D & 0.801/0.806 & 0.001/0.002 & 0.876/0.825 & 0.001/0.001 \\
+\addlinespace[2pt]
+Item slope & I & 0.816/0.786 & 0.530/0.600 & 0.893/0.962 & 0.864/0.829 \\
+ & D & 0.816/0.790 & 0.340/0.221 & 0.923/0.900 & 0.968/0.950 \\
+\addlinespace[2pt]
+Subject and item slopes & I & 0.615/0.615 & 0.242/0.392 & 0.780/0.635 & 0.743/0.864 \\
+ & D & 0.615/0.619 & 0.155/0.091 & 0.916/0.750 & 0.922/0.933 \\
+\addlinespace[2pt]
+Item slopes, all factors & I & 0.831/0.815 & 0.615/0.577 & 0.836/0.917 & 0.512/0.657 \\
+ & D & 0.831/0.818 & 0.230/0.143 & 0.796/0.729 & 0.759/0.874 \\
+\addlinespace[2pt]
+Maximal, zero correl. & I & 0.855/0.857 & 0.065/0.091 & \textemdash & \textemdash \\
+ & D & 0.855/0.863 & 0.052/0.052 & \textemdash & \textemdash \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Dashes denote identically zero level-specific processes, as in the ML table.
+\end{minipage}
+\end{table}

@@ -1,0 +1,556 @@
+\section{Behaviour under alternatives}
+\label{sec:si-detection}\label{sec:alternatives}
+
+This section proves Theorem~\ref{M-thm:consistency-main} and
+Proposition~\ref{M-prop:mean-main} of the paper. The power bound for the
+exact tests comes first. It holds for every data set and needs no
+condition on the secondary processes, because their conditional law is
+known. Conditions (P1)--(P3) of Section~\ref{sec:alternative-conditions}
+then make the primary statistic grow at least at rate $\sqrt n$ under a
+nonvanishing mean drift. This gives consistency of the exact tests
+(Corollary~\ref{cor:exact-consistency}) and, under further conditions on
+the secondary processes, consistency with Gaussian draws
+(Theorem~\ref{thm:power}). Pure covariance alternatives can instead act
+through variance growth, which these conditions do not cover.
+
+\subsection{A finite-sample power bound for the exact tests}
+\label{sec:exact-power}
+The secondary processes of the exact tests are rotations, generated from
+uniform directions, so
+their conditional law given the data is the same whatever distribution
+generated the data. This subsection turns that fact into a bound on the
+probability that a secondary statistic reaches the primary one. Nothing
+is assumed about the data: every statement holds for a fixed response
+vector, and probabilities and expectations are taken over the Monte Carlo
+draws only.
+
+Fix $n$, a response $\bm y_n$ with $\bm R_n\bm y_n\ne\bm0$, so that
+$r_n=\rank(\bm R_n)\ge1$, a value $\widehat\sigma>0$, an ordering vector
+$\widehat{\bm y}_n^a$ and a scale $\lambda\in(0,\infty]$. They may be any
+functions of $\bm y_n$ and are constants under $\Es$. For a mark vector
+$\bm m\in\R^n$ write
+\[
+ w_{\bm m}(t)=n^{-1/2}\Sigf{\widehat{\bm y}_n^a}{t}^{\mathsf T}\bm m
+\]
+for its path. As in Section~\ref{M-sec:model} of the paper let
+$\bm z_0=\widehat\sigma^{-1}\bm R_n\bm y_n$ and
+$d_n=\|\bm z_0\|/\sqrt{r_n}$, and let $\bm c_a$ be the offset: $\bm0$ for
+a projected process and $\bm c_F$ of Proposition~\ref{prop:exact-F} for
+$F$. The primary path is $\widehat W_n^a=w_{\bm c_a+\bm z_0}$, and the
+secondary paths are $w_{\bm c_a+\bm z_b}$ with
+$\bm z_b=\|\bm z_0\|\bm R_n\bm\xi_b/\|\bm R_n\bm\xi_b\|$ for independent
+$\bm\xi_b\sim N(\bm0,\bm I_n)$, $b=1,\ldots,B$.
+
+Let $T$ be a statistic of one of two kinds: a \emph{supremum statistic}
+$\sup_{t\in\mathcal T}|w(t)|$ over a countable set $\mathcal T$ of
+thresholds, or a \emph{root mean square statistic}
+$\{\int w^2\,d\mu\}^{1/2}$ for a probability measure $\mu$ on $\R$; the
+set $\mathcal T$ and the measure $\mu$ may depend on $\bm y_n$. The grid
+statistics $K_n$ and $C_n^{1/2}$ of \eqref{eq:implemented-statistics} are
+of these kinds, and so are $\Tks$ and $\Tcvm$ of
+\eqref{eq:test-statistics}, because a path is continuous for
+$\lambda<\infty$ and takes finitely many values for $\lambda=\infty$.
+Every such $T$ is a seminorm on paths. Put $C_T=1$ for a root mean square
+statistic and $C_T=2$ for a supremum statistic.
+
+\begin{lemma}[Mean square of the secondary statistics under rotations]
+\label{lem:exact-secondary-moment}
+In this setting let
+$\bm z=\|\bm z_0\|\bm R_n\bm\xi/\|\bm R_n\bm\xi\|$ with
+$\bm\xi\sim N(\bm0,\bm I_n)$, and write
+$\bm s_t=\Sigf{\widehat{\bm y}_n^a}{t}$. Then
+$\Es\{w_{\bm z}(t)^2\}=d_n^2\,n^{-1}\bm s_t^{\mathsf T}\bm R_n\bm s_t\le d_n^2$
+for every $t$, and $\Es\{T(w_{\bm z})^2\}\le C_Td_n^2$.
+\end{lemma}
+\begin{proof}
+The direction $\bm u=\bm R_n\bm\xi/\|\bm R_n\bm\xi\|$ is uniform on the
+unit sphere of $\operatorname{ran}(\bm R_n)$ and independent of
+$\|\bm R_n\bm\xi\|$, whose square has the $\chi^2_{r_n}$ law. Its second
+moment matrix commutes with every rotation of
+$\operatorname{ran}(\bm R_n)$ and has trace one, so
+$\Es(\bm u\bm u^{\mathsf T})=\bm R_n/r_n$. Hence
+\[
+ \Es\{w_{\bm z}(t)^2\}
+ =\frac{\|\bm z_0\|^2}{n\,r_n}\bm s_t^{\mathsf T}\bm R_n\bm s_t
+ =d_n^2\,\frac1n\bm s_t^{\mathsf T}\bm R_n\bm s_t\le d_n^2,
+\]
+because $\bm R_n$ is a projection and the weights lie in $[0,1]$.
+Integrating over $\mu$ proves the claim for a root mean square statistic.
+
+For a supremum statistic let
+$G(t)=n^{-1/2}\bm s_t^{\mathsf T}\bm R_n\bm\xi$, the projected path of a
+Gaussian draw. Then $G=\|\bm R_n\bm\xi\|\,w_{\bm u}$ and
+$w_{\bm z}=\|\bm z_0\|\,w_{\bm u}$, so the independence of length and
+direction gives
+\[
+ \Es\{T(G)^2\}=r_n\,\Es\{T(w_{\bm u})^2\},\qquad
+ \Es\{T(w_{\bm z})^2\}=\|\bm z_0\|^2\,\Es\{T(w_{\bm u})^2\}
+ =d_n^2\,\Es\{T(G)^2\}.
+\]
+It remains to bound $\Es\{T(G)^2\}$ for the supremum statistic.
+Sort the observations by their fitted ordering, resolving ties arbitrarily.
+In this order every $\bm s_t$ is nonincreasing with entries in $[0,1]$.
+Summation by parts expresses $\bm s_t^{\mathsf T}x$ as a weighted sum of the
+prefix sums of $x$, with nonnegative weights of total at most one. Thus all
+thresholds are bounded by $M(x)=\max_{0\le k\le n}|\sum_{i\le k}x_i|$.
+Put $U=2\bm R_n-I$. Since $U$ is orthogonal, $U\bm\xi$ has the same law
+as $\bm\xi$. Convexity of $M^2$ at their midpoint gives
+$\Es M(\bm R_n\bm\xi)^2\le\Es M(\bm\xi)^2$.
+For $v>0$, reflect the signs of the remaining Gaussian increments after the
+first prefix with absolute sum exceeding $v$. The prefix is unchanged and
+the two terminal sums have that prefix as their midpoint, so at least one
+has absolute value exceeding $v$. Reflection preserves the law on each
+first-crossing event, giving
+$\Pr\{M(\bm\xi)>v\}\le2\Pr\{|\sum_i\xi_i|>v\}$.
+Integrating the squared tails gives $\Es M(\bm\xi)^2\le 2n$.
+Together with the radial identity this gives $C_T=2$.
+\end{proof}
+
+\begin{theorem}[Power bound for the exact tests]
+\label{thm:exact-power}
+In the setting above let $T_0=T(\widehat W_n^a)$,
+$T_b=T(w_{\bm c_a+\bm z_b})$, $P_c=w_{\bm c_a}$ and
+$\Delta_n=\{T_0-T(P_c)\}_+$, and let $\widehat p$ be the Monte Carlo
+$p$-value \eqref{M-eq:mc-main} of the paper. With the convention
+$1/0=\infty$:
+\begin{enumerate}[label=(\roman*)]
+\item $\Prs(T_b\ge T_0)\le C_Td_n^2/\Delta_n^2$ for every $b$, and
+$\Prs\{\widehat p>1/(B+1)\}\le B\,C_Td_n^2/\Delta_n^2$.
+\item If $\widehat\sigma^2\ge\|\bm R_n\bm y_n\|^2/n$, then
+$d_n^2\le n/r_n$ and, with $\tau_n=\Delta_n/\sqrt n$,
+\[
+ \Prs\{\widehat p>1/(B+1)\}\le\frac{B\,C_T}{r_n\tau_n^2}.
+\]
+This covers ML and REML fits, whose error variance is the profiled value
+$\widehat\sigma^2=\nu^{-1}(\bm y_n-\bm X_n\widehat{\bm\beta})^{\mathsf T}
+\widehat{\bm V}_n^{-1}(\bm y_n-\bm X_n\widehat{\bm\beta})$ with $\nu=n$
+and $\nu=n-p$, respectively.
+\item For the minimum-$p$ rule \eqref{M-eq:minp-main} over $J$ columns,
+each with its own process, statistic and scale and all using the same
+draws, $\widehat p_{\min}\le J/(B+1)$ on the event that the primary
+statistic of one column strictly exceeds all its secondary statistics.
+Hence $\Prs\{\widehat p_{\min}>J/(B+1)\}$ is at most the smallest of the
+$J$ single-column bounds in \textup{(i)} and \textup{(ii)}.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) By the triangle inequality $T_b\le T(P_c)+T(w_{\bm z_b})$, so
+$T_b\ge T_0$ implies $T(w_{\bm z_b})\ge T_0-T(P_c)$. If $\Delta_n>0$,
+Markov's inequality and Lemma~\ref{lem:exact-secondary-moment} give
+$\Prs(T_b\ge T_0)\le\Es\{T(w_{\bm z_b})^2\}/\Delta_n^2
+\le C_Td_n^2/\Delta_n^2$; if $\Delta_n=0$ there is nothing to prove. The
+$p$-value exceeds $1/(B+1)$ exactly when some $T_b\ge T_0$, and the union
+bound over $b$ gives the second claim.
+
+(ii) $d_n^2=\|\bm R_n\bm y_n\|^2/(\widehat\sigma^2r_n)\le n/r_n$. For the
+profiled variance, identity \eqref{M-eq:likelihood-split} of the paper at
+$\bm\gamma=\widehat{\bm\beta}$ gives
+$\nu\widehat\sigma^2\ge\|\bm R_n\bm y_n\|^2$, and $\nu\le n$.
+
+(iii) On that event the primary row has marginal $p$-value $1/(B+1)$ in
+the column concerned, so $M_0=1/(B+1)$, the smallest possible value. A
+row $b$ has $M_b\le M_0$ only if it is the strict maximum of some column,
+and each column has at most one strict maximum. At most $J$ rows therefore
+count in $\widehat p_{\min}$, the primary row among them.
+\end{proof}
+
+For a projected process the offset is zero and $\tau_n$ is the height of
+the primary path divided by $\sqrt n$. Under the null hypothesis that
+height is of order $d_n$, so $r_n\tau_n^2$ stays bounded and the bound is
+uninformative, as it must be. With $r_n$ bounded the bound does not tend
+to zero either: a small residual space limits power as well as producing
+ties. For $F$ the offset path is common to the primary and every secondary
+process, and only the excess of the primary statistic over it enters.
+
+The constants are not sharp, and the bounds serve through their rate in
+$r_n\tau_n^2$, not as power calculations. For a root mean square statistic
+Lemma~\ref{lem:exact-secondary-moment} gives the exact value
+$\Es\{T(w_{\bm z})^2\}=d_n^2\int n^{-1}\bm s_t^{\mathsf T}\bm R_n\bm s_t\,d\mu(t)$,
+which can be computed from the data, may replace $C_Td_n^2$ in
+Theorem~\ref{thm:exact-power}(i) and is often much smaller than $d_n^2$.
+
+\subsection{Consistency from a nonvanishing mean signal}
+The proof bounds the primary statistic from below using (P1)--(P3). For
+Gaussian draws it bounds the secondary statistic from
+above using (S0), (S1) and (P0); for the exact tests
+Theorem~\ref{thm:exact-power} replaces that step
+(Corollary~\ref{cor:exact-consistency}). The grid condition (P1-G)
+transfers the first bound to the implemented statistic when the weights
+are smooth.
+
+The theorem follows the consistency result of the companion paper
+\citep[Theorem~10]{asymptoticcalibration} and adds the whitened process
+$F$. It is restated here with its proof because
+Corollary~\ref{cor:exact-consistency} uses the first step of that proof.
+
+\begin{theorem}[Consistency for Gaussian draws]
+\label{thm:power}
+For the secondary processes from Gaussian draws, assume \textup{(M1)},
+that the estimates satisfy \textup{(S0)},
+\textup{(S1)} and \textup{(P0)}, and that the data satisfy
+\eqref{eq:alternative-model} and \textup{(P1)--(P3)} for the process $a$.
+Then
+\[
+ n^{-1/2}\Tks(\widehat W_n^a)\ge c_m/2
+ \quad\text{with probability tending to one},
+\]
+whereas $\Tks(\widehat W_n^{a\#})$ is conditionally tight in the $O_p$
+sense: for every $\varepsilon,\eta>0$ there is $R<\infty$ with
+\[
+ \Pro\bigl\{\Prs(\Tks(\widehat W_n^{a\#})>R)>\varepsilon\bigr\}<\eta
+ \quad\text{for all sufficiently large }n.
+\]
+Consequently
+$p_n^a\convP0$ for the Kolmogorov--Smirnov test, and
+$\Pr(\widehat p_n^a\le\alpha)\to1$ for the Monte Carlo $p$-value with fixed $B$ whenever
+$\alpha(B+1)\ge1$.  The same conclusions hold with the implemented
+statistic $K_n$ of \eqref{eq:implemented-statistics} in place of $\Tks$:
+for $\lambda=\infty$ without further conditions, and for $\lambda<\infty$
+under \textup{(P1-G)}.
+\end{theorem}
+
+\begin{proof}[Proof of Theorem~\ref{thm:power}]
+\emph{Primary statistic.}  By (P3), (P2) and (P1), with probability
+tending to one,
+\begin{align*}
+ n^{-1/2}\Tks(\widehat W_n^a)
+ &\ge n^{-1/2}|\widehat W_n^a(t_n)|
+ \ge n^{-1/2}|W_n^{a*}(t_n)|-c_m/4\\
+ &=\Bigl|\frac1n\Sigf{\bm y_n^{a*}}{t_n}^{\mathsf T}\bm e_n^{a*}\Bigr|-c_m/4
+ \ge|m_n^a(t_n)|-c_m/2\ge c_m/2.
+\end{align*}
+
+\emph{The implemented statistic.}  For every path $K_n(w)\le\Tks(w)$, and
+for $\lambda=\infty$ the two coincide on the primary and on the secondary
+paths, which are indicator paths with the ordering $\widehat{\bm y}_n^a$, by
+Lemma~\ref{lem:implemented-indicator}; nothing is then to be proved.  For
+$\lambda<\infty$, with probability tending to one $|m_n^a(t_n)|\ge c_m$ by
+(P1) and each of
+$|n^{-1/2}W_n^{a*}(t_n)-m_n^a(t_n)|$,
+$n^{-1/2}\sup_t|\widehat W_n^a(t)-W_n^{a*}(t)|$ and
+$n^{-1/2}|\widehat W_n^a(g_n)-\widehat W_n^a(t_n)|$ is at most $c_m/6$, by
+(P2), (P3) and (P1-G), so that
+\[
+ n^{-1/2}K_n(\widehat W_n^a)\ge n^{-1/2}|\widehat W_n^a(g_n)|
+ \ge|m_n^a(t_n)|-3\cdot\frac{c_m}6\ge\frac{c_m}2 .
+\]
+The conditional tightness proved next holds a fortiori for
+$K_n(\widehat W_n^{a\#})\le\Tks(\widehat W_n^{a\#})$, and the $p$-value
+argument applies verbatim with $K_n$ in place of $\Tks$.
+
+\emph{Secondary statistic.}  On the feasible event of (S0),
+\eqref{eq:secondary-identity} gives
+$\Tks(\widehat W_n^{a\#})\le\sup_t|W_n^{a\#}(t)|
+ +\sup_t\norm{\widehat{\bm A}_n^a(t)}\norm{\bm S_n^\#}$.  Conditionally
+on the data, $W_n^{a\#}$ is centered Gaussian with increment semimetric
+$\widehat\rho_{n,a}$, which satisfies
+\eqref{eq:universal-modulus-secondary}, and $W_n^{a\#}(t_0)=0$ for any
+$t_0$ below $\min_i\widehat y_{n,i}^a-1/\lambda$ (below
+$\min_i\widehat y_{n,i}^a$ for $\lambda=\infty$).
+Lemma~\ref{lem:anchored-supremum} therefore gives
+$\Prs\{\sup_t|W_n^{a\#}(t)|>96k+160\}\le60\cdot2^{-k}$ for every $k$,
+surely on the feasible event.  Next, since every coordinate of
+$\Sigf{\widehat{\bm y}_n^a}{t}$ lies in $[0,1]$,
+$\norm{\Sigf{\widehat{\bm y}_n^a}{t}}\le\sqrt n$ and
+\[
+ \sup_t\norm{\widehat{\bm A}_n^a(t)}
+ \le\frac1{\widehat\sigma n}\norm{\bm X_n^{\mathsf T}(\widehat{\bm B}_n^a)^{\mathsf T}}_{\mathrm{op}}\sqrt n
+ =\widehat\sigma^{-1}n^{-1/2}\norm{\widehat{\bm B}_n^a\bm X_n}_{\mathrm{op}}
+ =O_p(1)
+\]
+by (P0), while $\bm S_n^\#=\bm T_n^\#+o_{p,\#}(1)$ is conditionally tight
+by (S1).  Given $\varepsilon,\eta>0$, choose $k$ with
+$60\cdot2^{-k}<\varepsilon/3$, a constant $C_A$ with
+$\Pr\{\sup_t\norm{\widehat{\bm A}_n^a(t)}>C_A\}<\eta/4$ eventually, and $M$
+with $\Pr\{\Prs(\norm{\bm T_n^\#}>M)>\varepsilon/3\}\to0$; put
+$R=96k+160+C_A(M+1)$. Outside the union of the infeasible event, the event
+$\{\sup_t\norm{\widehat{\bm A}_n^a(t)}>C_A\}$, and the two events
+$\{\Prs(\norm{\bm T_n^\#}>M)>\varepsilon/3\}$ and
+$\{\Prs(\norm{\bm S_n^\#-\bm T_n^\#}>1)>\varepsilon/3\}$, the three bounds
+give $\Prs\{\Tks(\widehat W_n^{a\#})>R\}\le\varepsilon$, and the union has
+probability less than $\eta$ for all large $n$.  This is the $O_p$ form of
+conditional tightness; if the coefficient bound holds with probability
+tending to one for a fixed $C_A$, the same argument gives the stronger form.
+
+\emph{$p$-values.}  Given $\varepsilon,\eta>0$, take $R$ from the
+conditional tightness statement at tolerances $(\varepsilon,\eta/2)$.  For
+all large $n$, $c_m\sqrt n/2\ge R+1$, so
+$p_n^a\le\Prs\{\Tks(\widehat W_n^{a\#})>R\}$ on the event
+$\{\Tks(\widehat W_n^a)\ge c_m\sqrt n/2\}$, whose complement has probability
+less than $\eta/2$ eventually; hence
+$\Pro(p_n^a>\varepsilon)<\eta$ for all large $n$, and since $\eta$ is
+arbitrary, $p_n^a\convP0$.  For the Monte
+Carlo version with fixed $B$, $\widehat p_n^a\le\alpha$ holds whenever all $B$
+secondary statistics are strictly below $\Tks(\widehat W_n^a)$ and
+$1/(B+1)\le\alpha$; the conditional probability of the former tends to
+one in probability by the same argument.
+\end{proof}
+
+\paragraph{The form of conditional tightness.}
+The conditional tightness of the secondary statistic uses only (S0),
+(S1) and (P0): it does not depend on the truth of the null hypothesis.
+With (P0) in its $O_p(1)$ form, only the displayed $O_p$ form of
+conditional tightness is available, because an $O_p(1)$ conditional
+variance does not bound a conditional tail probability uniformly. For
+example, a conditionally centered Gaussian score with conditional
+variance $V\sim\operatorname{Exp}(1)$ has $O_p(1)$ variance, yet for
+$0<\varepsilon<1$ the probability
+$\Pro\{\Prs(|T_n^\#|>R)>\varepsilon\}$ is a positive constant for every
+finite $R$. The $O_p$ form suffices for the $p$-value
+conclusion.  If
+$\widehat\sigma^{-1}n^{-1/2}\norm{\widehat{\bm B}_n^a\bm X_n}_{\mathrm{op}}$
+is bounded by a constant with probability tending to one, the stronger
+form $\Pro\{\Prs(\Tks(\widehat W_n^{a\#})>R)>\varepsilon\}\to0$ holds.
+\subsection{Root-CvM statistics and consistency of the exact tests}
+\label{sec:exact-power-extension}
+
+\paragraph{Root-CvM statistics.}
+Let $\mu_n$ be either the raw grid measure $Q_n$ of
+Section~\ref{sec:implemented-statistics} or the smoothed probability measure
+defined by $\widehat F_n^a$. The root statistic is
+$\|W\|_{L^2(\mu_n)}$; for the raw grid it equals $C_n(W)^{1/2}$.
+The same consistency argument applies if (P1) and (P2) are replaced, for
+some constant $c_m>0$, by
+\[
+ \Pr\left\{\int m_n^a(t)^2\,d\mu_n(t)\ge c_m\right\}\to1,\qquad
+ \sup_t\left|\frac1n\Sigf{\bm y_n^{a*}}{t}^{\mathsf T}\bm e_n^{a*}
+              -m_n^a(t)\right|\convP0.
+\]
+These conditions require a signal over a set with sufficient measure,
+rather than at just one threshold. Together with (P3), uniform
+concentration gives
+$\sup_t|n^{-1/2}\widehat W_n^a(t)-m_n^a(t)|\convP0$. Hence
+\begin{align*}
+ n^{-1/2}\|\widehat W_n^a\|_{L^2(\mu_n)}
+ &\ge\|m_n^a\|_{L^2(\mu_n)}
+       -\sup_t|n^{-1/2}\widehat W_n^a(t)-m_n^a(t)|\\
+ &\ge\sqrt{c_m}-o_p(1)
+\end{align*}
+with probability tending to one. For the secondary draws,
+\[
+ \|\widehat W_n^{a\#}\|_{L^2(\mu_n)}
+ \le\Tks(\widehat W_n^{a\#}),
+\]
+because $\mu_n$ is a probability measure. Conditional tightness therefore
+transfers from the KS statistic, and the same rank argument applies.
+Lean proves this variant from the conditional tightness of the KS
+statistic, for the conditional $p$-value $p_n^a$ and for the Monte Carlo
+$p$-value with fixed $B$.
+
+\paragraph{Consistency of the exact tests.}
+The primary statistic is the same for both references, so its growth under
+(P1)--(P3) combines directly with Theorem~\ref{thm:exact-power}.
+
+\begin{corollary}[Consistency of the exact tests]
+\label{cor:exact-consistency}
+Let the data satisfy \eqref{eq:alternative-model}, let the fit be ML or
+REML, let $B$ be fixed with $\alpha(B+1)\ge1$, and suppose
+$r_n\to\infty$.
+\begin{enumerate}[label=(\alph*)]
+\item If \textup{(P1)--(P3)} hold for a projected process $a$, the exact
+KS test of that process satisfies $\Pr(\widehat p\le\alpha)\to1$; for the
+grid statistic $K_n$ at a finite scale assume \textup{(P1-G)} as well.
+\item Under \textup{(P3)} and the two root-CvM conditions displayed above,
+the same holds for the exact root-CvM test of a projected process.
+\item For $F_E$ the conclusions of \textup{(a)} and \textup{(b)} hold if,
+in addition, $n^{-1/2}\{T(\widehat W_n^F)-T(P_c)\}\ge\delta$ with
+probability tending to one for some $\delta>0$, where $P_c$ is the offset
+path of Theorem~\ref{thm:exact-power}.
+\end{enumerate}
+In each case $\Pr\{\widehat p>1/(B+1)\}\le B\,C_T/(r_n\delta^2)+o(1)$,
+with $\delta=c_m/2$ in \textup{(a)} and any $\delta<\sqrt{c_m}$ in
+\textup{(b)}.
+\end{corollary}
+\begin{proof}
+The first step of the proof of Theorem~\ref{thm:power} uses only
+(P1)--(P3), together with (P1-G) for $K_n$ at a finite scale, and shows
+that $n^{-1/2}T(\widehat W_n^a)\ge c_m/2$ with probability tending to
+one. The root-CvM paragraph above gives
+$n^{-1/2}T(\widehat W_n^a)\ge\sqrt{c_m}-o_p(1)$. For a projected process
+the offset is zero, so $\tau_n\ge\delta$ with probability tending to one;
+for $F_E$ this is the additional assumption. On that event
+Theorem~\ref{thm:exact-power}(ii) bounds the conditional probability of
+$\{\widehat p>1/(B+1)\}$ by $B\,C_T/(r_n\delta^2)$, and
+$1/(B+1)\le\alpha$.
+\end{proof}
+
+Unlike Theorem~\ref{thm:power}, the corollary needs neither (S0), (S1) nor
+(P0), and the bound $d_n^2\le n/r_n$ makes any separate condition on the
+residual radius unnecessary. The offset condition in (c) cannot be
+dropped. A mean departure inside $\col[\bm X_n,\bm Z_n]$ changes the $F$
+path through its offset only, and $F_E$ then keeps rejection probability
+at most $\lfloor\alpha(B+1)\rfloor/(B+1)$, by the argument of
+Corollary~\ref{M-cor:blind-main} of the paper. For the minimum-$p$ rule
+over $J$ columns, Theorem~\ref{thm:exact-power}(iii) gives the same
+conclusions when one column satisfies the conditions and
+$J\le\alpha(B+1)$.
+
+\subsection{Interpreting and calculating the mean function}
+
+\paragraph{Conditional moments and their scope.}
+For integrable real $U$ and real $T$, mean independence
+$\mathbb E(U\mid T)=0$ is equivalent to
+$\mathbb E\{U1\{T\le t\}\}=0$ for every real $t$. The forward implication
+is the tower property. For the converse, the finite signed measure
+$\nu(A)=\mathbb E\{U1\{T\in A\}\}$ vanishes on all lower half-lines;
+dominated convergence gives $\nu(\mathbb R)=0$, and uniqueness of finite
+measures on the generating half-lines, applied to its positive and negative
+parts, gives $\nu=0$. This is the defining integral property of the zero
+conditional expectation. The same argument applies conditionally on the
+design.
+
+To interpret a pooled process, let $I$ be uniform on $\{1,\ldots,n\}$ and
+independent of the data. At indicator weights its mean function is
+\[
+ m_n^a(t)=\mathbb E\{e_{n,I}^{a*}
+             1\{y_{n,I}^{a*}\le t\}\mid\mathcal D_n\}.
+\]
+Thus $m_n^a\equiv0$ characterises mean independence of this pooled
+mark from its ordering, conditionally on the design. It need not imply
+mean independence for every individual observation: different conditional
+moments can cancel. A finite smoothing scale averages these indicator
+moments over translated thresholds. These are statements about the
+population quantities at $\bm\theta_n^*$; the primary process additionally
+contains parameter-estimation effects.
+
+Neither zero mean nor mean independence determines the covariance kernel
+of the process or its conditional law. Accordingly, this interpretation
+does not enlarge the null class of the calibration theorems. Calibration by Gaussian
+draws requires agreement of the primary and secondary limits;
+the exact projected construction uses conditional spherical symmetry.
+An excessive rejection rate under a misspecified covariance cannot be
+called power against mean dependence solely because the statistic is a
+cumulative residual process. Conversely, a nonvanishing mean function
+gives Theorem~\ref{thm:power} under its concentration and estimation
+conditions. Rejection can also be driven by variance alone, with a zero
+oracle mean function; the results of this section do not cover that route.
+
+
+\paragraph{Gaussian mean functions.}
+The following proposition identifies the mean function under Gaussian
+alternatives.  It separates the effect of a misspecified mean from that of
+a misspecified covariance, and it exhibits the role of the exact
+orthogonality in \citet[Supplement, Lemma S2]{asymptoticcalibration}. Under the null hypothesis
+the covariance term vanishes identically. For the projected processes the
+statement coincides with \citet[Proposition~9]{asymptoticcalibration}; it is
+repeated here because the paper needs the whitened process $F$ as well.
+
+\begin{proposition}[Mean functions under Gaussian alternatives]
+\label{prop:mean-function}
+Assume \eqref{eq:alternative-model} with
+$\bm\eta_n\mid\Dn\sim N(\bm0,\bm\Omega_n)$.  Fix $a\in\lab$ and write
+$\bm J_n^a=\bm0$ for $a=F$ and $\bm J_n^a=\bm H_{n,S}^*$ for $a=O_S$,
+so that $\bm y_n^{a*}=\bm X_n\bm\beta_n^*+\bm J_n^a\bm e_n^*$.  Define the
+bias and mark--ordering covariance vectors
+\[
+ \bm w_n^a=\frac1{\sigma_n^*}\bm B_n^{a*}(\bm\mu_n-\bm X_n\bm\beta_n^*),
+ \qquad
+ \gamma_{n,i}^a=\Cov{e_{n,i}^{a*},y_{n,i}^{a*}\mid\Dn}
+  =\frac1{\sigma_n^*}\bigl(\bm B_n^{a*}\bm\Omega_n(\bm J_n^a)^{\mathsf T}\bigr)_{ii},
+\]
+and let $\nu_{n,i}$ and $s_{n,i}^2$ be the conditional mean and variance of
+$y_{n,i}^{a*}$.  Then, for every $t$,
+\begin{equation}
+ m_n^a(t)=\frac1n\sum_{i=1}^n\Bigl\{
+   w_{n,i}^a\,\E{\sigf{y_{n,i}^{a*}-t}\bigm|\Dn}
+   -\gamma_{n,i}^a\,\kappa_{n,i}(t)\Bigr\},
+ \label{eq:mean-function-formula}
+\end{equation}
+where $\kappa_{n,i}(t)=-\E{\sigma_\lambda'(y_{n,i}^{a*}-t)\mid\Dn}\ge0$ for
+finite $\lambda$, and $\kappa_{n,i}(t)=\phi_{n,i}(t)$, the
+$N(\nu_{n,i},s_{n,i}^2)$ density, for $\lambda=\infty$; terms with
+$s_{n,i}=0$ have $\gamma_{n,i}^a=0$.  In particular:
+\begin{enumerate}[label=(\alph*)]
+\item For $a=F$ the covariance term vanishes and
+$m_n^F(t)=n^{-1}\sum_iw_{n,i}^F\,\sigf{(\bm X_n\bm\beta_n^*)_i-t}$.  For
+$\lambda=\infty$, $m_n^F$ vanishes identically if and only if
+$\sum_{i:(\bm X_n\bm\beta_n^*)_i\le t}w_{n,i}^F=0$ for every $t$; if the
+fixed-effect fitted values are distinct this holds if and only if
+$\bm\mu_n=\bm X_n\bm\beta_n^*$.
+\item Under the null hypothesis, $\bm w_n^a=\bm0$ for the true parameters
+and $\gamma_{n,i}^a=0$ for every $i$ and every $a$, so $m_n^a\equiv0$.
+\item For $a=O_S$, $\sum_i\gamma_{n,i}^{O_S}=0$ for every $\bm\Omega_n$.
+Hence a misspecified covariance with a correctly specified mean
+contributes to the $O_S$ mean function only through the heterogeneity of the
+fitted-value distributions: if all $y_{n,i}^{O_S*}$ have the same
+conditional law, then $m_n^{O_S}\equiv0$.
+\item If $\bm\mu_n-\bm X_n\bm\beta_n^*\in\col[\bm X_n,\bm Z_n]$, then
+$\bm w_n^{O_S}=\bm0$ for every $S$: a mean misspecification inside the span
+of the fixed and the random-effect designs is invisible to the $O_S$
+processes.
+\end{enumerate}
+\end{proposition}
+\begin{proof}[Proof of Proposition~\ref{prop:mean-function}]
+We calculate the contribution of one observation by Gaussian regression,
+then sum over observations. The four conclusions follow by substituting
+the relevant ordering and projection.
+
+Conditionally on $\Dn$, the pair $(\bm e_n^{a*},\bm y_n^{a*})$ is jointly
+Gaussian: $\bm e_n^{a*}=\bm w_n^a+(\sigma_n^*)^{-1}\bm B_n^{a*}\bm\eta_n$
+and $\bm y_n^{a*}=\bm X_n\bm\beta_n^*+\bm J_n^a(\bm\mu_n-\bm X_n\bm\beta_n^*)
++\bm J_n^a\bm\eta_n$.  Fix $i$ and write $Z=(\sigma_n^*)^{-1}(\bm B_n^{a*}\bm\eta_n)_i$
+and $U=y_{n,i}^{a*}$, so that $Z$ is centered, $U\sim N(\nu_{n,i},s_{n,i}^2)$
+and $\Cov{Z,U\mid\Dn}=\gamma_{n,i}^a$.  Then
+$\E{\sigf{U-t}e_{n,i}^{a*}\mid\Dn}
+ =w_{n,i}^a\E{\sigf{U-t}\mid\Dn}+\E{Z\sigf{U-t}\mid\Dn}$.
+If $s_{n,i}=0$ then $U$ is constant, $\gamma_{n,i}^a=0$ and the second
+term vanishes.  Otherwise write
+$Z=(\gamma_{n,i}^a/s_{n,i}^2)(U-\nu_{n,i})+Z'$ with $Z'$ independent of
+$U$ and centered, so that
+$\E{Zg(U)}=(\gamma_{n,i}^a/s_{n,i}^2)\E{(U-\nu_{n,i})g(U)}$ for every
+bounded $g$.  For finite $\lambda$, $g=\sigma_\lambda(\cdot-t)$ is
+Lipschitz and Stein's identity gives
+$\E{(U-\nu_{n,i})g(U)}=s_{n,i}^2\E{g'(U)}$, hence
+$\E{Zg(U)}=\gamma_{n,i}^a\E{\sigma_\lambda'(U-t)}=-\gamma_{n,i}^a\kappa_{n,i}(t)$.
+For $\lambda=\infty$, $g=1\{\cdot\le t\}$ and
+$\E{(U-\nu_{n,i})1\{U\le t\}}=\int_{-\infty}^t(u-\nu_{n,i})\phi_{n,i}(u)\,du
+ =-s_{n,i}^2\phi_{n,i}(t)$, hence
+$\E{Z1\{U\le t\}}=-\gamma_{n,i}^a\phi_{n,i}(t)$.  Summing over $i$ and
+dividing by $n$ gives \eqref{eq:mean-function-formula}.
+
+(a) For $a=F$, $\bm J_n^F=\bm0$, so $\bm y_n^{F*}=\bm X_n\bm\beta_n^*$ is
+$\Dn$-measurable and $\gamma_{n,i}^F=0$.  For $\lambda=\infty$,
+$m_n^F(t)=n^{-1}\sum_{i:(\bm X_n\bm\beta_n^*)_i\le t}w_{n,i}^F$, which
+vanishes for all $t$ if and only if all these partial sums vanish.  If the
+fitted values are distinct, order them increasingly; the successive
+differences of the partial sums recover every $w_{n,i}^F$, so
+$m_n^F\equiv0$ if and only if $\bm w_n^F=\bm0$, that is,
+$(\bm V_n^*)^{-1/2}(\bm\mu_n-\bm X_n\bm\beta_n^*)=\bm0$.
+
+(b) Under the null hypothesis with the true parameters,
+$\bm\mu_n=\bm X_n\bm\beta$ gives $\bm w_n^a=\bm0$, and
+$\bm\Omega_n=\sigma^2\bm V_n$ gives, for $a=O_S$,
+$\bm B_n^{a*}\bm\Omega_n(\bm J_n^a)^{\mathsf T}
+ =\sigma^2\bm R_n\bm V_n\bm V_n^{-1}\bm C_{n,S}=\sigma^2\bm R_n\bm C_{n,S}=\bm0$
+by \eqref{eq:P-annihilates}; for $a=F$ there is nothing to prove.
+
+(c) $\sum_i\gamma_{n,i}^{O_S}=(\sigma_n^*)^{-1}\tr\{\bm R_n\bm\Omega_n
+ (\bm V_n^*)^{-1}\bm C_{n,S}^*\}=(\sigma_n^*)^{-1}\tr\{\bm\Omega_n
+ (\bm V_n^*)^{-1}\bm C_{n,S}^*\bm R_n\}=0$, because
+$\bm C_{n,S}^*\bm R_n=(\bm R_n\bm C_{n,S}^*)^{\mathsf T}=\bm0$.  If all
+$y_{n,i}^{O_S*}$ have the same conditional law, the functions
+$\kappa_{n,i}$ coincide and the covariance term in
+\eqref{eq:mean-function-formula} equals
+$-\kappa_{n,1}(t)n^{-1}\sum_i\gamma_{n,i}^{O_S}=0$; a correctly specified
+mean gives $\bm w_n^{O_S}=\bm0$ as in (b).
+
+(d) $\bm w_n^{O_S}=(\sigma_n^*)^{-1}\bm R_n(\bm\mu_n-\bm X_n\bm\beta_n^*)$
+vanishes when $\bm\mu_n-\bm X_n\bm\beta_n^*\in\col[\bm X_n,\bm Z_n]$, by
+$\bm R_n[\bm X_n,\bm Z_n]=\bm0$.
+\end{proof}
+
+Part (a) says that the $F$ process accumulates the whitened bias
+$\bm w_n^F$ along the fixed-effect ordering; the mean function is the
+partial-sum process of the bias, and it is nonzero unless the bias sums to
+zero over every lower set of fitted values.  For a missing covariate that
+is a function of the included ones the partial sums are typically of order
+one, and (P1) holds.  Part (c) shows that the $O_S$ mean function can react to a
+covariance misspecification only when the covariance between the projected
+residual and the fitted value varies across observations in a way that is
+correlated with the location of the fitted values; this is the situation of
+a missing random slope, where the fixed part of the fitted value and the
+mark--ordering covariance both vary with the covariate.  Part (d) follows from $\bm R_n[\bm X_n,\bm Z_n]=\bm0$.  In the
+thesis version of these tests the same phenomena were described through the
+notion of mean independence of the residuals from the fitted values
+\citep{LMMpaper}; formula \eqref{eq:mean-function-formula} makes the two
+sources of the mean function explicit under Gaussian alternatives.

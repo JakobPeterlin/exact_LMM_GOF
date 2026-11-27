@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{Goodness-of-fit $p$-values (KS / CvM, $B=999$) of the data set \texttt{kb07}, $n=1789$, with indicator weights ($\lambda=\infty$) and with the data-driven $\lambda$ selected from $\{c/I: c = 1, 2, 10, 100, 1000\}$, $I$ the central 90\% range of the ordering values.}
+\label{tab:application-kb07}
+\begin{tabular}{llcccc}
+\toprule
+model & weights & $F$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ \\
+\midrule
+\multirow{3}{*}{intercepts} & $\lambda=\infty$ & 0.852 / 0.838 & 0.001 / 0.001 & 0.897 / 0.961 & 0.001 / 0.001 \\
+ & data-driven & 0.833 / 0.839 & 0.001 / 0.001 & 0.899 / 0.959 & 0.001 / 0.001 \\
+ & data-driven, min-$p$ & 0.837 / 0.852 & 0.001 / 0.002 & 0.871 / 0.821 & 0.001 / 0.001 \\
+\midrule
+\multirow{3}{*}{item slope} & $\lambda=\infty$ & 0.261 / 0.308 & 0.520 / 0.601 & 0.884 / 0.955 & 0.866 / 0.826 \\
+ & data-driven & 0.283 / 0.317 & 0.505 / 0.605 & 0.884 / 0.955 & 0.858 / 0.835 \\
+ & data-driven, min-$p$ & 0.301 / 0.345 & 0.339 / 0.220 & 0.923 / 0.900 & 0.970 / 0.952 \\
+\midrule
+\multirow{3}{*}{subject and item slopes} & $\lambda=\infty$ & 0.287 / 0.332 & 0.250 / 0.394 & 0.815 / 0.622 & 0.742 / 0.855 \\
+ & data-driven & 0.311 / 0.336 & 0.222 / 0.387 & 0.807 / 0.639 & 0.832 / 0.867 \\
+ & data-driven, min-$p$ & 0.319 / 0.359 & 0.147 / 0.091 & 0.904 / 0.743 & 0.952 / 0.931 \\
+\midrule
+\multirow{3}{*}{item slopes, all factors} & $\lambda=\infty$ & 0.218 / 0.244 & 0.696 / 0.575 & 0.834 / 0.916 & 0.564 / 0.674 \\
+ & data-driven & 0.238 / 0.251 & 0.674 / 0.575 & 0.825 / 0.916 & 0.555 / 0.704 \\
+ & data-driven, min-$p$ & 0.247 / 0.272 & 0.232 / 0.142 & 0.798 / 0.732 & 0.755 / 0.902 \\
+\midrule
+\multirow{3}{*}{maximal, zero correlations} & $\lambda=\infty$ & 0.422 / 0.490 & 0.091 / 0.104 & 0.957 / 0.995 & 0.827 / 0.917 \\
+ & data-driven & 0.454 / 0.497 & 0.082 / 0.107 & 0.702 / 0.525 & 0.256 / 0.703 \\
+ & data-driven, min-$p$ & 0.461 / 0.535 & 0.058 / 0.052 & 0.900 / 0.864 & 0.116 / 0.209 \\
+\bottomrule
+\end{tabular}
+\end{table}

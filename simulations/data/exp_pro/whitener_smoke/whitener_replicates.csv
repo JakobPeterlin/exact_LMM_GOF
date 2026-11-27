@@ -1,0 +1,5 @@
+rep,singular,same_draws,t_fit,t_C,t_S,status,design,hypothesis,n
+1,false,true,4.021960542,13.757434583,0.084238041,ok,nested,H0,4000
+2,false,true,0.042253083,0.163480458,0.038198792,ok,nested,H0,4000
+1,false,true,0.31492425,0.360947292,0.0641625,ok,crossed,H0,4000
+2,false,true,0.012883458,0.067499417,0.031463083,ok,crossed,H0,4000

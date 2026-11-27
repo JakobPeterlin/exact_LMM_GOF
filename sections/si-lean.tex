@@ -1,0 +1,83 @@
+\section{Formal verification}
+\label{sec:si-lean}
+
+The numbered statements of the paper and of this Supplementary Information
+are formalised in Lean~4 \citep{Moura2021} on the Mathlib library
+\citep{Mathlib2020}. For each statement the folder \texttt{lean/} of the
+repository of the paper
+(\url{https://github.com/JakobPeterlin/exact_LMM_GOF}) contains a Lean
+theorem, or one theorem for
+each of its parts, that states the printed conclusion under the printed
+hypotheses and is proved from the definitions without any unproved step.
+Table~\ref{tab:statement-map} names these theorems for the statements of
+the paper, and the first table of \texttt{lean/PROOF\_MAP.md} names them
+for the statements of this supplement as well. The verification is not
+needed to apply the tests, and a reader interested in the methods alone
+can skip this section. The shared Gaussian framework is developed in
+\citet{asymptoticcalibration}.
+
+\paragraph{What the check establishes.}
+Running \texttt{make lean} compiles the project, checks the statement map
+and audits every theorem and every compiled declaration for the axioms it
+depends on. Only propositional extensionality, choice and quotient
+soundness are permitted, and placeholders are rejected. Lean thereby
+certifies each formal statement. That a formal statement expresses the
+printed one is established by reading the two side by side;
+\texttt{lean/PROOF\_MAP.md} records the correspondence and the points of
+form listed below. The verification concerns the mathematics: it does not
+certify the numerical implementation or floating-point arithmetic, and no
+numerical result depends on it.
+
+\paragraph{Form of the formal statements.}
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+\item The design matrices are fixed, and the laws are those of the random
+effects and the errors; a printed statement that conditions on the design
+holds for each value of the design.
+\item The projected marks are $\bm R\bm y/\widehat\sigma$ with
+$\bm R=\bm I-[\bm X,\bm Z][\bm X,\bm Z]^+$. The identities of
+Lemma~\ref{M-lem:residual-space} that reduce the fitted marks to this form
+are Lean theorems, and the theorems for
+Theorem~\ref{M-thm:exact-main} and
+Corollaries~\ref{M-cor:joint-main} and~\ref{M-cor:blind-main} are stated
+for these marks. Corollary~\ref{M-cor:blind-main} allows an arbitrary law
+of the component inside $\operatorname{col}[\bm X,\bm Z]$.
+\item A fit is any measurable function of the summaries
+$(\bm\Pi\bm y,\|\bm R\bm y\|)$ with a positive semidefinite covariance,
+which is how the paper resolves ties in a likelihood fit. For ML and REML
+the error variance is the profiled value with divisor $n$ or $n-p$.
+\item The whitener of $F$ is any matrix $\bm A$ with
+$\bm A\widehat{\bm V}\bm A^{\mathsf T}=\bm I$ and $\bm A\bm R=\bm R$; Lean
+proves that the symmetric inverse root satisfies both conditions.
+\item A statistic is a function of the mark vector: the KS statistic over
+all thresholds, the KS statistic on a finite grid such as the fitted
+ordering values, and the root mean square with respect to any probability
+measure on the thresholds. Indicator and smooth weights are both covered,
+with ties in the ordering.
+\item In Theorem~\ref{M-thm:consistency-main}, Lemma~\ref{lem:exact-secondary-moment} and
+Theorem~\ref{thm:exact-power} the constant $C_{\rm KS}=2$ is proved by the
+reflection argument of the written proof; no result of the literature is
+assumed.
+\item In the asymptotic statements the sample size, the designs, the
+fitted ordering and the fit may change with the index of the sequence.
+The unconditional probability $\Pr(\widehat p\le\alpha)$ is taken under
+the product of the law of the data and the law of the $B$ Gaussian
+vectors, and the measurability of the rejection event under that product
+is an input.
+\end{itemize}
+
+\paragraph{Further content.}
+Lean also proves claims of the running text: the numerical example after
+Proposition~\ref{M-prop:finite-rank-main}, the exact second moment of a
+root-mean-square secondary statistic, the Lipschitz constant
+$15\lambda/8$ of the quintic weight with the resulting sufficient
+condition for (P1-G), the characterisation of mean independence through
+lower half-lines, and the example on the form of conditional tightness
+after the proof of Theorem~\ref{thm:power}. For the calibration theorems
+and the power bounds it proves in a small instance that their hypotheses
+can hold together. The repository retains two groups of modules that no
+statement of this paper uses: an earlier comparison argument for the
+supremum statistic, which assumes two classical Gaussian inequalities,
+and a within-block permutation calibration. The size of the project and
+the counts of its audit are recorded in \texttt{lean/README.md}.
+
+\IfFileExists{tables/statement-map.tex}{\input{tables/statement-map.tex}}{}

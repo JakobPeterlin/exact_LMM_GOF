@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\caption{Rejection rates of the CvM tests with the data-driven $\lambda$ (smallest $p$-value over $\lambda=c/I$ with $c\in\{2, 10, 100, 1000\}$ and $I$ the central 90\% range of the ordering values), design: two nested levels, ML fitting, $\alpha=0.05$, 100 replicates.}
+\label{tab:power-pilot-nested-minp_CvM}
+\begin{tabular}{llrrrr}
+\toprule
+& $n$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ \\
+\midrule
+\multirow{4}{*}{omitted $x_1^2$} & 250 & 0.050 & 0.060 & 0.060 & 0.030 \\
+ & 1000 & 0.220 & 0.070 & 0.060 & 0.050 \\
+ & 4000 & 0.600 & 0.060 & 0.080 & 0.100 \\
+ & 16000 & 1.000 & 0.130 & 0.310 & 0.340 \\
+\midrule
+\multirow{4}{*}{omitted slope, level 1} & 250 & 0.020 & 0.100 & 0.090 & 0.040 \\
+ & 1000 & 0.040 & 0.100 & 0.160 & 0.040 \\
+ & 4000 & 0.020 & 0.150 & 0.300 & 0.030 \\
+ & 16000 & 0.020 & 0.610 & 0.940 & 0.090 \\
+\midrule
+\multirow{4}{*}{omitted slope, level 2} & 250 & 0.030 & 0.100 & 0.030 & 0.200 \\
+ & 1000 & 0.040 & 0.160 & 0.090 & 0.270 \\
+ & 4000 & 0.020 & 0.440 & 0.070 & 0.590 \\
+ & 16000 & 0.010 & 0.810 & 0.060 & 0.960 \\
+\midrule
+\multirow{4}{*}{omitted slopes, levels 1, 2} & 250 & 0.040 & 0.120 & 0.090 & 0.120 \\
+ & 1000 & 0.060 & 0.200 & 0.170 & 0.210 \\
+ & 4000 & 0.020 & 0.700 & 0.390 & 0.560 \\
+ & 16000 & 0.010 & 0.990 & 0.950 & 0.950 \\
+\midrule
+\multirow{4}{*}{omitted $x_1^2$ and slope, level 1} & 250 & 0.080 & 0.070 & 0.080 & 0.060 \\
+ & 1000 & 0.230 & 0.170 & 0.320 & 0.050 \\
+ & 4000 & 0.630 & 0.460 & 0.850 & 0.130 \\
+ & 16000 & 1.000 & 0.990 & 1.000 & 0.510 \\
+\midrule
+\multirow{4}{*}{omitted level 2} & 250 & 0.030 & 0.100 & 0.100 & -- \\
+ & 1000 & 0.050 & 0.160 & 0.160 & -- \\
+ & 4000 & 0.020 & 0.400 & 0.400 & -- \\
+ & 16000 & 0.010 & 0.750 & 0.750 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

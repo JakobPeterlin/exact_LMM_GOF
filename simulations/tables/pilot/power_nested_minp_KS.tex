@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\caption{Rejection rates of the KS tests with the data-driven $\lambda$ (smallest $p$-value over $\lambda=c/I$ with $c\in\{2, 10, 100, 1000\}$ and $I$ the central 90\% range of the ordering values), design: two nested levels, ML fitting, $\alpha=0.05$, 100 replicates.}
+\label{tab:power-pilot-nested-minp_KS}
+\begin{tabular}{llrrrr}
+\toprule
+& $n$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ \\
+\midrule
+\multirow{4}{*}{omitted $x_1^2$} & 250 & 0.050 & 0.080 & 0.050 & 0.030 \\
+ & 1000 & 0.170 & 0.050 & 0.050 & 0.020 \\
+ & 4000 & 0.530 & 0.060 & 0.050 & 0.090 \\
+ & 16000 & 1.000 & 0.080 & 0.170 & 0.200 \\
+\midrule
+\multirow{4}{*}{omitted slope, level 1} & 250 & 0.040 & 0.110 & 0.080 & 0.060 \\
+ & 1000 & 0.040 & 0.100 & 0.120 & 0.050 \\
+ & 4000 & 0.020 & 0.130 & 0.230 & 0.060 \\
+ & 16000 & 0.030 & 0.480 & 0.890 & 0.060 \\
+\midrule
+\multirow{4}{*}{omitted slope, level 2} & 250 & 0.040 & 0.090 & 0.060 & 0.130 \\
+ & 1000 & 0.050 & 0.110 & 0.090 & 0.260 \\
+ & 4000 & 0.040 & 0.340 & 0.090 & 0.510 \\
+ & 16000 & 0.020 & 0.640 & 0.050 & 0.880 \\
+\midrule
+\multirow{4}{*}{omitted slopes, levels 1, 2} & 250 & 0.040 & 0.130 & 0.070 & 0.100 \\
+ & 1000 & 0.030 & 0.130 & 0.160 & 0.200 \\
+ & 4000 & 0.030 & 0.600 & 0.230 & 0.490 \\
+ & 16000 & 0.040 & 0.980 & 0.930 & 0.890 \\
+\midrule
+\multirow{4}{*}{omitted $x_1^2$ and slope, level 1} & 250 & 0.060 & 0.090 & 0.090 & 0.070 \\
+ & 1000 & 0.170 & 0.130 & 0.230 & 0.050 \\
+ & 4000 & 0.540 & 0.360 & 0.730 & 0.090 \\
+ & 16000 & 1.000 & 0.960 & 1.000 & 0.380 \\
+\midrule
+\multirow{4}{*}{omitted level 2} & 250 & 0.030 & 0.100 & 0.100 & -- \\
+ & 1000 & 0.050 & 0.100 & 0.100 & -- \\
+ & 4000 & 0.030 & 0.350 & 0.350 & -- \\
+ & 16000 & 0.030 & 0.580 & 0.580 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,25 @@
+LEAN AUDIT — paper1 — 30 October 2026
+
+PASS: cd Lean && ./check.sh
+  3741 named project theorems audited.
+  1988 proof-map theorem references audited; all 20 current manuscript/SI labels mapped.
+  7248 compiled project declarations passed the environment axiom audit.
+  Permitted axioms only: propext, Classical.choice, Quot.sound.
+PASS: python3 -m unittest discover -s Lean -p test_audit.py (2 tests).
+
+Toolchain: leanprover/lean4:v4.35.0-rc2
+Mathlib: c7765f47afb820bd2999764f62969e3fb42d7214
+Source manifest SHA256 (404 .lean files, sorted relative path + SHA256):
+  cfda3e66780fd56a0f910e6822e318d05b411a6b8fc31afcb27f7bb2a343cd0f
+Full local log: build/lean-audit-20261030-rerun.log
+Log SHA256: 8a49ecea33a591dcb66b590ae20f8aca721baef300bd1556464683c692afc1e8
+
+The paper folders currently share a local .lake cache. Concurrent initial
+builds caused the paper1 root-module audit to fail after compilation; that
+run was not counted as a pass. The final root builds ran sequentially and
+both complete audits passed. A clean clone uses the pinned lake manifest.
+
+No Lean theorem source was changed in this revision. Passing the kernel and
+axiom audits certifies the formal statements under their formal hypotheses;
+it does not certify every prose-to-formal correspondence or numerical code.
+See Lean/PROOF_MAP.md and the supplement for explicit written-only results.

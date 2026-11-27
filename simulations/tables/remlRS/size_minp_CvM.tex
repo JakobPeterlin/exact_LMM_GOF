@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\caption{Empirical size of the CvM tests under $H_0$ at level $\alpha=0.05$ with the data-driven $\lambda$ (smallest $p$-value over $\lambda=c/I$ with $c\in\{1, 2, 10, 100, 1000\}$ and $I$ the central 90\% range of the ordering values), REML fitting, 1000 replicates (Monte Carlo standard error 0.007) and $B=999$ secondary processes.}
+\label{tab:size-remlRS-minp_CvM}
+\begin{tabular}{llrrrrr}
+\toprule
+& $n$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ & $O_{3}$ \\
+\midrule
+\multirow{4}{*}{one level} & 250 & 0.059 & 0.055 & 0.055 & -- & -- \\
+ & 1000 & 0.059 & 0.050 & 0.050 & -- & -- \\
+ & 4000 & 0.055 & 0.053 & 0.053 & -- & -- \\
+ & 16000 & 0.040 & 0.057 & 0.057 & -- & -- \\
+\midrule
+\multirow{4}{*}{two nested levels} & 250 & 0.033 & 0.054 & 0.035 & 0.049 & -- \\
+ & 1000 & 0.039 & 0.048 & 0.047 & 0.039 & -- \\
+ & 4000 & 0.060 & 0.045 & 0.050 & 0.034 & -- \\
+ & 16000 & 0.036 & 0.043 & 0.058 & 0.052 & -- \\
+\midrule
+\multirow{4}{*}{two crossed levels} & 250 & 0.045 & 0.045 & 0.039 & 0.044 & -- \\
+ & 1000 & 0.044 & 0.044 & 0.051 & 0.069 & -- \\
+ & 4000 & 0.052 & 0.051 & 0.055 & 0.059 & -- \\
+ & 16000 & 0.049 & 0.052 & 0.047 & 0.051 & -- \\
+\midrule
+\multirow{4}{*}{nested, 5 centres} & 250 & 0.048 & 0.047 & 0.062 & 0.045 & -- \\
+ & 1000 & 0.043 & 0.037 & 0.054 & 0.044 & -- \\
+ & 4000 & 0.041 & 0.039 & 0.041 & 0.043 & -- \\
+ & 16000 & 0.054 & 0.050 & 0.044 & 0.047 & -- \\
+\midrule
+\multirow{4}{*}{three levels (nested $\times$ crossed)} & 250 & 0.047 & 0.049 & 0.049 & 0.054 & 0.043 \\
+ & 1000 & 0.059 & 0.052 & 0.057 & 0.063 & 0.054 \\
+ & 4000 & 0.053 & 0.038 & 0.057 & 0.046 & 0.031 \\
+ & 16000 & 0.048 & 0.046 & 0.037 & 0.067 & 0.050 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,55 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.7pt}
+\caption{Gaussian (G) and exact-conditional (E) calibrations of the CvM tests of the $O$-type processes at $\alpha=0.05$ in the simulation designs at $n=250$ and $1000$: rejection rates on the first 1000 replicates of the paper's study (ML fits, $B=999$; the Gaussian $p$-values are those of the main study), with indicator weights ($\lambda=\infty$) and the data-driven scale (minimum-$p$ rule over $\lambda=c/I$, $c\in\{1,2,10,100,1000\}$). E replaces the $b$th secondary mark vector of every $O$-type process by $\bm c_O+d\sqrt r\,\bm R\bm\xi_b/\|\bm R\bm\xi_b\|$ with the same Gaussian draws $\bm\xi_b$, orderings, scales and statistics, where $\bm R$ projects onto $\operatorname{col}[\bm X,\bm Z]^{\perp}$ of the fitted model, $r=n-\operatorname{rank}[\bm X,\bm Z]$, $d=\|\bm R\bm y\|/(\widehat\sigma\sqrt r)$ and $\bm c_O=\widehat\sigma^{-1}\bm P\bm M\bm S\bm y$ ($\bm P=\bm I-\bm Z\bm Z^{+}$, $\bm M$ the GLS residual map at $\widehat{\bm V}$, $\bm S=\bm I-\bm R$), so that the primary marks $\widehat\sigma^{-1}\bm P\widehat{\bm e}=\bm c_O+\widehat\sigma^{-1}\bm R\bm y$ are unchanged. $\bar d$ is the mean of $d$ and ``sing.'' the share of singular ML fits over the replicates of the row. Under $H_0$ the entries are sizes, under the omitted-slope alternatives (slope 1: the subject slope omitted from the fit; slope 2: the slope of level 2) powers. $O_1$ indexes level 1 (subjects), $O_2$ level 2 (clusters, items or centres); the five-centre design has no level-2 slope. Monte Carlo standard error at most 0.016 (0.007 at the nominal level). Leading zeros are omitted.}
+\label{tab:exact-simulation}
+\begin{tabular}{@{}llr rrrrrr rrrrrr rr@{}}
+\toprule
+ & & & \multicolumn{6}{c}{indicator weights} & \multicolumn{6}{c}{data-driven scale} & & \\
+\cmidrule(lr){4-9}\cmidrule(lr){10-15}
+ & & & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} & & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}
+design & hypothesis & $n$ & G & E & G & E & G & E & G & E & G & E & G & E & $\bar d$ & sing. \\
+\midrule
+\multirow{4}{*}{one level} & \multirow{2}{*}{$H_0$} & 250 & .047 & .055 & .047 & .055 & -- & -- & .049 & .051 & .049 & .051 & -- & -- & 1.01 & 0.28 \\
+ &  & 1000 & .054 & .055 & .054 & .055 & -- & -- & .048 & .043 & .048 & .043 & -- & -- & 1.00 & 0.03 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 1} & 250 & .097 & .097 & .097 & .097 & -- & -- & .099 & .103 & .099 & .103 & -- & -- & 1.00 & 0.00 \\
+ &  & 1000 & .144 & .147 & .144 & .147 & -- & -- & .217 & .217 & .217 & .217 & -- & -- & 1.00 & 0.00 \\
+\midrule
+\multirow{6}{*}{nested} & \multirow{2}{*}{$H_0$} & 250 & .047 & .047 & .042 & .042 & .042 & .040 & .053 & .054 & .033 & .030 & .041 & .042 & 1.01 & 0.66 \\
+ &  & 1000 & .042 & .043 & .050 & .054 & .038 & .039 & .047 & .048 & .045 & .048 & .037 & .044 & 1.00 & 0.11 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 1} & 250 & .063 & .063 & .061 & .059 & .056 & .060 & .079 & .077 & .083 & .083 & .061 & .058 & 1.00 & 0.51 \\
+ &  & 1000 & .079 & .081 & .132 & .132 & .069 & .066 & .112 & .111 & .186 & .187 & .073 & .069 & 1.00 & 0.03 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 2} & 250 & .085 & .086 & .049 & .046 & .164 & .165 & .106 & .116 & .044 & .046 & .194 & .194 & 1.01 & 0.36 \\
+ &  & 1000 & .113 & .113 & .064 & .060 & .252 & .250 & .185 & .204 & .058 & .057 & .343 & .359 & 1.00 & 0.09 \\
+\midrule
+\multirow{6}{*}{crossed} & \multirow{2}{*}{$H_0$} & 250 & .049 & .052 & .043 & .044 & .049 & .051 & .048 & .044 & .038 & .040 & .042 & .045 & 1.00 & 0.48 \\
+ &  & 1000 & .053 & .055 & .061 & .063 & .060 & .059 & .044 & .047 & .051 & .050 & .067 & .069 & 1.00 & 0.02 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 1} & 250 & .051 & .052 & .089 & .089 & .052 & .051 & .056 & .059 & .112 & .111 & .046 & .047 & 1.00 & 0.30 \\
+ &  & 1000 & .067 & .066 & .221 & .221 & .063 & .064 & .073 & .074 & .299 & .292 & .060 & .061 & 1.00 & 0.01 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 2} & 250 & .061 & .060 & .039 & .039 & .108 & .106 & .055 & .052 & .046 & .045 & .131 & .131 & 1.00 & 0.27 \\
+ &  & 1000 & .066 & .066 & .047 & .046 & .222 & .220 & .083 & .084 & .048 & .043 & .273 & .276 & 1.00 & 0.01 \\
+\midrule
+\multirow{4}{*}{5 centres} & \multirow{2}{*}{$H_0$} & 250 & .052 & .056 & .058 & .057 & .049 & .050 & .047 & .051 & .052 & .054 & .058 & .055 & 1.00 & 0.36 \\
+ &  & 1000 & .037 & .038 & .054 & .055 & .038 & .041 & .043 & .042 & .049 & .052 & .050 & .049 & 1.00 & 0.05 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 1} & 250 & .084 & .086 & .078 & .082 & .056 & .055 & .092 & .092 & .097 & .101 & .065 & .063 & 1.00 & 0.09 \\
+ &  & 1000 & .104 & .102 & .140 & .139 & .059 & .059 & .166 & .161 & .233 & .233 & .060 & .061 & 1.00 & 0.01 \\
+\midrule
+\multirow{6}{*}{three levels} & \multirow{2}{*}{$H_0$} & 250 & .055 & .049 & .047 & .048 & .048 & .051 & .050 & .052 & .048 & .052 & .059 & .058 & 1.01 & 0.65 \\
+ &  & 1000 & .050 & .049 & .060 & .060 & .061 & .059 & .052 & .049 & .058 & .056 & .059 & .060 & 1.00 & 0.06 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 1} & 250 & .054 & .057 & .085 & .088 & .059 & .064 & .066 & .069 & .099 & .096 & .072 & .073 & 1.00 & 0.51 \\
+ &  & 1000 & .072 & .073 & .135 & .137 & .071 & .072 & .077 & .080 & .206 & .201 & .083 & .082 & 1.00 & 0.02 \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{slope 2} & 250 & .059 & .059 & .069 & .069 & .189 & .194 & .067 & .067 & .086 & .082 & .224 & .219 & 1.01 & 0.37 \\
+ &  & 1000 & .072 & .076 & .082 & .083 & .298 & .295 & .091 & .087 & .077 & .080 & .403 & .404 & 1.00 & 0.04 \\
+\bottomrule
+\end{tabular}
+\end{table}

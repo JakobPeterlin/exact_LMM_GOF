@@ -1,0 +1,35 @@
+Exact-power extension check (lean/exactpower), run 2026-11-16 10:24 CET, after the audit of assumed hypotheses (16 November 2026)
+Command (from the paper folder):
+  python3 lean/exactpower/check_proofs.py --paper-lean ../paper/Lean
+(--paper-lean: a Lean project with the pinned toolchain, built Mathlib at the pinned revision and built base modules; the check verifies that the imported base sources are identical to this paper's lean/ResidualProcesses.)
+Exit status: 0
+
+Output:
+PASS base sources: 234 imported base modules identical
+PASS EPPower
+PASS EPRootCvm
+PASS EPMoment
+PASS EPSup
+PASS EPSupTransfer
+PASS EPAssembly
+PASS EPKolmogorov
+PASS EPJoint
+PASS EPMeanIndependence
+PASS EPTightness
+PASS EPAudit
+PASS axiom audit: 11 modules, 181 named declarations; axioms used: Classical.choice, Quot.sound, propext
+Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+
+SHA-256 of the checked sources:
+cde3ba5e44e70fd43085f9f01cc6bcf2d90f1ca3b0532117efbe9553aadda741  lean/exactpower/lean/EPAssembly.lean
+31edd5fefd93907f1d274ee3b40300025154ee571015d1af822362eaa92d8e8a  lean/exactpower/lean/EPAudit.lean
+7edc4894aa20134ba95b4303da5014b8c66eb4e81061c44c97d557c3b32ce263  lean/exactpower/lean/EPJoint.lean
+04ea901ce04c94c683907f3c214c0bfc09bd77de8c67c07be9bb374ec18a7d4a  lean/exactpower/lean/EPKolmogorov.lean
+9a967e6d3370066f337300f5b449fdbcda6c2fa953091609d1b14357873da3b7  lean/exactpower/lean/EPMeanIndependence.lean
+f41e9783f35c729234c8f7d7698616c350f5d5eaafd4ff66b8e8b74161a9ab7f  lean/exactpower/lean/EPMoment.lean
+706801780c6846104851cb98c1fc267dc214934ba740cceee7f4cee93d5e80bc  lean/exactpower/lean/EPPower.lean
+806cbde40bdd705a3c2891358dc9579084679d551e0550043bd53c4b0923b33a  lean/exactpower/lean/EPRootCvm.lean
+722e09a7d870d47295ded3d51f6aec19e876a21e47263dd7054cc77c5aef20f1  lean/exactpower/lean/EPSup.lean
+7ab4bbb8ed6613d33507b1b19f3389d5b7882728abab7e70548249215e60b725  lean/exactpower/lean/EPSupTransfer.lean
+e09670781272cc78e6b43c4fa1e0f85e57ea71cd279874954d0cb8b9b59f0a3d  lean/exactpower/lean/EPTightness.lean
+dbf18f5f1d0bb340ad9356ce494bc7eb307c40a0ea8e8614f9cea44790806e3d  lean/exactpower/check_proofs.py

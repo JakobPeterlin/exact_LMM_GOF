@@ -1,0 +1,161 @@
+model,process,weights,KS_ML,CvM_ML,c_sel_KS_ML,c_sel_CvM_ML,degenerate_ML,KS_REML,CvM_REML,c_sel_KS_REML,c_sel_CvM_REML,degenerate_REML,KS_package_ML,CvM_package_ML,singular_ML,KS_package_REML,CvM_package_REML,singular_REML
+intercepts,F,indicator,0.797,0.797,NaN,NaN,false,0.801,0.804,NaN,NaN,false,0.968,0.868,false,0.602,0.857,false
+intercepts,F,adaptive,,,,,,,,,,,0.797,0.801,false,0.801,0.805,false
+intercepts,F,minp,0.797,0.8,1.0,100.0,false,0.801,0.806,1.0,1.0,false,0.797,0.8,false,0.801,0.806,false
+intercepts,F,c=1,0.797,0.799,NaN,NaN,false,0.801,0.804,NaN,NaN,false,0.797,0.799,false,0.801,0.804,false
+intercepts,F,c=2,0.797,0.799,NaN,NaN,false,0.801,0.805,NaN,NaN,false,0.797,0.799,false,0.801,0.805,false
+intercepts,F,c=10,0.797,0.799,NaN,NaN,false,0.801,0.804,NaN,NaN,false,0.797,0.799,false,0.801,0.804,false
+intercepts,F,c=100,0.797,0.797,NaN,NaN,false,0.801,0.804,NaN,NaN,false,0.797,0.797,false,0.801,0.804,false
+intercepts,F,c=1000,0.797,0.797,NaN,NaN,false,0.801,0.804,NaN,NaN,false,0.797,0.797,false,0.801,0.804,false
+intercepts,O,indicator,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O,adaptive,,,,,,,,,,,0.001,0.001,false,0.001,0.001,false
+intercepts,O,minp,0.001,0.002,1.0,2.0,false,0.001,0.002,1.0,2.0,false,0.001,0.002,false,0.001,0.002,false
+intercepts,O,c=1,0.001,0.003,NaN,NaN,false,0.001,0.003,NaN,NaN,false,0.001,0.003,false,0.001,0.003,false
+intercepts,O,c=2,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O,c=10,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O,c=100,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O,c=1000,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,indicator,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,adaptive,,,,,,,,,,,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,minp,0.001,0.001,1.0,1.0,false,0.001,0.001,1.0,1.0,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,c=1,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,c=2,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,c=10,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,c=100,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_item,c=1000,0.001,0.001,NaN,NaN,false,0.001,0.001,NaN,NaN,false,0.001,0.001,false,0.001,0.001,false
+intercepts,O_subj,indicator,0.898,0.961,NaN,NaN,false,0.9,0.961,NaN,NaN,false,0.898,0.961,false,0.9,0.961,false
+intercepts,O_subj,adaptive,,,,,,,,,,,0.899,0.959,false,0.901,0.96,false
+intercepts,O_subj,minp,0.875,0.825,1.0,1.0,false,0.876,0.825,1.0,1.0,false,0.875,0.825,false,0.876,0.825,false
+intercepts,O_subj,c=1,0.745,0.707,NaN,NaN,false,0.746,0.707,NaN,NaN,false,0.745,0.707,false,0.746,0.707,false
+intercepts,O_subj,c=2,0.837,0.802,NaN,NaN,false,0.838,0.804,NaN,NaN,false,0.837,0.802,false,0.838,0.804,false
+intercepts,O_subj,c=10,0.918,0.964,NaN,NaN,false,0.92,0.964,NaN,NaN,false,0.918,0.964,false,0.92,0.964,false
+intercepts,O_subj,c=100,0.938,0.969,NaN,NaN,false,0.94,0.969,NaN,NaN,false,0.938,0.969,false,0.94,0.969,false
+intercepts,O_subj,c=1000,0.899,0.959,NaN,NaN,false,0.901,0.96,NaN,NaN,false,0.899,0.959,false,0.901,0.96,false
+item slope,F,indicator,0.81,0.786,NaN,NaN,false,0.816,0.786,NaN,NaN,false,0.301,0.58,false,0.772,0.889,false
+item slope,F,adaptive,,,,,,,,,,,0.81,0.788,false,0.816,0.788,false
+item slope,F,minp,0.81,0.791,1.0,10.0,false,0.816,0.79,1.0,100.0,false,0.81,0.791,false,0.816,0.79,false
+item slope,F,c=1,0.81,0.797,NaN,NaN,false,0.816,0.803,NaN,NaN,false,0.81,0.797,false,0.816,0.803,false
+item slope,F,c=2,0.81,0.791,NaN,NaN,false,0.816,0.794,NaN,NaN,false,0.81,0.791,false,0.816,0.794,false
+item slope,F,c=10,0.81,0.786,NaN,NaN,false,0.816,0.787,NaN,NaN,false,0.81,0.786,false,0.816,0.787,false
+item slope,F,c=100,0.81,0.786,NaN,NaN,false,0.816,0.786,NaN,NaN,false,0.81,0.786,false,0.816,0.786,false
+item slope,F,c=1000,0.81,0.786,NaN,NaN,false,0.816,0.786,NaN,NaN,false,0.81,0.786,false,0.816,0.786,false
+item slope,O,indicator,0.522,0.598,NaN,NaN,false,0.53,0.6,NaN,NaN,false,0.522,0.598,false,0.53,0.6,false
+item slope,O,adaptive,,,,,,,,,,,0.506,0.605,false,0.505,0.601,false
+item slope,O,minp,0.336,0.22,1.0,1.0,false,0.34,0.221,1.0,1.0,false,0.336,0.22,false,0.34,0.221,false
+item slope,O,c=1,0.212,0.137,NaN,NaN,false,0.213,0.138,NaN,NaN,false,0.212,0.137,false,0.213,0.138,false
+item slope,O,c=2,0.367,0.202,NaN,NaN,false,0.37,0.204,NaN,NaN,false,0.367,0.202,false,0.37,0.204,false
+item slope,O,c=10,0.666,0.57,NaN,NaN,false,0.668,0.571,NaN,NaN,false,0.666,0.57,false,0.668,0.571,false
+item slope,O,c=100,0.546,0.595,NaN,NaN,false,0.525,0.596,NaN,NaN,false,0.546,0.595,false,0.525,0.596,false
+item slope,O,c=1000,0.506,0.605,NaN,NaN,false,0.505,0.601,NaN,NaN,false,0.506,0.605,false,0.505,0.601,false
+item slope,O_item,indicator,0.865,0.828,NaN,NaN,false,0.864,0.829,NaN,NaN,false,0.868,0.824,false,0.867,0.827,false
+item slope,O_item,adaptive,,,,,,,,,,,0.857,0.835,false,0.856,0.831,false
+item slope,O_item,minp,0.97,0.952,1000.0,1000.0,false,0.968,0.95,1000.0,1000.0,false,0.97,0.952,false,0.968,0.95,false
+item slope,O_item,c=1,0.903,0.861,NaN,NaN,false,0.902,0.859,NaN,NaN,false,0.903,0.861,false,0.902,0.859,false
+item slope,O_item,c=2,0.92,0.844,NaN,NaN,false,0.924,0.846,NaN,NaN,false,0.92,0.844,false,0.924,0.846,false
+item slope,O_item,c=10,0.965,0.913,NaN,NaN,false,0.967,0.914,NaN,NaN,false,0.965,0.913,false,0.967,0.914,false
+item slope,O_item,c=100,0.939,0.859,NaN,NaN,false,0.937,0.872,NaN,NaN,false,0.939,0.859,false,0.937,0.872,false
+item slope,O_item,c=1000,0.854,0.835,NaN,NaN,false,0.854,0.83,NaN,NaN,false,0.854,0.835,false,0.854,0.83,false
+item slope,O_subj,indicator,0.883,0.955,NaN,NaN,false,0.893,0.962,NaN,NaN,false,0.883,0.955,false,0.894,0.962,false
+item slope,O_subj,adaptive,,,,,,,,,,,0.884,0.955,false,0.89,0.961,false
+item slope,O_subj,minp,0.924,0.9,1.0,1.0,false,0.923,0.9,1.0,1.0,false,0.924,0.9,false,0.923,0.9,false
+item slope,O_subj,c=1,0.817,0.8,NaN,NaN,false,0.816,0.8,NaN,NaN,false,0.817,0.8,false,0.816,0.8,false
+item slope,O_subj,c=2,0.892,0.869,NaN,NaN,false,0.892,0.869,NaN,NaN,false,0.892,0.869,false,0.892,0.869,false
+item slope,O_subj,c=10,0.859,0.947,NaN,NaN,false,0.859,0.947,NaN,NaN,false,0.859,0.947,false,0.859,0.947,false
+item slope,O_subj,c=100,0.885,0.956,NaN,NaN,false,0.897,0.955,NaN,NaN,false,0.885,0.956,false,0.897,0.955,false
+item slope,O_subj,c=1000,0.884,0.955,NaN,NaN,false,0.89,0.961,NaN,NaN,false,0.884,0.955,false,0.89,0.961,false
+"item slopes, all factors",F,indicator,0.827,0.813,NaN,NaN,false,0.831,0.815,NaN,NaN,false,0.534,0.698,false,0.541,0.649,false
+"item slopes, all factors",F,adaptive,,,,,,,,,,,0.827,0.813,false,0.831,0.815,false
+"item slopes, all factors",F,minp,0.827,0.814,1.0,10.0,false,0.831,0.818,1.0,10.0,false,0.827,0.814,false,0.831,0.818,false
+"item slopes, all factors",F,c=1,0.827,0.82,NaN,NaN,false,0.831,0.821,NaN,NaN,false,0.827,0.82,false,0.831,0.821,false
+"item slopes, all factors",F,c=2,0.827,0.815,NaN,NaN,false,0.831,0.818,NaN,NaN,false,0.827,0.815,false,0.831,0.818,false
+"item slopes, all factors",F,c=10,0.827,0.813,NaN,NaN,false,0.831,0.815,NaN,NaN,false,0.827,0.813,false,0.831,0.815,false
+"item slopes, all factors",F,c=100,0.827,0.813,NaN,NaN,false,0.831,0.815,NaN,NaN,false,0.827,0.813,false,0.831,0.815,false
+"item slopes, all factors",F,c=1000,0.827,0.813,NaN,NaN,false,0.831,0.815,NaN,NaN,false,0.827,0.813,false,0.831,0.815,false
+"item slopes, all factors",O,indicator,0.696,0.574,NaN,NaN,false,0.615,0.577,NaN,NaN,false,0.696,0.574,false,0.615,0.577,false
+"item slopes, all factors",O,adaptive,,,,,,,,,,,0.674,0.574,false,0.61,0.579,false
+"item slopes, all factors",O,minp,0.231,0.142,1.0,1.0,false,0.23,0.143,1.0,1.0,false,0.231,0.142,false,0.23,0.143,false
+"item slopes, all factors",O,c=1,0.129,0.08,NaN,NaN,false,0.129,0.08,NaN,NaN,false,0.129,0.08,false,0.129,0.08,false
+"item slopes, all factors",O,c=2,0.322,0.154,NaN,NaN,false,0.326,0.155,NaN,NaN,false,0.322,0.154,false,0.326,0.155,false
+"item slopes, all factors",O,c=10,0.587,0.511,NaN,NaN,false,0.586,0.516,NaN,NaN,false,0.587,0.511,false,0.586,0.516,false
+"item slopes, all factors",O,c=100,0.672,0.568,NaN,NaN,false,0.672,0.575,NaN,NaN,false,0.672,0.568,false,0.672,0.575,false
+"item slopes, all factors",O,c=1000,0.674,0.572,NaN,NaN,false,0.61,0.578,NaN,NaN,false,0.674,0.572,false,0.61,0.578,false
+"item slopes, all factors",O_item,indicator,0.565,0.675,NaN,NaN,false,0.512,0.657,NaN,NaN,false,0.58,0.657,false,0.518,0.648,false
+"item slopes, all factors",O_item,adaptive,,,,,,,,,,,0.556,0.705,false,0.559,0.667,false
+"item slopes, all factors",O_item,minp,0.761,0.902,10.0,1000.0,false,0.759,0.874,10.0,1000.0,false,0.761,0.902,false,0.759,0.874,false
+"item slopes, all factors",O_item,c=1,0.798,0.816,NaN,NaN,false,0.805,0.817,NaN,NaN,false,0.798,0.816,false,0.805,0.817,false
+"item slopes, all factors",O_item,c=2,0.744,0.82,NaN,NaN,false,0.749,0.828,NaN,NaN,false,0.744,0.82,false,0.749,0.828,false
+"item slopes, all factors",O_item,c=10,0.499,0.811,NaN,NaN,false,0.495,0.804,NaN,NaN,false,0.499,0.811,false,0.495,0.804,false
+"item slopes, all factors",O_item,c=100,0.513,0.745,NaN,NaN,false,0.53,0.724,NaN,NaN,false,0.513,0.745,false,0.53,0.724,false
+"item slopes, all factors",O_item,c=1000,0.546,0.704,NaN,NaN,false,0.558,0.664,NaN,NaN,false,0.546,0.704,false,0.558,0.664,false
+"item slopes, all factors",O_subj,indicator,0.834,0.915,NaN,NaN,false,0.836,0.917,NaN,NaN,false,0.834,0.915,false,0.837,0.917,false
+"item slopes, all factors",O_subj,adaptive,,,,,,,,,,,0.824,0.916,false,0.824,0.918,false
+"item slopes, all factors",O_subj,minp,0.798,0.731,1.0,1.0,false,0.796,0.729,1.0,1.0,false,0.798,0.731,false,0.796,0.729,false
+"item slopes, all factors",O_subj,c=1,0.642,0.621,NaN,NaN,false,0.642,0.621,NaN,NaN,false,0.642,0.621,false,0.642,0.621,false
+"item slopes, all factors",O_subj,c=2,0.834,0.739,NaN,NaN,false,0.835,0.739,NaN,NaN,false,0.834,0.739,false,0.835,0.739,false
+"item slopes, all factors",O_subj,c=10,0.821,0.888,NaN,NaN,false,0.825,0.888,NaN,NaN,false,0.821,0.888,false,0.825,0.888,false
+"item slopes, all factors",O_subj,c=100,0.782,0.904,NaN,NaN,false,0.792,0.904,NaN,NaN,false,0.782,0.904,false,0.792,0.904,false
+"item slopes, all factors",O_subj,c=1000,0.824,0.916,NaN,NaN,false,0.824,0.918,NaN,NaN,false,0.824,0.916,false,0.824,0.918,false
+"maximal, zero correlations",F,indicator,0.849,0.853,NaN,NaN,false,0.855,0.857,NaN,NaN,false,0.728,0.903,true,0.855,0.857,true
+"maximal, zero correlations",F,adaptive,,,,,,,,,,,0.849,0.857,true,0.855,0.863,true
+"maximal, zero correlations",F,minp,0.849,0.857,1.0,1.0,false,0.855,0.863,1.0,100.0,false,0.849,0.857,true,0.855,0.863,true
+"maximal, zero correlations",F,c=1,0.847,0.853,NaN,NaN,false,0.853,0.858,NaN,NaN,false,0.847,0.853,true,0.853,0.858,true
+"maximal, zero correlations",F,c=2,0.848,0.853,NaN,NaN,false,0.854,0.86,NaN,NaN,false,0.848,0.853,true,0.854,0.86,true
+"maximal, zero correlations",F,c=10,0.849,0.854,NaN,NaN,false,0.855,0.859,NaN,NaN,false,0.849,0.854,true,0.855,0.859,true
+"maximal, zero correlations",F,c=100,0.849,0.853,NaN,NaN,false,0.855,0.857,NaN,NaN,false,0.849,0.853,true,0.855,0.857,true
+"maximal, zero correlations",F,c=1000,0.849,0.853,NaN,NaN,false,0.855,0.857,NaN,NaN,false,0.849,0.853,true,0.855,0.857,true
+"maximal, zero correlations",O,indicator,0.091,0.104,NaN,NaN,false,0.065,0.091,NaN,NaN,false,0.091,0.104,true,0.065,0.091,true
+"maximal, zero correlations",O,adaptive,,,,,,,,,,,0.082,0.107,true,0.087,0.091,true
+"maximal, zero correlations",O,minp,0.058,0.052,1.0,1.0,false,0.052,0.052,1.0,1.0,false,0.058,0.052,true,0.052,0.052,true
+"maximal, zero correlations",O,c=1,0.026,0.026,NaN,NaN,false,0.024,0.025,NaN,NaN,false,0.026,0.026,true,0.024,0.025,true
+"maximal, zero correlations",O,c=2,0.157,0.071,NaN,NaN,false,0.158,0.068,NaN,NaN,false,0.157,0.071,true,0.158,0.068,true
+"maximal, zero correlations",O,c=10,0.09,0.135,NaN,NaN,false,0.083,0.123,NaN,NaN,false,0.09,0.135,true,0.083,0.123,true
+"maximal, zero correlations",O,c=100,0.076,0.1,NaN,NaN,false,0.082,0.093,NaN,NaN,false,0.076,0.1,true,0.082,0.093,true
+"maximal, zero correlations",O,c=1000,0.082,0.107,NaN,NaN,false,0.087,0.091,NaN,NaN,false,0.082,0.107,true,0.087,0.091,true
+"maximal, zero correlations",O_item,indicator,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.537,0.463,true,0.267,0.262,true
+"maximal, zero correlations",O_item,adaptive,,,,,,,,,,,0.409,0.475,true,0.684,0.358,true
+"maximal, zero correlations",O_item,minp,0.001,0.001,1.0,1.0,true,0.001,0.001,1.0,1.0,true,0.458,0.722,true,0.643,0.585,true
+"maximal, zero correlations",O_item,c=1,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.116,0.344,true,0.693,0.71,true
+"maximal, zero correlations",O_item,c=2,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.394,0.605,true,0.19,0.244,true
+"maximal, zero correlations",O_item,c=10,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.207,0.399,true,0.437,0.334,true
+"maximal, zero correlations",O_item,c=100,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.914,0.975,true,0.415,0.312,true
+"maximal, zero correlations",O_item,c=1000,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.35,0.271,true,0.334,0.265,true
+"maximal, zero correlations",O_subj,indicator,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.918,0.939,true,0.979,0.881,true
+"maximal, zero correlations",O_subj,adaptive,,,,,,,,,,,0.391,0.52,true,0.791,0.952,true
+"maximal, zero correlations",O_subj,minp,0.001,0.001,1.0,1.0,true,0.001,0.001,1.0,1.0,true,0.718,0.879,true,0.837,0.883,true
+"maximal, zero correlations",O_subj,c=1,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.699,0.699,true,0.338,0.618,true
+"maximal, zero correlations",O_subj,c=2,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.745,0.672,true,0.61,0.517,true
+"maximal, zero correlations",O_subj,c=10,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.242,0.462,true,0.649,0.939,true
+"maximal, zero correlations",O_subj,c=100,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.995,1.0,true,0.461,0.797,true
+"maximal, zero correlations",O_subj,c=1000,0.001,0.001,NaN,NaN,true,0.001,0.001,NaN,NaN,true,0.951,0.983,true,0.974,0.886,true
+subject and item slopes,F,indicator,0.612,0.612,NaN,NaN,false,0.615,0.615,NaN,NaN,false,0.612,0.612,false,0.681,0.616,false
+subject and item slopes,F,adaptive,,,,,,,,,,,0.612,0.614,false,0.615,0.619,false
+subject and item slopes,F,minp,0.612,0.614,1.0,1.0,false,0.615,0.619,1.0,1.0,false,0.612,0.614,false,0.615,0.619,false
+subject and item slopes,F,c=1,0.612,0.612,NaN,NaN,false,0.615,0.614,NaN,NaN,false,0.612,0.612,false,0.615,0.614,false
+subject and item slopes,F,c=2,0.612,0.614,NaN,NaN,false,0.615,0.615,NaN,NaN,false,0.612,0.614,false,0.615,0.615,false
+subject and item slopes,F,c=10,0.612,0.612,NaN,NaN,false,0.615,0.615,NaN,NaN,false,0.612,0.612,false,0.615,0.615,false
+subject and item slopes,F,c=100,0.612,0.612,NaN,NaN,false,0.615,0.615,NaN,NaN,false,0.612,0.612,false,0.615,0.615,false
+subject and item slopes,F,c=1000,0.612,0.612,NaN,NaN,false,0.615,0.615,NaN,NaN,false,0.612,0.612,false,0.615,0.615,false
+subject and item slopes,O,indicator,0.25,0.396,NaN,NaN,false,0.242,0.392,NaN,NaN,false,0.25,0.396,false,0.242,0.392,false
+subject and item slopes,O,adaptive,,,,,,,,,,,0.222,0.388,false,0.227,0.389,false
+subject and item slopes,O,minp,0.15,0.091,1.0,1.0,false,0.155,0.091,1.0,1.0,false,0.15,0.091,false,0.155,0.091,false
+subject and item slopes,O,c=1,0.081,0.052,NaN,NaN,false,0.083,0.052,NaN,NaN,false,0.081,0.052,false,0.083,0.052,false
+subject and item slopes,O,c=2,0.11,0.079,NaN,NaN,false,0.111,0.081,NaN,NaN,false,0.11,0.079,false,0.111,0.081,false
+subject and item slopes,O,c=10,0.307,0.341,NaN,NaN,false,0.312,0.343,NaN,NaN,false,0.307,0.341,false,0.312,0.343,false
+subject and item slopes,O,c=100,0.188,0.373,NaN,NaN,false,0.191,0.374,NaN,NaN,false,0.188,0.373,false,0.191,0.374,false
+subject and item slopes,O,c=1000,0.222,0.388,NaN,NaN,false,0.227,0.389,NaN,NaN,false,0.222,0.388,false,0.227,0.389,false
+subject and item slopes,O_item,indicator,0.748,0.855,NaN,NaN,false,0.743,0.864,NaN,NaN,false,0.748,0.855,false,0.744,0.862,false
+subject and item slopes,O_item,adaptive,,,,,,,,,,,0.833,0.872,false,0.737,0.867,false
+subject and item slopes,O_item,minp,0.952,0.931,100.0,1.0,false,0.922,0.933,1000.0,1.0,false,0.952,0.931,false,0.922,0.933,false
+subject and item slopes,O_item,c=1,0.821,0.788,NaN,NaN,false,0.82,0.787,NaN,NaN,false,0.821,0.788,false,0.82,0.787,false
+subject and item slopes,O_item,c=2,0.898,0.869,NaN,NaN,false,0.9,0.87,NaN,NaN,false,0.898,0.869,false,0.9,0.87,false
+subject and item slopes,O_item,c=10,0.96,0.887,NaN,NaN,false,0.964,0.888,NaN,NaN,false,0.96,0.887,false,0.964,0.888,false
+subject and item slopes,O_item,c=100,0.789,0.896,NaN,NaN,false,0.812,0.912,NaN,NaN,false,0.789,0.896,false,0.812,0.912,false
+subject and item slopes,O_item,c=1000,0.831,0.872,NaN,NaN,false,0.734,0.867,NaN,NaN,false,0.831,0.872,false,0.734,0.867,false
+subject and item slopes,O_subj,indicator,0.818,0.622,NaN,NaN,false,0.78,0.635,NaN,NaN,false,0.818,0.622,false,0.782,0.636,false
+subject and item slopes,O_subj,adaptive,,,,,,,,,,,0.808,0.638,false,0.809,0.649,false
+subject and item slopes,O_subj,minp,0.914,0.752,1.0,1.0,false,0.916,0.75,1.0,1.0,false,0.914,0.752,false,0.916,0.75,false
+subject and item slopes,O_subj,c=1,0.713,0.538,NaN,NaN,false,0.714,0.538,NaN,NaN,false,0.713,0.538,false,0.714,0.538,false
+subject and item slopes,O_subj,c=2,0.894,0.865,NaN,NaN,false,0.895,0.866,NaN,NaN,false,0.894,0.865,false,0.895,0.866,false
+subject and item slopes,O_subj,c=10,0.735,0.692,NaN,NaN,false,0.738,0.695,NaN,NaN,false,0.735,0.692,false,0.738,0.695,false
+subject and item slopes,O_subj,c=100,0.81,0.706,NaN,NaN,false,0.807,0.704,NaN,NaN,false,0.81,0.706,false,0.807,0.704,false
+subject and item slopes,O_subj,c=1000,0.805,0.638,NaN,NaN,false,0.805,0.649,NaN,NaN,false,0.805,0.638,false,0.805,0.649,false

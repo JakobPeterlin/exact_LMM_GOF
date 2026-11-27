@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\caption{The fixed-part process with the symmetric root $\widehat{\bm V}^{-1/2}$, the whitener of $F$ (S), and with the structured factor of the one-level implementation ($F_{\rm C}$, C): rejection rates at $\alpha=0.05$ on the first 1000 replicates of the paper's study at $n=250$ and 1000 and the first 300 at $n=4000$ (ML fits, $B=999$, the same Gaussian draws for both), with indicator weights (I) and the data-driven scale (D); ``agree'' is the share of replicates in which the two CvM tests with the data-driven scale reach the same decision and $\overline{|\Delta p|}$ the mean absolute difference of their $p$-values. Hypotheses: $H_0$; $x_1^2$, the quadratic term omitted from the fit; slope 1, the subject slope omitted. Monte Carlo standard error of a rate at most 0.029 (0.007 at the nominal level with 1000 replicates); the paired standard error of a difference is smaller. Leading zeros are omitted.}
+\label{tab:whitener-compare}
+\begin{tabular}{@{}llr rrrr rrrr rr@{}}
+\toprule
+ & & & \multicolumn{4}{c}{KS} & \multicolumn{4}{c}{CvM} & & \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-11}
+ & & & \multicolumn{2}{c}{I} & \multicolumn{2}{c}{D} & \multicolumn{2}{c}{I} & \multicolumn{2}{c}{D} & & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+design & hypothesis & $n$ & C & S & C & S & C & S & C & S & agree & $\overline{|\Delta p|}$ \\
+\midrule
+\multirow{9}{*}{nested} & \multirow{3}{*}{$H_0$} & 250 & .046 & .043 & .041 & .042 & .042 & .041 & .037 & .035 & .994 & 0.035 \\
+ &  & 1000 & .042 & .044 & .047 & .048 & .047 & .043 & .039 & .039 & .996 & 0.029 \\
+ &  & 4000 & .043 & .040 & .057 & .053 & .053 & .050 & .047 & .050 & .997 & 0.026 \\
+\addlinespace[1pt]
+ & \multirow{3}{*}{$x_1^2$} & 250 & .073 & .074 & .079 & .074 & .088 & .085 & .088 & .082 & .990 & 0.034 \\
+ &  & 1000 & .148 & .153 & .183 & .178 & .219 & .217 & .200 & .205 & .981 & 0.024 \\
+ &  & 4000 & .530 & .530 & .587 & .593 & .640 & .640 & .620 & .623 & .970 & 0.007 \\
+\addlinespace[1pt]
+ & \multirow{3}{*}{slope 1} & 250 & .045 & .040 & .042 & .038 & .046 & .042 & .044 & .041 & .989 & 0.026 \\
+ &  & 1000 & .049 & .049 & .039 & .047 & .046 & .045 & .045 & .050 & .991 & 0.023 \\
+ &  & 4000 & .043 & .040 & .060 & .057 & .053 & .050 & .053 & .053 & 1.000 & 0.022 \\
+\midrule
+\multirow{9}{*}{crossed} & \multirow{3}{*}{$H_0$} & 250 & .041 & .044 & .039 & .042 & .043 & .043 & .043 & .047 & .958 & 0.188 \\
+ &  & 1000 & .039 & .045 & .038 & .048 & .041 & .040 & .039 & .044 & .937 & 0.232 \\
+ &  & 4000 & .057 & .043 & .057 & .057 & .050 & .050 & .057 & .057 & .913 & 0.234 \\
+\addlinespace[1pt]
+ & \multirow{3}{*}{$x_1^2$} & 250 & .057 & .070 & .063 & .081 & .085 & .095 & .070 & .092 & .932 & 0.177 \\
+ &  & 1000 & .169 & .219 & .159 & .253 & .201 & .280 & .171 & .285 & .824 & 0.176 \\
+ &  & 4000 & .473 & .650 & .427 & .780 & .573 & .803 & .537 & .820 & .690 & 0.084 \\
+\addlinespace[1pt]
+ & \multirow{3}{*}{slope 1} & 250 & .045 & .043 & .039 & .044 & .043 & .042 & .045 & .051 & .946 & 0.193 \\
+ &  & 1000 & .042 & .042 & .043 & .048 & .054 & .043 & .048 & .049 & .937 & 0.238 \\
+ &  & 4000 & .053 & .050 & .050 & .057 & .043 & .050 & .047 & .047 & .927 & 0.257 \\
+\bottomrule
+\end{tabular}
+\end{table}

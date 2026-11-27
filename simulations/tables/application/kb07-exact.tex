@@ -1,0 +1,42 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Gaussian and exact-conditional $p$-values (KS/CvM, $B=999$, ML fits) for the \texttt{kb07} models. Gaussian: the secondary marks of the paper's construction. Exact: the $b$th secondary mark vector is replaced by $\bm c_a+d\sqrt r\,\bm R\bm\xi_b/\|\bm R\bm\xi_b\|$ with the same $\bm\xi_b$, orderings and scales (Proposition~3), under which the primary and secondary statistics are conditionally i.i.d. I denotes indicator weights and D the data-driven scale (minimum-$p$ rule over $c\in\{1,2,10,100,1000\}$). $F$ uses the implemented whitener.}
+\label{tab:kb07-exact}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{Gaussian} & \multicolumn{2}{c}{Exact conditional} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Model & Process & I & D & I & D \\
+\midrule
+\multirow{4}{*}{Intercepts} & $O$ & 0.001/0.001 & 0.001/0.002 & 0.001/0.001 & 0.001/0.002 \\
+ & $O_{\mathrm{subj}}$ & 0.898/0.961 & 0.875/0.825 & 0.899/0.960 & 0.870/0.827 \\
+ & $O_{\mathrm{item}}$ & 0.001/0.001 & 0.001/0.001 & 0.001/0.001 & 0.001/0.001 \\
+ & $F$ & 0.797/0.797 & 0.797/0.800 & \textemdash & \textemdash \\
+\addlinespace[2pt]
+\multirow{4}{*}{Item slope} & $O$ & 0.522/0.598 & 0.336/0.220 & 0.526/0.599 & 0.337/0.221 \\
+ & $O_{\mathrm{subj}}$ & 0.883/0.955 & 0.924/0.900 & 0.883/0.959 & 0.925/0.902 \\
+ & $O_{\mathrm{item}}$ & 0.865/0.828 & 0.970/0.952 & 0.863/0.831 & 0.967/0.955 \\
+ & $F$ & 0.810/0.786 & 0.810/0.791 & \textemdash & \textemdash \\
+\addlinespace[2pt]
+\multirow{4}{*}{Subject and item slopes} & $O$ & 0.250/0.396 & 0.150/0.091 & 0.253/0.390 & 0.145/0.084 \\
+ & $O_{\mathrm{subj}}$ & 0.818/0.622 & 0.914/0.752 & 0.824/0.629 & 0.911/0.751 \\
+ & $O_{\mathrm{item}}$ & 0.748/0.855 & 0.952/0.931 & 0.746/0.856 & 0.953/0.931 \\
+ & $F$ & 0.612/0.612 & 0.612/0.614 & \textemdash & \textemdash \\
+\addlinespace[2pt]
+\multirow{4}{*}{Item slopes, all factors} & $O$ & 0.696/0.574 & 0.231/0.142 & 0.694/0.578 & 0.236/0.147 \\
+ & $O_{\mathrm{subj}}$ & 0.834/0.915 & 0.798/0.731 & 0.842/0.915 & 0.803/0.733 \\
+ & $O_{\mathrm{item}}$ & 0.565/0.675 & 0.761/0.902 & 0.569/0.678 & 0.761/0.907 \\
+ & $F$ & 0.827/0.813 & 0.827/0.814 & \textemdash & \textemdash \\
+\addlinespace[2pt]
+\multirow{4}{*}{Maximal, zero correl.} & $O$ & 0.091/0.104 & 0.058/0.052 & 0.092/0.098 & 0.061/0.057 \\
+ & $O_{\mathrm{subj}}$ & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & $O_{\mathrm{item}}$ & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & $F$ & 0.849/0.853 & 0.849/0.857 & \textemdash & \textemdash \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Dashes denote statistics that are identical for the primary and every secondary process up to rounding: the two level-specific processes of the maximal model, whose weight vectors lie in $\operatorname{col}(\bm Z)$ and are annihilated by $\bm P$, and every exact-conditional $F$ test, because the $F$ weights are constant on the eight factor cells and lie in $\operatorname{col}(\bm X)\subseteq\operatorname{col}[\bm X,\bm Z]$, so that $\bm R\bm s(t)=\bm 0$ and only the common offset $\bm c_F$ remains: conditionally on $\mathcal H$ the $F$ process carries no information in this design, whereas the Gaussian calibration treats the whitened group-effect component ($\operatorname{tr}\bm\Delta_F=\operatorname{rank}\bm Z$) as random.
+\end{minipage}
+\end{table}

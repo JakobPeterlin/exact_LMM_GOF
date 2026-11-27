@@ -1,0 +1,39 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Rejection rates at $\alpha=0.05$ of the CvM tests with the data-driven scale (minimum-$p$ rule over $\lambda=c/I$, $c\in\{1,2,10,100,1000\}$) and of the tests that name the alternative, on the same 1000 replicates of the paper's study (ML fits, $B=999$): the Wald $z$-test of $x_1^2$ added to the fitted model, and the likelihood-ratio tests $\mathrm{LRT}_l$ of one additional correlated random slope at level $l$ (reference $\tfrac12\chi^2_k+\tfrac12\chi^2_{k+1}$, $k$ the number of random coefficients of the level in the fitted model).}
+\label{tab:benchmark}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+design & hypothesis & $n$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ & Wald $x_1^2$ & $\mathrm{LRT}_1$ & $\mathrm{LRT}_2$ \\
+\midrule
+\multirow{8}{*}{nested} & \multirow{2}{*}{$H_0$} & 1000 & 0.039 & 0.047 & 0.045 & 0.037 & 0.044 & 0.044$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.058 & 0.044 & 0.050 & 0.035 & 0.053 & 0.042$^{\dagger}$ & 0.032$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted $x_1^2$} & 1000 & 0.200 & 0.065 & 0.064 & 0.067 & 0.536 & 0.042$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.643 & 0.080 & 0.146 & 0.174 & 0.986 & 0.043$^{\dagger}$ & 0.032$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 1} & 1000 & 0.045 & 0.112 & 0.186 & 0.073 & 0.042 & 0.632 & 0.069$^{\dagger}$ \\
+ &  & 4000 & 0.060 & 0.279 & 0.476 & 0.070 & 0.064 & 0.997 & 0.148$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 2} & 1000 & 0.039 & 0.185 & 0.058 & 0.343 & 0.047 & 0.310$^{\dagger}$ & 0.881 \\
+ &  & 4000 & 0.059 & 0.419 & 0.072 & 0.636 & 0.052 & 0.801$^{\dagger}$ & 1.000 \\
+\midrule
+\multirow{8}{*}{crossed} & \multirow{2}{*}{$H_0$} & 1000 & 0.039 & 0.044 & 0.051 & 0.067 & 0.064 & 0.029$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.050 & 0.051 & 0.055 & 0.060 & 0.050 & 0.032$^{\dagger}$ & 0.042$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted $x_1^2$} & 1000 & 0.171 & 0.050 & 0.094 & 0.071 & 0.620 & 0.030$^{\dagger}$ & 0.034$^{\dagger}$ \\
+ &  & 4000 & 0.542 & 0.071 & 0.305 & 0.131 & 0.998 & 0.030$^{\dagger}$ & 0.043$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 1} & 1000 & 0.048 & 0.073 & 0.299 & 0.060 & 0.069 & 0.916 & 0.028$^{\dagger}$ \\
+ &  & 4000 & 0.050 & 0.162 & 0.687 & 0.055 & 0.061 & 1.000 & 0.041$^{\dagger}$ \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 2} & 1000 & 0.044 & 0.083 & 0.048 & 0.273 & 0.061 & 0.032$^{\dagger}$ & 0.917 \\
+ &  & 4000 & 0.047 & 0.161 & 0.049 & 0.700 & 0.050 & 0.031$^{\dagger}$ & 1.000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Monte Carlo standard errors: at most 0.016 (rate 0.5), 0.007 at the nominal level. $O_1$ indexes subjects, $O_2$ clusters (nested) or items (crossed). $\mathrm{LRT}_l$ adds the omitted slope of level $l$ ($x_1$ for subjects, $x_2$ for clusters or items; $k=1$, reference $\tfrac12\chi^2_1+\tfrac12\chi^2_2$) when the fitted model lacks it; $^{\dagger}$: the fitted model already contains that slope and a slope of the other covariate, whose true variance is zero, is added ($k=2$, reference $\tfrac12\chi^2_2+\tfrac12\chi^2_3$), so these entries are sizes, or the reaction of the test to a misspecification elsewhere; in the nested design a subject-level slope of $x_2$ contains the omitted cluster-level slope of $x_2$, so $\mathrm{LRT}_1$ in the row ``omitted slope, level 2'' attributes that slope to the wrong level.
+\end{minipage}
+\end{table}

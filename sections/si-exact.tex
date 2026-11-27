@@ -1,0 +1,188 @@
+\section{Proofs of the exact results}
+\label{sec:si-exact}
+This section proves the finite-sample calibration results and the
+within-span blindness result in Sections~\ref{M-sec:exact}
+and~\ref{M-sec:power} of the paper (Propositions~\ref{M-prop:exact-main}
+and~\ref{M-prop:finite-rank-main}, Theorem~\ref{M-thm:exact-main} and
+Corollary~\ref{M-cor:blind-main}), whose notation it uses.
+The argument has two steps: conditioning fixes the fit and leaves a
+uniform residual direction; exchangeability of that direction and the
+secondary draws then gives the rank bounds. No limit in the sample size
+or the number of groups is taken.
+
+\subsection{The finite-sample results}
+
+\begin{proof}[Proof of Proposition~\ref{M-prop:exact-main} of the paper]
+\emph{The fit is fixed by the conditioning information.}
+By Lemma~\ref{M-lem:residual-space} of the paper both objectives depend on
+$\bm y$ only through $\bm\Pi\bm y$ and $\|\bm R\bm y\|^2$, so their
+minimisers, with the measurable tie-breaking rule, are
+$\mathcal H$-measurable; the GLS coefficient map and the prediction
+matrices annihilate $\operatorname{ran}(\bm R)$ ($\bm\Gamma\bm R=\bm0$ and
+$\widehat{\bm H}_S\bm R=\bm0$ in Lemma~\ref{M-lem:residual-space} of the
+paper), so the GLS coefficients,
+the orderings and the relative scales are functions of $\bm\Pi\bm y$ and of
+the fitted parameters, hence $\mathcal H$-measurable.
+
+\emph{The remaining direction is uniform.}
+For the projected processes the marks are
+$\widehat\sigma^{-1}\bm R\bm M\bm y=\widehat\sigma^{-1}\bm R\bm y$, because
+$\bm R\bm X=\bm0$. Since $\bm R\bm y=\sigma\bm R\bm\epsilon$ is independent
+of $\bm\Pi\bm y$, its direction is uniform on the unit sphere of
+$\operatorname{ran}(\bm R)$ and independent of its length and of
+$\mathcal H$; this proves \eqref{M-eq:conditional-representation}.
+The $F$ part follows from the offset decomposition in
+Proposition~\ref{prop:exact-F} below.
+\end{proof}
+
+\paragraph{The fitted offset and Gaussian draws.}
+The projected processes have no offset. For the comparison in
+Section~\ref{M-sec:gaussian-approx} of the paper,
+the Gaussian secondary marks of a projected process are
+$\bm R\{\widehat{\bm V}^{1/2}\bm\xi-\bm X(\widehat{\bm\beta}^\#-\widehat{\bm\beta})/\widehat\sigma\}
+=\bm R\widehat{\bm V}^{1/2}\bm\xi=\bm R\bm\xi$, because $\bm R\bm X=\bm0$
+and $\bm R\widehat{\bm V}^{1/2}=\bm R$ (Lemma~\ref{M-lem:residual-space}).
+For $F$, the next proposition separates the offset retained by the exact
+test from the additional randomness introduced by Gaussian draws.
+
+\begin{proposition}[The primary fixed-part process]\label{prop:exact-F}
+In the setting of Proposition~\ref{M-prop:exact-main} of the paper let
+$\bm A$ be an $\mathcal H$-measurable whitener with $\bm A\widehat{\bm V}\bm A^{\mathsf T}=\bm I$ and
+$\bm A\bm R=\bm R$, for instance the symmetric root $\widehat{\bm V}^{-1/2}$
+of $F$ or the structured factor of Section~\ref{sec:si-simulations}. Put
+\[
+ \bm A_F=\bm A\bm M,\qquad
+ \bm c_F=\widehat\sigma^{-1}\bm A_F\bm\Pi\bm y.
+\]
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Exact conditional law.} The vector
+$\bm c_F\in\operatorname{ran}(\bm\Pi)$ is $\mathcal H$-measurable, and
+the primary marks of $F$ are
+\[
+ \widehat\sigma^{-1}\bm A_F\bm y
+ =\bm c_F+\widehat\sigma^{-1}\bm R\bm y.
+\]
+Their conditional law given $\mathcal H$ is that of $\bm c_F$ plus the
+uniform-direction term in \eqref{M-eq:conditional-representation}.
+\item \emph{Gaussian draws.} Define
+\[
+ \bm J_F=\bm A_F\widehat{\bm V}^{1/2},\qquad
+ \bm E_F=\bm J_F-\bm R,\qquad
+ \bm I_X=\bm X^{\mathsf T}\widehat{\bm V}^{-1}\bm X.
+\]
+Then $\bm E_F\bm R=\bm0$, and the Gaussian secondary marks have the law
+$\bm R\bm\xi_b+\bm E_F\bm\zeta_b$, where $\bm\xi_b$ and $\bm\zeta_b$
+are independent standard Gaussian vectors. Their covariance is
+\[
+ \bm\Sigma_F=\bm I-\bm A\bm X\bm I_X^{-1}\bm X^{\mathsf T}\bm A^{\mathsf T},
+ \qquad \bm E_F\bm E_F^{\mathsf T}=\bm\Sigma_F-\bm R.
+\]
+The matrix $\bm\Sigma_F$ is an orthogonal projection equal to the identity
+on $\operatorname{ran}(\bm R)$, and
+$\bm0\preceq\bm\Sigma_F-\bm R\preceq\bm I-\bm R$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\emph{Exact decomposition.}
+The identities $\bm\Gamma\bm R=\bm0$ and $\widehat{\bm V}^{\pm1/2}\bm R=\bm R$
+of Lemma~\ref{M-lem:residual-space} and $\bm A\bm R=\bm R$ give
+$\bm A_F\bm R=\bm R$. From $\bm A\widehat{\bm V}\bm A^{\mathsf T}=\bm I$ we
+have $\bm A^{\mathsf T}\bm A=\widehat{\bm V}^{-1}$, so
+$\bm A^{\mathsf T}\bm R=\bm A^{\mathsf T}\bm A\bm R=\widehat{\bm V}^{-1}\bm R=\bm R$
+and $\bm R\bm A_F=\bm R\bm M=\bm R$; hence $\bm c_F\in\operatorname{ran}(\bm\Pi)$,
+and $\bm c_F$ is a function of $\bm\Pi\bm y$ and of the fit, hence
+$\mathcal H$-measurable. The primary marks are
+\[
+ \widehat\sigma^{-1}\bm A_F\bm y
+ =\bm c_F+\widehat\sigma^{-1}\bm A_F\bm R\bm y
+ =\bm c_F+\widehat\sigma^{-1}\bm R\bm y.
+\]
+The conditional law follows from the uniform-direction argument above.
+
+\emph{Gaussian decomposition and covariance.}
+$\bm J_F\bm R=\bm R\bm J_F=\bm R$, so $\bm E_F\bm R=\bm0$ and
+$\bm J_F\bm\xi=\bm R\bm\xi+\bm E_F\bm\Pi\bm\xi$; the Gaussian components
+$\bm R\bm\xi$ and $\bm\Pi\bm\xi$ are independent, and replacing the second
+by $\bm\Pi\bm\zeta$ preserves the law. Direct multiplication with
+$\bm M\widehat{\bm V}\bm M^{\mathsf T}=\widehat{\bm V}-\bm X\bm I_X^{-1}\bm X^{\mathsf T}$
+gives $\bm J_F\bm J_F^{\mathsf T}=\bm\Sigma_F$, an orthogonal projection
+that equals the identity on $\operatorname{ran}(\bm R)$ and preserves its
+complement. Thus $\bm\Sigma_F$ and $\bm\Pi$ commute, and
+\[
+ \bm\Sigma_F-\bm R=\bm\Sigma_F\bm\Pi=\bm E_F\bm E_F^{\mathsf T}
+\]
+is the
+orthogonal projection onto
+$\operatorname{ran}(\bm\Sigma_F)\cap\operatorname{ran}(\bm\Pi)$, hence
+$\preceq\bm\Pi=\bm I-\bm R$.
+\end{proof}
+
+The exchangeable-row proposition is \citet[Proposition~1]{asymptoticcalibration}.
+Applying it conditionally to rows that share the fitted information gives
+the rank bounds used below.
+
+\begin{proof}[Proof of Theorem~\ref{M-thm:exact-main} of the paper]
+By Proposition~\ref{M-prop:exact-main}, conditionally on $\mathcal H$ the
+primary marks have the law of $\bm c_a+\|\bm z_0\|\bm R\bm\xi_0/\|\bm R\bm\xi_0\|$
+for a standard Gaussian $\bm\xi_0$, with $\bm c_a=\bm0$ for the projected
+processes, while $\bm c_a$, $\|\bm z_0\|$, the orderings, the scales and the weights
+are $\mathcal H$-measurable. The secondary marks of draw $b$ are the same
+function of an independent standard Gaussian $\bm\xi_b$. Conditionally on
+$\mathcal H$, the $B+1$ mark vectors are therefore independent and
+identically distributed, and so are the statistic vectors, which are fixed
+measurable functions of the marks given $\mathcal H$. For a single column
+the inclusive rank of the primary statistic among $N=B+1$ exchangeable
+values satisfies $\Pr(\text{rank}\le k\mid\mathcal H)\le k/N$, with
+equality when ties have conditional probability zero, which is the
+single-column assertion with $k=\lfloor\alpha N\rfloor$. The minimum-$p$
+assertion is Proposition~\ref{M-prop:finite-rank-main} applied
+conditionally on $\mathcal H$. The unconditional bounds follow by
+integration.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{M-cor:blind-main} of the paper]
+Under the model of the corollary, $\bm v\in\operatorname{col}[\bm X,\bm Z]$,
+so $\bm R\bm y=\sigma\bm R\bm\epsilon$ and
+$\bm\Pi\bm y=\bm X\bm\beta+\bm v+\sigma\bm\Pi\bm\epsilon$. The vectors
+$\bm R\bm\epsilon$ and $\bm\Pi\bm\epsilon$ are independent, and $\bm v$ is
+independent of $\bm\epsilon$, so $\bm R\bm y$ is independent of
+$\bm\Pi\bm y$ and its direction is uniform on the unit sphere of
+$\operatorname{ran}(\bm R)$, whatever the law of $\bm v$. The
+$\mathcal H$-measurability of the fit, of the orderings and of the scales
+in the proof of Proposition~\ref{M-prop:exact-main} is an algebraic
+property of the feasible family and of the objectives, not of the law of
+the data. The argument of Theorem~\ref{M-thm:exact-main} therefore applies
+verbatim to the projected processes.
+\end{proof}
+
+\subsection{Two constructed cases}
+Table~\ref{tab:gaussian-failure} gives two constructed null cases in
+which Gaussian draws with the marks divided by $\widehat\sigma$
+(Section~\ref{M-sec:gaussian-approx} of the paper) and the exact test
+separate. The data sets of the second case are also analysed in
+\citet{asymptoticcalibration}, where the marks are scaled by the residual
+standard deviation instead of $\widehat\sigma$. The two cases are the
+cells $n=100$ of the twenty-fixed-effects situation and $r=50$ of the
+short series in the study of Section~\ref{sec:si-small-r}, which uses
+other seeds, 10\,000 replicates and both scales.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Two constructed null cases in which unrescaled Gaussian draws (G) for $O$ fail and the exact test (E) does not: sizes at $\alpha=0.05$ over 2000 replicates (ML fits, $B=999$, indicator weights I and the minimum-$p$ rule D), with the mean and the 5\% and 95\% quantiles of the radial factor $d=\|\bm R\bm y\|/(\widehat\sigma\sqrt r)$ and the share of singular fits (sing.). Many fixed effects: $n=100$ in 20 subjects of 5 with a random intercept and $p=20$ (an intercept and 19 standard normal covariates); small residual dimension: $n=150$ in 50 subjects of 3 with random intercept and slope, $p=2$, $r=50$. Monte Carlo standard error 0.005 at 0.05.}
+\label{tab:gaussian-failure}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{KS} & \multicolumn{2}{c}{CvM} & & & & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Case & Weights & G & E & G & E & $r$ & $\bar d$ (5\%, 95\% quantiles) & sing. \\
+\midrule
+Many fixed effects & I & 0.117 & 0.048 & 0.110 & 0.054 & 61 & 1.138 (1.130, 1.143) & 0.00 \\
+ & D & 0.112 & 0.054 & 0.111 & 0.057 &  &  &  \\
+\addlinespace[2pt]
+Small residual dimension & I & 0.038 & 0.045 & 0.037 & 0.048 & 50 & 0.997 (0.911, 1.071) & 0.01 \\
+ & D & 0.037 & 0.044 & 0.032 & 0.043 &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\caption{Empirical size of the KS tests under $H_0$ at level $\alpha=0.05$ with the data-driven $\lambda$ (smallest $p$-value over $\lambda=c/I$ with $c\in\{1, 2, 10, 100, 1000\}$ and $I$ the central 90\% range of the ordering values), REML fitting, 1000 replicates (Monte Carlo standard error 0.007) and $B=999$ secondary processes.}
+\label{tab:size-remlR-minp_KS}
+\begin{tabular}{llrrrrr}
+\toprule
+& $n$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ & $O_{3}$ \\
+\midrule
+\multirow{4}{*}{one level} & 250 & 0.061 & 0.047 & 0.047 & -- & -- \\
+ & 1000 & 0.058 & 0.051 & 0.051 & -- & -- \\
+ & 4000 & 0.055 & 0.047 & 0.047 & -- & -- \\
+ & 16000 & 0.053 & 0.052 & 0.052 & -- & -- \\
+\midrule
+\multirow{4}{*}{two nested levels} & 250 & 0.041 & 0.060 & 0.041 & 0.041 & -- \\
+ & 1000 & 0.047 & 0.051 & 0.046 & 0.047 & -- \\
+ & 4000 & 0.049 & 0.047 & 0.054 & 0.039 & -- \\
+ & 16000 & 0.047 & 0.043 & 0.059 & 0.043 & -- \\
+\midrule
+\multirow{4}{*}{two crossed levels} & 250 & 0.035 & 0.046 & 0.045 & 0.041 & -- \\
+ & 1000 & 0.038 & 0.045 & 0.047 & 0.051 & -- \\
+ & 4000 & 0.049 & 0.053 & 0.055 & 0.056 & -- \\
+ & 16000 & 0.050 & 0.052 & 0.052 & 0.046 & -- \\
+\midrule
+\multirow{4}{*}{nested, 5 centres} & 250 & 0.048 & 0.044 & 0.047 & 0.050 & -- \\
+ & 1000 & 0.053 & 0.034 & 0.043 & 0.044 & -- \\
+ & 4000 & 0.046 & 0.045 & 0.048 & 0.056 & -- \\
+ & 16000 & 0.054 & 0.042 & 0.047 & 0.049 & -- \\
+\midrule
+\multirow{4}{*}{three levels (nested $\times$ crossed)} & 250 & 0.046 & 0.055 & 0.057 & 0.048 & 0.037 \\
+ & 1000 & 0.067 & 0.054 & 0.053 & 0.059 & 0.051 \\
+ & 4000 & 0.039 & 0.036 & 0.051 & 0.053 & 0.038 \\
+ & 16000 & 0.038 & 0.054 & 0.050 & 0.063 & 0.038 \\
+\bottomrule
+\end{tabular}
+\end{table}

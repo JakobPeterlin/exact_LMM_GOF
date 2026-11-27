@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Gaussian (G) and exact (E) $p$-values of the $O$-type processes for the \texttt{kb07} models (KS/CvM, $B=999$, ML fits, the same draws): G uses the secondary marks $\bm R\bm\xi_b$, E their rescaling $d\sqrt r\,\bm R\bm\xi_b/\|\bm R\bm\xi_b\|$ of Theorem~\ref{M-thm:exact-main} of the paper. I denotes indicator weights and D the data-driven scale (minimum-$p$ rule); $d$ is the radial factor of the model.}
+\label{tab:kb07-gaussian}
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+ & & & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_{\mathrm{subj}}$} & \multicolumn{2}{c}{$O_{\mathrm{item}}$} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & Weights & $d$ & G & E & G & E & G & E \\
+\midrule
+Intercepts & I & 1.002 & 0.001/0.001 & 0.001/0.001 & 0.897/0.961 & 0.898/0.960 & 0.001/0.001 & 0.001/0.001 \\
+ & D &  & 0.001/0.002 & 0.001/0.002 & 0.871/0.821 & 0.870/0.826 & 0.001/0.001 & 0.001/0.001 \\
+\addlinespace[2pt]
+Item slope (precedent) & I & 1.002 & 0.520/0.601 & 0.526/0.599 & 0.884/0.955 & 0.883/0.959 & 0.866/0.826 & 0.865/0.830 \\
+ & D &  & 0.339/0.220 & 0.334/0.222 & 0.923/0.900 & 0.925/0.901 & 0.970/0.952 & 0.968/0.955 \\
+\addlinespace[2pt]
+Subject and item slopes (precedent) & I & 1.002 & 0.250/0.394 & 0.253/0.388 & 0.815/0.622 & 0.823/0.628 & 0.742/0.855 & 0.742/0.855 \\
+ & D &  & 0.147/0.091 & 0.145/0.084 & 0.904/0.743 & 0.909/0.746 & 0.952/0.931 & 0.953/0.931 \\
+\addlinespace[2pt]
+Item slopes (three main effects) & I & 1.002 & 0.696/0.575 & 0.695/0.578 & 0.834/0.916 & 0.841/0.916 & 0.564/0.674 & 0.563/0.679 \\
+ & D &  & 0.232/0.142 & 0.236/0.147 & 0.798/0.732 & 0.801/0.736 & 0.755/0.902 & 0.759/0.905 \\
+\addlinespace[2pt]
+Maximal, zero correlations & I & 1.005 & 0.091/0.104 & 0.092/0.098 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & D &  & 0.058/0.052 & 0.061/0.057 & \textemdash & \textemdash & \textemdash & \textemdash \\
+\bottomrule
+\end{tabular}
+\end{table}

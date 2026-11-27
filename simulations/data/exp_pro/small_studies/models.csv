@@ -1,0 +1,29 @@
+study,key,label,fit,n,r,d,sigma,singular,max_dev
+gasoline,four,Four covariates,ML,32,21,1.0282163118865153,1.8272951351501634,false,0.0
+gasoline,four,Four covariates,REML,32,21,1.003550459093248,1.8722074685610732,false,0.0
+gasoline,final,"ASTM 10\% point, end point",ML,32,21,1.0302675479725956,1.8236570377175934,false,0.0
+gasoline,final,"ASTM 10\% point, end point",REML,32,21,1.0057412784932978,1.868129214510303,false,0.0
+gasoline,slope,\quad with end-point slopes,ML,32,12,0.873358784351057,1.8203160492803032,true,0.0
+gasoline,slope,\quad with end-point slopes,REML,32,12,0.8575219610700544,1.8539338747084149,true,0.0
+gasoline,quad,\quad with quadratic end point,ML,32,20,1.0550686814451036,1.7901966906872422,false,0.0
+gasoline,quad,\quad with quadratic end point,REML,32,20,1.0062337419649143,1.877079234375978,false,0.0
+gasoline,sqrt,\quad square root of the yield,ML,32,21,1.0295485933850215,0.19793802410958813,false,0.0
+gasoline,sqrt,\quad square root of the yield,REML,32,21,1.0052638688591784,0.2027197242557857,false,0.0
+gasoline,sqrt-four,"Four covariates, square root",ML,32,21,1.0297097169727805,0.1979070518034396,false,0.0
+gasoline,sqrt-four,"Four covariates, square root",REML,32,21,1.0038445178060789,0.20300635276149848,false,0.0
+rats,linear-control,"Linear, control",ML,50,30,0.9999962573806037,3.4775600433823337,false,0.0
+rats,linear-control,"Linear, control",REML,50,30,0.9999999340622899,3.4775472575001665,false,0.0
+rats,linear-thiouracil,"Linear, thiouracil",ML,50,30,1.0000058328513892,5.004302267829763,false,0.0
+rats,linear-thiouracil,"Linear, thiouracil",REML,50,30,0.9999999866120539,5.004331524178919,false,0.0
+rats,linear-thyroxin,"Linear, thyroxin",ML,35,21,0.9999974918051205,4.414273670041269,false,0.0
+rats,linear-thyroxin,"Linear, thyroxin",REML,35,21,0.9999986698335277,4.414268469894573,false,0.0
+rats,quadratic-control,"Quadratic, control",ML,50,29,1.0170953963643903,3.2144016688929162,false,0.0
+rats,quadratic-control,"Quadratic, control",REML,50,29,1.0000000446913841,3.269352993385088,false,0.0
+rats,quadratic-thiouracil,"Quadratic, thiouracil",ML,50,29,1.017095049375625,4.088690221330758,false,0.0
+rats,quadratic-thiouracil,"Quadratic, thiouracil",REML,50,29,0.9999968845983749,4.158599538253802,false,0.0
+rats,quadratic-thyroxin,"Quadratic, thyroxin",ML,35,20,1.0246956205379179,3.3576548580240044,false,0.0
+rats,quadratic-thyroxin,"Quadratic, thyroxin",REML,35,20,1.0000002439962024,3.440573388808221,false,0.0
+rats,linear-all,"Linear, all rats",ML,135,81,1.0000000971654297,4.3366080275818115,false,0.0
+rats,linear-all,"Linear, all rats",REML,135,81,1.00000001257548,4.336608394415261,false,0.0
+rats,quadratic-all,"Quadratic, all rats",ML,135,78,1.0190492741864727,3.597399599021375,false,0.0
+rats,quadratic-all,"Quadratic, all rats",REML,135,78,1.0000018066933631,3.665920827146612,false,0.0

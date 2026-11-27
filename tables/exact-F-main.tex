@@ -1,0 +1,26 @@
+\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{2pt}
+\caption{The exact test of the fixed-part process ($F_E$, Theorem~\ref{M-thm:exact-main} with the offset $\bm c_F$) against the $F$ test with unrescaled Gaussian draws, computed on the same replicates and random vectors, and against the fixed-prediction process ($O_\varnothing$: ordering $\bm X\widehat{\bm\beta}$, marks $\widehat\sigma^{-1}\bm R\bm y$, the same rotations without the offset): CvM rejection rates at $\alpha=0.05$ with indicator weights (I) and the minimum-$p$ rule (M), 1000 replicates per cell.}
+\label{tab:exact-F-main}
+\begin{tabular}{@{}llrcccccccccccccccccc@{}}\toprule
+ & & \multicolumn{6}{c}{$n=250$} & \multicolumn{6}{c}{$n=1000$} & \multicolumn{6}{c}{$n=4000$} \\
+ & & \multicolumn{2}{c}{$F$} & \multicolumn{2}{c}{$F_E$} & \multicolumn{2}{c}{$O_\varnothing$} & \multicolumn{2}{c}{$F$} & \multicolumn{2}{c}{$F_E$} & \multicolumn{2}{c}{$O_\varnothing$} & \multicolumn{2}{c}{$F$} & \multicolumn{2}{c}{$F_E$} & \multicolumn{2}{c}{$O_\varnothing$} \\
+Design & alternative & I & M & I & M & I & M & I & M & I & M & I & M & I & M & I & M & I & M \\\midrule
+single-level & $H_0$ & .052 & .062 & .049 & .051 & .062 & .061 & .056 & .060 & .058 & .059 & .049 & .060 & .050 & .055 & .040 & .040 & .037 & .041 \\
+single-level & $x_1^2$ & .093 & .098 & .083 & .095 & .084 & .087 & .242 & .246 & .243 & .250 & .217 & .247 & .731 & .717 & .717 & .731 & .664 & .700 \\
+single-level & slope 1 & .057 & .074 & .058 & .062 & .056 & .063 & .065 & .063 & .057 & .062 & .061 & .067 & .052 & .055 & .041 & .045 & .042 & .047 \\
+nested & $H_0$ & .041 & .035 & .042 & .048 & .042 & .045 & .043 & .039 & .041 & .035 & .048 & .042 & .055 & .061 & .061 & .056 & .071 & .070 \\
+nested & $x_1^2$ & .085 & .082 & .077 & .075 & .062 & .067 & .217 & .205 & .176 & .191 & .143 & .156 & .665 & .647 & .565 & .606 & .446 & .494 \\
+nested & slope 1 & .042 & .041 & .040 & .043 & .048 & .050 & .045 & .050 & .052 & .052 & .049 & .046 & .053 & .058 & .049 & .051 & .054 & .059 \\
+nested & slope 2 & .040 & .047 & .041 & .051 & .046 & .055 & .047 & .038 & .049 & .038 & .055 & .048 & .056 & .059 & .058 & .056 & .059 & .064 \\
+crossed & $H_0$ & .043 & .047 & .046 & .046 & .050 & .057 & .040 & .044 & .047 & .043 & .050 & .044 & .056 & .054 & .053 & .051 & .053 & .046 \\
+crossed & $x_1^2$ & .095 & .092 & .101 & .102 & .088 & .090 & .280 & .285 & .284 & .298 & .286 & .303 & .793 & .803 & .797 & .815 & .799 & .830 \\
+crossed & slope 1 & .042 & .051 & .055 & .051 & .054 & .051 & .043 & .049 & .046 & .045 & .049 & .047 & .054 & .055 & .053 & .059 & .054 & .052 \\
+crossed & slope 2 & .046 & .046 & .043 & .044 & .047 & .048 & .043 & .058 & .046 & .051 & .046 & .047 & .047 & .058 & .050 & .056 & .046 & .050 \\
+five-centre & $H_0$ & .055 & .051 & .060 & .057 & .059 & .056 & .054 & .044 & .050 & .045 & .046 & .040 & .045 & .041 & .042 & .047 & .054 & .043 \\
+five-centre & $x_1^2$ & .108 & .110 & .096 & .104 & .098 & .097 & .263 & .259 & .271 & .273 & .247 & .263 & .738 & .733 & .735 & .755 & .679 & .704 \\
+five-centre & slope 1 & .057 & .060 & .058 & .059 & .054 & .056 & .051 & .052 & .050 & .052 & .049 & .052 & .042 & .052 & .049 & .058 & .048 & .049 \\
+three-level & $H_0$ & .054 & .049 & .046 & .051 & .046 & .051 & .059 & .061 & .051 & .056 & .057 & .053 & .053 & .053 & .049 & .051 & .048 & .046 \\
+three-level & $x_1^2$ & .086 & .083 & .090 & .098 & .089 & .091 & .232 & .243 & .240 & .249 & .228 & .240 & .699 & .699 & .687 & .721 & .639 & .676 \\
+three-level & slope 1 & .058 & .052 & .056 & .053 & .048 & .048 & .060 & .058 & .054 & .060 & .059 & .055 & .051 & .057 & .048 & .054 & .052 & .058 \\
+three-level & slope 2 & .051 & .051 & .052 & .052 & .046 & .051 & .058 & .062 & .051 & .058 & .051 & .060 & .053 & .051 & .047 & .047 & .049 & .053 \\
+\bottomrule\end{tabular}\end{table}

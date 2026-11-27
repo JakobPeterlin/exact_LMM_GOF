@@ -1,0 +1,23 @@
+\begin{table}[tb]
+\centering
+\caption{Goodness-of-fit $p$-values for the nested education study (Cram\'er--von Mises, the data-driven scale, $B=999$, ML fits): the exact tests of Theorem~\ref{thm:exact-main} for the $O$-type processes and for $F$ with the offset $\bm c_F$ ($F_E$), computed from the same draws. The processes $O_{\mathrm{child}}$ and $O_{\mathrm{school}}$ order by the fixed part plus the predicted effects of one level; par.\ is the number of fitted parameters, and the Monte Carlo standard error of a $p$-value is at most 0.016. The indicator-weight and Kolmogorov--Smirnov values are in Table~\ref{S-tab:egsingle-ks}.}
+\label{tab:egsingle-main}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrcccc@{}}
+\toprule
+Model & par. & $O$ & $O_{\mathrm{child}}$ & $O_{\mathrm{school}}$ & $F_E$ \\
+\midrule
+Intercepts$^{\dagger}$ & 8 & 0.001 & 0.001 & 0.001 & 0.001 \\
+Slopes & 12 & 0.001 & 0.001 & 0.001 & 0.001 \\
+Slopes, year$^2$ & 13 & 0.001 & 0.001 & 0.001 & 0.001 \\
+Grade means, covariates & 20 & 0.001 & 0.001 & 0.022 & 0.010 \\
++ grade $\times$ low income & 25 & 0.001 & 0.001 & 0.015 & 0.019 \\
++ grade $\times$ race & 35 & 0.001 & 0.001 & 0.084 & 0.005 \\
++ child curvature & 38 & 0.007 & 0.007 & 0.619 & 0.015 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+$^{\dagger}$The permutation reference $O_P$ of Section~\ref{sec:perm}, with the children as blocks and 999 within-child permutations of the projected residuals, applies to the models whose fitted random part is constant within children, here the random-intercept model only: CvM $p$-value with the data-driven scale for the random-intercept model 0.001.
+\end{minipage}
+\end{table}

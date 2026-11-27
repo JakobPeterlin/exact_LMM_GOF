@@ -1,0 +1,5 @@
+.lake/
+.tools/
+build.log
+axioms.log
+Scratch.lean

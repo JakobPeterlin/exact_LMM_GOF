@@ -1,0 +1,44 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\caption{Factorial scenario with few covariate patterns: rejection rates at $\alpha=0.05$ of the $F$, $O$, $O_{\mathrm{subj}}$ and $O_{\mathrm{item}}$ tests (KS and CvM; I: indicator weights, D: minimum-$p$ rule over the scales) and the share of singular ML fits, 1000 replicates per cell, $B=999$; layouts $56\times32$ ($n=1792$, the size of \texttt{kb07}) and $112\times64$ ($n=7168$); fitted model $y\sim1+a+(1+a\mid\mathrm{subj})+(1\mid\mathrm{item})$, the item slope omitted ($\tau=0$: the fitted model is correct), and the rows ``correct'' with $(1+a\mid\mathrm{item})$ at $\tau=0.5$. The data and the two degeneracies are described in the text; dashes denote processes that are identically zero in every replicate. Monte Carlo standard error at most 0.016.}
+\label{tab:factorial}
+\begin{tabular}{@{}lllc rrrr rrrr r@{}}
+\toprule
+ & & & & \multicolumn{4}{c}{KS} & \multicolumn{4}{c}{CvM} & \\
+\cmidrule(lr){5-8}\cmidrule(lr){9-12}
+layout & $\tau$ & fitted model & & $F$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ & $F$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ & sing. \\
+\midrule
+\multirow{10}{*}{\shortstack[l]{$56\times32$\\$n=1792$}} & \multirow{2}{*}{0} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.049 & \textemdash & 0.044 & \textemdash & 0.044 & \textemdash & 0.041 & 0.000 \\
+ &  &  & D & \textemdash & 0.050 & \textemdash & 0.049 & \textemdash & 0.047 & \textemdash & 0.062 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.25} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.048 & \textemdash & 0.844 & \textemdash & 0.055 & \textemdash & 0.838 & 0.000 \\
+ &  &  & D & \textemdash & 0.046 & \textemdash & 0.815 & \textemdash & 0.060 & \textemdash & 0.802 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.5} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.065 & \textemdash & 1.000 & \textemdash & 0.076 & \textemdash & 0.999 & 0.000 \\
+ &  &  & D & \textemdash & 0.088 & \textemdash & 0.999 & \textemdash & 0.092 & \textemdash & 0.998 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.75} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.082 & \textemdash & 1.000 & \textemdash & 0.107 & \textemdash & 1.000 & 0.000 \\
+ &  &  & D & \textemdash & 0.133 & \textemdash & 1.000 & \textemdash & 0.153 & \textemdash & 0.999 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.5} & \multirow{2}{*}{correct} & I & \textemdash & 0.037 & \textemdash & \textemdash & \textemdash & 0.046 & \textemdash & \textemdash & 0.000 \\
+ &  &  & D & \textemdash & 0.039 & \textemdash & \textemdash & \textemdash & 0.046 & \textemdash & \textemdash &  \\
+\midrule
+\multirow{10}{*}{\shortstack[l]{$112\times64$\\$n=7168$}} & \multirow{2}{*}{0} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.055 & \textemdash & 0.051 & \textemdash & 0.045 & \textemdash & 0.051 & 0.000 \\
+ &  &  & D & \textemdash & 0.043 & \textemdash & 0.046 & \textemdash & 0.046 & \textemdash & 0.044 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.25} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.061 & \textemdash & 0.985 & \textemdash & 0.064 & \textemdash & 0.970 & 0.000 \\
+ &  &  & D & \textemdash & 0.062 & \textemdash & 0.980 & \textemdash & 0.072 & \textemdash & 0.961 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.5} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.080 & \textemdash & 1.000 & \textemdash & 0.088 & \textemdash & 1.000 & 0.000 \\
+ &  &  & D & \textemdash & 0.106 & \textemdash & 1.000 & \textemdash & 0.113 & \textemdash & 1.000 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.75} & \multirow{2}{*}{item slope omitted} & I & \textemdash & 0.108 & \textemdash & 1.000 & \textemdash & 0.137 & \textemdash & 1.000 & 0.000 \\
+ &  &  & D & \textemdash & 0.160 & \textemdash & 1.000 & \textemdash & 0.184 & \textemdash & 1.000 &  \\
+\addlinespace[1pt]
+ & \multirow{2}{*}{0.5} & \multirow{2}{*}{correct} & I & \textemdash & 0.039 & \textemdash & \textemdash & \textemdash & 0.047 & \textemdash & \textemdash & 0.000 \\
+ &  &  & D & \textemdash & 0.048 & \textemdash & \textemdash & \textemdash & 0.048 & \textemdash & \textemdash &  \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,2963 @@
+⚠ [3923/4459] Replayed ResidualProcesses.SecondaryTransfer
+warning: ResidualProcesses/SecondaryTransfer.lean:468:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ResidualProcesses/SecondaryTransfer.lean:578:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SecondaryTransfer.lean:703:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SecondaryTransfer.lean:727:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SecondaryTransfer.lean:745:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SecondaryTransfer.lean:747:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3927/4459] Replayed ResidualProcesses.LimitIdentification
+warning: ResidualProcesses/LimitIdentification.lean:26:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3986/4459] Replayed ResidualProcesses.SecondaryProcesses
+warning: ResidualProcesses/SecondaryProcesses.lean:194:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SecondaryProcesses.whitened_semimetric_eq`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SecondaryProcesses.lean:210:51: This simp argument is unused:
+  Matrix.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [secondarySemimetricSq, secondaryKernel, Matrix.transpose_one, Matrix.mul_one,
+    whitening_covariance G Λ hΛ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/SecondaryProcesses.lean:258:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SecondaryProcesses.lean:275:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SecondaryProcesses.leading_whitened_modulus`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3998/4459] Replayed ResidualProcesses.SecondarySmooth
+warning: ResidualProcesses/SecondarySmooth.lean:146:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SecondarySmooth.lean:149:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SecondarySmooth.leading_smooth_whitened_modulus`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9071/9378] Replayed ResidualProcesses.BoundaryLikelihood
+warning: ResidualProcesses/BoundaryLikelihood.lean:47:13: This simp argument is unused:
+  sub_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv] at hlv hlw hb hquot ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/BoundaryLikelihood.lean:75:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BoundaryLikelihood.lean:79:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/BoundaryLikelihood.lean:144:74: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/BoundaryLikelihood.lean:144:74: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ResidualProcesses/BoundaryLikelihood.lean:226:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/BoundaryLikelihood.lean:253:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BoundaryLikelihood.lean:266:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9074/9378] Replayed ResidualProcesses.BoundaryLikelihoodUniqueness
+warning: ResidualProcesses/BoundaryLikelihoodUniqueness.lean:85:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BoundaryLikelihoodUniqueness.lean:88:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9076/9378] Replayed ResidualProcesses.Consistency
+warning: ResidualProcesses/Consistency.lean:315:38: `not_lt_zero'` has been deprecated: Use `not_lt_zero` instead
+
+Hint: Replace the deprecated name:
+  not_lt_zero'̵
+warning: ResidualProcesses/Consistency.lean:406:0: automatically included section variable(s) unused in theorem `ResidualProcesses.Consistency.consistency_of_secondary`:
+  [DecidableEq q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9078/9378] Replayed ResidualProcesses.BinomialRankLimit
+warning: ResidualProcesses/BinomialRankLimit.lean:57:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/BinomialRankLimit.lean:90:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BinomialRankLimit.lean:93:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/BinomialRankLimit.lean:95:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BinomialRankLimit.lean:96:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/BinomialRankLimit.lean:100:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/BinomialRankLimit.lean:102:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/BinomialRankLimit.lean:126:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9079/9378] Replayed ResidualProcesses.SmoothSplice
+warning: ResidualProcesses/SmoothSplice.lean:35:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9080/9378] Replayed ResidualProcesses.QuinticSmoothing
+warning: ResidualProcesses/QuinticSmoothing.lean:125:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/QuinticSmoothing.lean:126:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/QuinticSmoothing.lean:126:61: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9089/9378] Replayed ResidualProcesses.GaussianLowVariance
+warning: ResidualProcesses/GaussianLowVariance.lean:124:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianLowVariance.lean:132:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9091/9378] Replayed ResidualProcesses.DataDrivenWeight
+warning: ResidualProcesses/DataDrivenWeight.lean:139:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/DataDrivenWeight.lean:139:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/DataDrivenWeight.lean:231:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/DataDrivenWeight.lean:231:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/DataDrivenWeight.lean:231:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/DataDrivenWeight.lean:231:43: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9094/9378] Replayed ResidualProcesses.CorollaryFO
+warning: ResidualProcesses/CorollaryFO.lean:26:62: This simp argument is unused:
+  le_min_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9095/9378] Replayed ResidualProcesses.CovarianceLimitPSD
+warning: ResidualProcesses/CovarianceLimitPSD.lean:55:9: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/CovarianceLimitPSD.lean:55:11: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/CovarianceLimitPSD.lean:55:40: Variable name `ω` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ω
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9102/9378] Replayed ResidualProcesses.OrderingSubMeasurability
+warning: ResidualProcesses/OrderingSubMeasurability.lean:71:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OrderingSubMeasurability.lean:160:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OrderingSubMeasurability.lean:196:16: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OrderingSubMeasurability.lean:125:5: Variable name `hmF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/OrderingSubMeasurability.lean:223:15: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9103/9378] Replayed ResidualProcesses.PairedOracleConditions
+warning: ResidualProcesses/PairedOracleConditions.lean:31:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/PairedOracleConditions.lean:31:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/PairedOracleConditions.lean:32:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/PairedOracleConditions.lean:32:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/PairedOracleConditions.lean:335:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/PairedOracleConditions.lean:335:13: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Real.norm_eq_abs, abs_of_nonneg hnn] at hin
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/PairedOracleConditions.lean:362:8: Variable name `vC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _vC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9111/9378] Replayed ResidualProcesses.EstimatedProcesses
+warning: ResidualProcesses/EstimatedProcesses.lean:78:0: automatically included section variable(s) unused in theorem `ResidualProcesses.EstimatedProcesses.oracle_marks_identity`:
+  [DecidableEq q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/EstimatedProcesses.lean:121:0: automatically included section variable(s) unused in theorem `ResidualProcesses.EstimatedProcesses.coefficient_marks_measurable`:
+  [Fintype q]
+  [DecidableEq q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype q] [DecidableEq q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9113/9378] Replayed ResidualProcesses.PairedModel
+warning: ResidualProcesses/PairedModel.lean:129:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/PairedModel.lean:130:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/PairedModel.lean:168:26: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ResidualProcesses/PairedModel.lean:168:43: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ResidualProcesses/PairedModel.lean:168:34: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h2, h3, if_true, if_false, ite_false, hvar0, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/PairedModel.lean:168:52: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h2, h3, if_true, ite_true, if_false, hvar0, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9156/9378] Replayed ResidualProcesses.BalancedIncidenceProjection
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:26:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.average_incidence`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:32:13: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he, Finset.sum_ite_eq', Finset.mem_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:32:21: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he, ite_mul, Finset.mem_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:34:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.average_symmetric`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:39:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.constant_symmetric`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:42:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.constant_idempotent`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:50:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.average_row_sum`:
+  [DecidableEq I]
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:84:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:84:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:85:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:101:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.average_cross`:
+  [DecidableEq I]
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:136:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.total_count`:
+  [DecidableEq I]
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:229:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:260:84: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [complement, Matrix.sub_mul, Matrix.one_mul, Matrix.sum_mul, constant_idempotent hn,
+    (constant_centered g k _ hn (hk _) (hcount _)).2, Finset.sum_const_zero, sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:264:5: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/BalancedIncidenceProjection.lean:370:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedIncidenceProjection.covariance_within`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9159/9378] Replayed ResidualProcesses.ProjectedMoments
+warning: ResidualProcesses/ProjectedMoments.lean:33:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedMoments.quadratic_expectation`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedMoments.lean:55:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedMoments.projected_coordinate_memLp`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedMoments.lean:85:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedMoments.gaussian_square_memLp`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedMoments.lean:226:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedMoments.normal_vector_covariance`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedMoments.lean:238:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedMoments.normal_vector_coordinate_law`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedMoments.lean:246:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedMoments.independent_error_covariance`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedMoments.lean:312:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9160/9378] Replayed ResidualProcesses.MLPrediction
+warning: ResidualProcesses/MLPrediction.lean:20:5: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/MLPrediction.lean:38:5: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9161/9378] Replayed ResidualProcesses.REMLProjected
+warning: ResidualProcesses/REMLProjected.lean:24:0: automatically included section variable(s) unused in theorem `ResidualProcesses.REMLProjected.contrast_injective`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/REMLProjected.lean:42:0: automatically included section variable(s) unused in theorem `ResidualProcesses.REMLProjected.contrast_covariance_form`:
+  [Fintype r]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype r] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/REMLProjected.lean:69:36: This simp argument is unused:
+  Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mulVec_mulVec, Matrix.mul_nonsing_inv _ (isUnit_iff_ne_zero.mpr hC.det_pos.ne'),
+    Matrix.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9162/9378] Replayed ResidualProcesses.ContrastBasis
+warning: ResidualProcesses/ContrastBasis.lean:25:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ContrastBasis.contrast_matrix_orthonormal`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ContrastBasis.lean:49:37: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contrastMatrix, Matrix.mulVec, dotProduct, Matrix.transpose_apply, Submodule.coe_sum,
+    Submodule.coe_smul, WithLp.ofLp_sum, WithLp.ofLp_smul, Finset.sum_apply, Pi.smul_apply, smul_eq_mul,
+    EuclideanSpace.inner_eq_star_dotProduct, star_trivial]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/ContrastBasis.lean:56:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ContrastBasis.contrast_dimension`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9164/9378] Replayed ResidualProcesses.GraphStability
+warning: ResidualProcesses/GraphStability.lean:19:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GraphStability.centered_mean`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GraphStability.lean:24:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GraphStability.variance_nonneg`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GraphStability.lean:40:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GraphStability.marginal_center_bound`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GraphStability.lean:104:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GraphStability.normalized_bilinear`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GraphStability.lean:106:5: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/GraphStability.lean:124:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GraphStability.weighted_norm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GraphStability.lean:219:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9165/9378] Replayed ResidualProcesses.ConnectedDesign
+warning: ResidualProcesses/ConnectedDesign.lean:23:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ConnectedDesign.edge_constant`:
+  [Fintype ι]
+  [Fintype κ]
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ConnectedDesign.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ConnectedDesign.lean:45:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ConnectedDesign.lean:124:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ConnectedDesign.design_norm_sq`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ConnectedDesign.lean:155:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ConnectedDesign.marginal_energy_le_norm`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ConnectedDesign.lean:171:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ConnectedDesign.marginal_le_one`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ConnectedDesign.lean:205:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ConnectedDesign.eventually_half_weights`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9166/9378] Replayed ResidualProcesses.ComponentRecovery
+warning: ResidualProcesses/ComponentRecovery.lean:39:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ComponentRecovery.target_eq`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ComponentRecovery.lean:50:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ComponentRecovery.error_eq`:
+  [Fintype C]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ComponentRecovery.lean:129:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ComponentRecovery.gls_blup_centered`:
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9167/9378] Replayed ResidualProcesses.ThreeProfileDesign
+warning: ResidualProcesses/ThreeProfileDesign.lean:24:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.size_eq_card`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:29:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.size_pos`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:34:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.weight_nonneg`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:38:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.weight_sum`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:47:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.observation_energy`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:67:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.fixed_design_mul`:
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:90:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.group_design_sum`:
+  [Fintype C]
+  [Fintype L]
+  [DecidableEq C]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [Fintype L] [DecidableEq C] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:98:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.group_design_mul`:
+  [Fintype C]
+  [Fintype L]
+  [DecidableEq C]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [Fintype L] [DecidableEq C] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:104:30: This simp argument is unused:
+  ← ite_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_mul, zero_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/ThreeProfileDesign.lean:186:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ThreeProfileDesign.prediction_mean_eq`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9168/9378] Replayed ResidualProcesses.BalancedDesign
+warning: ResidualProcesses/BalancedDesign.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9169/9378] Replayed ResidualProcesses.BalancedCrossedCounts
+warning: ResidualProcesses/BalancedCrossedCounts.lean:87:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedCounts.lean:104:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedCounts.lean:99:50: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hc, ite_false, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, mul_one,
+    mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/BalancedCrossedCounts.lean:99:133: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hc, ite_true, ite_false, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul,
+    mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9170/9378] Replayed ResidualProcesses.OrthogonalBlockBasis
+warning: ResidualProcesses/OrthogonalBlockBasis.lean:70:0: automatically included section variable(s) unused in theorem `ResidualProcesses.OrthogonalBlockBasis.assembled_spans`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/OrthogonalBlockBasis.lean:96:101: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/OrthogonalBlockBasis.lean:81:0: automatically included section variable(s) unused in theorem `ResidualProcesses.OrthogonalBlockBasis.assembled_orthonormal`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9171/9378] Replayed ResidualProcesses.BalancedCrossedSpectrum
+warning: ResidualProcesses/BalancedCrossedSpectrum.lean:36:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedSpectrum.lean:79:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedSpectrum.lean:117:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedSpectrum.lean:125:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedSpectrum.lean:141:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9174/9378] Replayed ResidualProcesses.BalancedFixedSpace
+warning: ResidualProcesses/BalancedFixedSpace.lean:51:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedFixedSpace.factor_through`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9175/9378] Replayed ResidualProcesses.BalancedCrossedFixedSpectrum
+warning: ResidualProcesses/BalancedCrossedFixedSpectrum.lean:121:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/BalancedCrossedFixedSpectrum.lean:128:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedCrossedFixedSpectrum.within_injective`:
+  [Fintype L]
+  [DecidableEq L]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9176/9378] Replayed ResidualProcesses.RepeatedProfileDesign
+warning: ResidualProcesses/RepeatedProfileDesign.lean:23:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/RepeatedProfileDesign.lean:29:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/RepeatedProfileDesign.lean:43:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/RepeatedProfileDesign.lean:52:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/RepeatedProfileDesign.lean:84:33: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, hx]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/RepeatedProfileDesign.lean:106:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RepeatedProfileDesign.slope_spans_within`:
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9177/9378] Replayed ResidualProcesses.ScaledGramProjection
+warning: ResidualProcesses/ScaledGramProjection.lean:13:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaledGramProjection.injective`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9178/9378] Replayed ResidualProcesses.IsometricLikelihood
+warning: ResidualProcesses/IsometricLikelihood.lean:30:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [hU, Matrix.submatrix_id_id]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ResidualProcesses/IsometricLikelihood.lean:86:28: Variable name `hUt` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUt
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9179/9378] Replayed ResidualProcesses.DiagonalLikelihood
+warning: ResidualProcesses/DiagonalLikelihood.lean:54:82: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fixedDesign, Matrix.mul_apply, Matrix.diagonal_apply, h, eq_comm, (ha j).ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:55:70: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fixedDesign, Matrix.mul_apply, Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:68:82: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fixedDesign, Matrix.fromRows_mulVec, Matrix.fromCols_mulVec, Matrix.mulVec_diagonal, dotProduct,
+    Fintype.sum_sum_type, Finset.sum_add_distrib, pow_two, div_eq_mul_inv, mul_comm, mul_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:80:8: This simp argument is unused:
+  Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contrasts, fixedDesign, Matrix.transpose_fromRows, Matrix.fromCols_mul_fromRows, mul_comm,
+    mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:80:25: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contrasts, fixedDesign, Matrix.transpose_fromRows, Matrix.fromCols_mul_fromRows, Matrix.mul_assoc,
+    mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:80:34: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contrasts, fixedDesign, Matrix.transpose_fromRows, Matrix.fromCols_mul_fromRows, Matrix.mul_assoc,
+    mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:84:46: This simp argument is unused:
+  Matrix.mulVec_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contrasts, fixedDesign, Matrix.fromRows_mulVec, Matrix.transpose_fromRows, Matrix.fromCols_mulVec]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:97:61: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contrasts, Matrix.transpose_fromRows, Matrix.fromCols_mulVec, Matrix.mulVec_diagonal, dotProduct,
+    Finset.sum_add_distrib, pow_two, div_eq_mul_inv, mul_comm, mul_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/DiagonalLikelihood.lean:97:94: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contrasts, Matrix.transpose_fromRows, Matrix.fromCols_mulVec, Matrix.mulVec_diagonal, dotProduct,
+    Finset.sum_add_distrib, pow_two, div_eq_mul_inv, mul_assoc, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9180/9378] Replayed ResidualProcesses.PartitionedSpectralLikelihood
+warning: ResidualProcesses/PartitionedSpectralLikelihood.lean:28:0: automatically included section variable(s) unused in theorem `ResidualProcesses.PartitionedSpectralLikelihood.coordinate_reindex`:
+  [Fintype F]
+  [Fintype R]
+  [DecidableEq F]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [Fintype R] [DecidableEq F] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/PartitionedSpectralLikelihood.lean:69:4: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/PartitionedSpectralLikelihood.lean:101:0: automatically included section variable(s) unused in theorem `ResidualProcesses.PartitionedSpectralLikelihood.actual_contrasts`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/PartitionedSpectralLikelihood.lean:114:0: automatically included section variable(s) unused in theorem `ResidualProcesses.PartitionedSpectralLikelihood.error_block_annihilates`:
+  [Fintype R]
+  [DecidableEq F]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq F] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9181/9378] Replayed ResidualProcesses.SpectralBoundaryLikelihood
+warning: ResidualProcesses/SpectralBoundaryLikelihood.lean:32:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SpectralBoundaryLikelihood.constant_positive`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9183/9378] Replayed ResidualProcesses.SlopeActivity
+warning: ResidualProcesses/SlopeActivity.lean:37:44: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/SlopeActivity.lean:62:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/SlopeActivity.lean:64:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/SlopeActivity.lean:66:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/SlopeActivity.lean:68:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/SlopeActivity.lean:125:18: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+warning: ResidualProcesses/SlopeActivity.lean:110:12: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, Set.indicator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/SlopeActivity.lean:136:24: `Set.setOf_eq_eq_singleton` has been deprecated: Use `Set.ofPred_eq_eq_singleton` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵e̵q̵_̵e̵q̵_̵s̵i̵n̵g̵l̵e̵t̵o̵n̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲e̲q̲_̲e̲q̲_̲s̲i̲n̲g̲l̲e̲t̲o̲n̲
+warning: ResidualProcesses/SlopeActivity.lean:183:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9185/9378] Replayed ResidualProcesses.GaussianConditioning
+warning: ResidualProcesses/GaussianConditioning.lean:25:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianConditioning.radius_direction_measurable`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9186/9378] Replayed ResidualProcesses.LikelihoodSummaries
+warning: ResidualProcesses/LikelihoodSummaries.lean:125:0: automatically included section variable(s) unused in theorem `ResidualProcesses.LikelihoodSummaries.partial_ordering_formula`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/LikelihoodSummaries.lean:134:0: automatically included section variable(s) unused in theorem `ResidualProcesses.LikelihoodSummaries.matrix_add_measurable`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/LikelihoodSummaries.lean:144:0: automatically included section variable(s) unused in theorem `ResidualProcesses.LikelihoodSummaries.matrix_sub_measurable`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/LikelihoodSummaries.lean:154:0: automatically included section variable(s) unused in theorem `ResidualProcesses.LikelihoodSummaries.fitted_ordering_summary_measurable`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9187/9378] Replayed ResidualProcesses.GaussianSubspaces
+warning: ResidualProcesses/GaussianSubspaces.lean:74:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianSubspaces.orthogonal_coordinates_independent`:
+  [DecidableEq r]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq r] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianSubspaces.lean:124:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianSubspaces.coordinates_measurable`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9190/9378] Replayed ResidualProcesses.OmittedSlopeGeometry
+warning: ResidualProcesses/OmittedSlopeGeometry.lean:40:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeGeometry.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeGeometry.lean:175:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9191/9378] Replayed ResidualProcesses.ProjectedConditional
+warning: ResidualProcesses/ProjectedConditional.lean:40:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedConditional.spherical_marks_measurable`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedConditional.lean:87:2: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/ProjectedConditional.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedConditional.lean:124:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [9193/9378] Replayed ResidualProcesses.GeneralConditionalMarks
+warning: ResidualProcesses/GeneralConditionalMarks.lean:41:8: `measurable_pi_lambda` has been deprecated: Use `Measurable.of_eval` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵a̵s̵u̵r̵a̵b̵l̵e̵_̵p̵i̵_̵l̵a̵m̵b̵d̵a̵M̲e̲a̲s̲u̲r̲a̲b̲l̲e̲.̲o̲f̲_̲e̲v̲a̲l̲
+warning: ResidualProcesses/GeneralConditionalMarks.lean:37:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GeneralConditionalMarks.offset_transform_measurable`:
+  [Fintype a]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype a] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GeneralConditionalMarks.lean:92:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralConditionalMarks.lean:100:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralConditionalMarks.lean:102:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralConditionalMarks.lean:140:8: `measurable_pi_lambda` has been deprecated: Use `Measurable.of_eval` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵a̵s̵u̵r̵a̵b̵l̵e̵_̵p̵i̵_̵l̵a̵m̵b̵d̵a̵M̲e̲a̲s̲u̲r̲a̲b̲l̲e̲.̲o̲f̲_̲e̲v̲a̲l̲
+⚠ [9194/9378] Replayed ResidualProcesses.SphericalDiagnosticDraw
+warning: ResidualProcesses/SphericalDiagnosticDraw.lean:62:27: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ResidualProcesses/SphericalDiagnosticDraw.lean:114:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9195/9378] Replayed ResidualProcesses.DiagnosticCovariance
+warning: ResidualProcesses/DiagnosticCovariance.lean:19:0: automatically included section variable(s) unused in theorem `ResidualProcesses.DiagnosticCovariance.orthogonal_projection_nonneg`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/DiagnosticCovariance.lean:74:0: automatically included section variable(s) unused in theorem `ResidualProcesses.DiagnosticCovariance.F_covariance`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9196/9378] Replayed ResidualProcesses.SecondaryDiagnosticLaw
+warning: ResidualProcesses/SecondaryDiagnosticLaw.lean:40:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SecondaryDiagnosticLaw.extra_annihilates_noise`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SecondaryDiagnosticLaw.lean:50:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SecondaryDiagnosticLaw.joint_secondary_law`:
+  [Fintype a]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype a] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SecondaryDiagnosticLaw.lean:82:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SecondaryDiagnosticLaw.secondary_map_measurable`:
+  [DecidableEq ι]
+  [Fintype a]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Fintype a] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9197/9378] Replayed ResidualProcesses.ConditionalDiagnosticAssembly
+warning: ResidualProcesses/ConditionalDiagnosticAssembly.lean:56:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9199/9378] Replayed ResidualProcesses.BalancedStackedIncidence
+warning: ResidualProcesses/BalancedStackedIncidence.lean:21:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedStackedIncidence.design_mulVec`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/BalancedStackedIncidence.lean:62:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9200/9378] Replayed ResidualProcesses.BalancedComponentCovariance
+warning: ResidualProcesses/BalancedComponentCovariance.lean:15:0: automatically included section variable(s) unused in theorem `ResidualProcesses.BalancedComponentCovariance.positive`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9201/9378] Replayed ResidualProcesses.BalancedCrossedNoiseComparison
+warning: ResidualProcesses/BalancedCrossedNoiseComparison.lean:90:19: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [degrees, logPenalty, factorCost, ite_true, BoundaryLikelihood.loss, Real.log_div (hl _) ht.ne',
+    mul_sub, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.sum_mul, Nat.cast_add, Nat.cast_sum, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/BalancedCrossedNoiseComparison.lean:110:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9202/9378] Replayed ResidualProcesses.BalancedCrossedGrowth
+warning: ResidualProcesses/BalancedCrossedGrowth.lean:84:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9203/9378] Replayed ResidualProcesses.BalancedCrossedLogPenalty
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:52:50: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:52:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:52:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:74:69: Variable name `hrep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:114:116: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:114:116: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ResidualProcesses/BalancedCrossedLogPenalty.lean:114:97: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9206/9378] Replayed ResidualProcesses.PooledGlobalConsistency
+warning: ResidualProcesses/PooledGlobalConsistency.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9207/9378] Replayed ResidualProcesses.SpectralRelativeCovariance
+warning: ResidualProcesses/SpectralRelativeCovariance.lean:21:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SpectralRelativeCovariance.covariance_sum`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SpectralRelativeCovariance.lean:28:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SpectralRelativeCovariance.spectral_mul`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SpectralRelativeCovariance.lean:41:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SpectralRelativeCovariance.spectral_one`:
+  [Fintype I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SpectralRelativeCovariance.lean:45:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SpectralRelativeCovariance.projector_nonnegative`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/SpectralRelativeCovariance.lean:49:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SpectralRelativeCovariance.spectral_nonnegative`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9209/9378] Replayed ResidualProcesses.WeightedGaussianEnergy
+warning: ResidualProcesses/WeightedGaussianEnergy.lean:58:8: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/WeightedGaussianEnergy.lean:58:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9210/9378] Replayed ResidualProcesses.BoundaryComponentConsistency
+warning: ResidualProcesses/BoundaryComponentConsistency.lean:24:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/BoundaryComponentConsistency.lean:60:8: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/BoundaryComponentConsistency.lean:60:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9211/9378] Replayed ResidualProcesses.GridContrasts
+warning: ResidualProcesses/GridContrasts.lean:30:51: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_mul, zero_mul, Finset.sum_ite_irrel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/GridContrasts.lean:47:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GridContrasts.contrast_design_orthogonal`:
+  [Fintype τ]
+  [DecidableEq τ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype τ] [DecidableEq τ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GridContrasts.lean:74:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GridContrasts.contrast_energy_bound`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9212/9378] Replayed ResidualProcesses.SmoothedGridContrasts
+info: ResidualProcesses/SmoothedGridContrasts.lean:75:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: ResidualProcesses/SmoothedGridContrasts.lean:68:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SmoothedGridContrasts.smoothed_score_formula`:
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ResidualProcesses/SmoothedGridContrasts.lean:118:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: ResidualProcesses/SmoothedGridContrasts.lean:112:0: automatically included section variable(s) unused in theorem `ResidualProcesses.SmoothedGridContrasts.indicator_cell_gap`:
+  [Fintype C]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9213/9378] Replayed ResidualProcesses.WeightedGridMass
+warning: ResidualProcesses/WeightedGridMass.lean:42:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/WeightedGridMass.lean:44:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/WeightedGridMass.lean:44:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/WeightedGridMass.lean:20:0: automatically included section variable(s) unused in theorem `ResidualProcesses.WeightedGridMass.weighted_prefix_mass`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9214/9378] Replayed ResidualProcesses.FiniteIntervalBins
+warning: ResidualProcesses/FiniteIntervalBins.lean:64:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/FiniteIntervalBins.lean:55:0: automatically included section variable(s) unused in theorem `ResidualProcesses.FiniteIntervalBins.exists_heavy_bin`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9215/9378] Replayed ResidualProcesses.ObservedGridNondegeneracy
+warning: ResidualProcesses/ObservedGridNondegeneracy.lean:19:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ObservedGridNondegeneracy.midpoint_average_lower`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ObservedGridNondegeneracy.lean:102:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/ObservedGridNondegeneracy.lean:102:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ResidualProcesses/ObservedGridNondegeneracy.lean:140:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: ResidualProcesses/ObservedGridNondegeneracy.lean:161:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9216/9378] Replayed ResidualProcesses.CellIntervalMass
+warning: ResidualProcesses/CellIntervalMass.lean:57:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/CellIntervalMass.lean:61:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/CellIntervalMass.lean:80:8: This simp argument is unused:
+  Finset.inter_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, mul_ite, mul_zero, Finset.sum_sub_distrib, Finset.sum_ite_mem, Finset.univ_inter,
+    ← Finset.sum_mul, weight, ← Finset.sum_div, ← Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9217/9378] Replayed ResidualProcesses.EmpiricalOrderQuantile
+warning: ResidualProcesses/EmpiricalOrderQuantile.lean:13:54: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/EmpiricalOrderQuantile.lean:63:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9220/9378] Replayed ResidualProcesses.QuantileMeasurability
+warning: ResidualProcesses/QuantileMeasurability.lean:21:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/QuantileMeasurability.lean:35:13: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+⚠ [9221/9378] Replayed ResidualProcesses.DataDrivenRanks
+warning: ResidualProcesses/DataDrivenRanks.lean:124:57: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DataDrivenRanks.lean:186:35: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DataDrivenRanks.lean:206:8: `MeasureTheory.lintegral_finset_sum` has been deprecated: Use `MeasureTheory.lintegral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  lintegral_finset_̵s̵S̲um
+⚠ [9222/9378] Replayed ResidualProcesses.FiniteRankCalibration
+warning: ResidualProcesses/FiniteRankCalibration.lean:54:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/FiniteRankCalibration.lean:146:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/FiniteRankCalibration.lean:238:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/FiniteRankCalibration.lean:242:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9225/9378] Replayed ResidualProcesses.GaussianSlopeLaws
+warning: ResidualProcesses/GaussianSlopeLaws.lean:53:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianSlopeLaws.full_cell_slope_law`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianSlopeLaws.lean:105:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/GaussianSlopeLaws.lean:108:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/GaussianSlopeLaws.lean:118:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianSlopeLaws.partial_target_variance`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9226/9378] Replayed ResidualProcesses.GaussianSmallBalls
+warning: ResidualProcesses/GaussianSmallBalls.lean:27:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9227/9378] Replayed ResidualProcesses.GaussianSeminorm
+warning: ResidualProcesses/GaussianSeminorm.lean:71:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianSeminorm.linear_zero_null`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianSeminorm.lean:159:39: This simp argument is unused:
+  measureReal_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PValues.cdfReal, Measure.real]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9228/9378] Replayed ResidualProcesses.GaussianMaxSections
+warning: ResidualProcesses/GaussianMaxSections.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianMaxSections.lean:53:24: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: ResidualProcesses/GaussianMaxSections.lean:53:38: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+warning: ResidualProcesses/GaussianMaxSections.lean:128:13: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: ResidualProcesses/GaussianMaxSections.lean:128:27: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+warning: ResidualProcesses/GaussianMaxSections.lean:194:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianMaxSections.lean:208:23: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/GaussianMaxSections.lean:229:13: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: ResidualProcesses/GaussianMaxSections.lean:229:27: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+warning: ResidualProcesses/GaussianMaxSections.lean:340:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianMaxSections.lean:358:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/GaussianMaxSections.lean:358:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9229/9378] Replayed ResidualProcesses.GaussianSquareIntervals
+warning: ResidualProcesses/GaussianSquareIntervals.lean:38:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9233/9378] Replayed ResidualProcesses.SingleRankReplacement
+warning: ResidualProcesses/SingleRankReplacement.lean:35:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/SingleRankReplacement.lean:43:25: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/SingleRankReplacement.lean:93:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9236/9378] Replayed ResidualProcesses.OmittedSlopeContrast
+warning: ResidualProcesses/OmittedSlopeContrast.lean:130:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9238/9378] Replayed ResidualProcesses.OmittedSlopeGLS
+warning: ResidualProcesses/OmittedSlopeGLS.lean:32:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9239/9378] Replayed ResidualProcesses.PositiveRootActions
+warning: ResidualProcesses/PositiveRootActions.lean:15:0: automatically included section variable(s) unused in theorem `ResidualProcesses.PositiveRootActions.sqrt_action`:
+  [Fintype F]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9240/9378] Replayed ResidualProcesses.OmittedSlopeFMatrix
+warning: ResidualProcesses/OmittedSlopeFMatrix.lean:89:0: automatically included section variable(s) unused in theorem `ResidualProcesses.OmittedSlopeFMatrix.weight_decomposition`:
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/OmittedSlopeFMatrix.lean:95:4: This simp argument is unused:
+  BalancedFixedSpace.intercept
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [weights, Matrix.add_apply, Matrix.smul_apply, Matrix.mul_apply, Fintype.sum_sum_type,
+    Fintype.sum_unique, BalancedFixedSpace.design, Matrix.fromCols, Sum.elim_inl, Sum.elim_inr, within,
+    fixedCoefficients, quadratic, one_mul, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/OmittedSlopeFMatrix.lean:95:68: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [weights, Matrix.add_apply, Matrix.smul_apply, Matrix.mul_apply, Fintype.sum_sum_type,
+    Fintype.sum_unique, BalancedFixedSpace.design, Matrix.fromCols, Sum.elim_inl, Sum.elim_inr,
+    BalancedFixedSpace.intercept, within, fixedCoefficients, quadratic, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9241/9378] Replayed ResidualProcesses.OmittedSlopeFWeights
+warning: ResidualProcesses/OmittedSlopeFWeights.lean:42:0: automatically included section variable(s) unused in theorem `ResidualProcesses.OmittedSlopeFWeights.center_present`:
+  [Fintype L]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9243/9378] Replayed ResidualProcesses.GaussianUniformKS
+warning: ResidualProcesses/GaussianUniformKS.lean:27:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianUniformKS.linear_vector_measurable`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianUniformKS.lean:178:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9244/9378] Replayed ResidualProcesses.MonotoneWeightGeometry
+warning: ResidualProcesses/MonotoneWeightGeometry.lean:111:4: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [GaussianLinear.linearProcess, coefficient, he, PiLp.smul_apply, smul_eq_mul, mul_assoc,
+    ← Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/MonotoneWeightGeometry.lean:175:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9245/9378] Replayed ResidualProcesses.GaussianEnergyDirection
+warning: ResidualProcesses/GaussianEnergyDirection.lean:26:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ResidualProcesses/GaussianEnergyDirection.lean:30:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ResidualProcesses/GaussianEnergyDirection.lean:19:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianEnergyDirection.active_mass`:
+  [DecidableEq T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianEnergyDirection.lean:80:42: This simp argument is unused:
+  abs_of_pos hnorm0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [u, norm_smul, hnorm0.ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9246/9378] Replayed ResidualProcesses.GaussianDirectionSplit
+warning: ResidualProcesses/GaussianDirectionSplit.lean:22:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianDirectionSplit.coordinate_measurable`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianDirectionSplit.lean:31:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianDirectionSplit.coordinate_law`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianDirectionSplit.lean:106:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianDirectionSplit.process_decomposition`:
+  [MeasurableSpace Ω]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9247/9378] Replayed ResidualProcesses.GaussianEnergyIntervals
+warning: ResidualProcesses/GaussianEnergyIntervals.lean:60:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9248/9378] Replayed ResidualProcesses.GaussianUniformCvM
+warning: ResidualProcesses/GaussianUniformCvM.lean:22:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianUniformCvM.root_energy_le_norm`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GaussianUniformCvM.lean:41:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianUniformCvM.root_band_subset`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9249/9378] Replayed ResidualProcesses.GaussianProjectedAntiConcentration
+warning: ResidualProcesses/GaussianProjectedAntiConcentration.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9250/9378] Replayed ResidualProcesses.ProjectedStatisticKernel
+warning: ResidualProcesses/ProjectedStatisticKernel.lean:98:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9252/9378] Replayed ResidualProcesses.ScalarGridRanks
+warning: ResidualProcesses/ScalarGridRanks.lean:43:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScalarGridRanks.marginal_rank`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9253/9378] Replayed ResidualProcesses.OmittedSlopeFRanks
+warning: ResidualProcesses/OmittedSlopeFRanks.lean:60:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9254/9378] Replayed ResidualProcesses.RepeatedProfileOLS
+warning: ResidualProcesses/RepeatedProfileOLS.lean:33:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RepeatedProfileOLS.lean:34:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RepeatedProfileOLS.lean:56:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9255/9378] Replayed ResidualProcesses.OmittedSlopeCoefficientMoments
+warning: ResidualProcesses/OmittedSlopeCoefficientMoments.lean:37:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeCoefficientMoments.lean:99:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeCoefficientMoments.lean:100:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9256/9378] Replayed ResidualProcesses.OmittedSlopeFittedSlope
+warning: ResidualProcesses/OmittedSlopeFittedSlope.lean:75:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeFittedSlope.lean:80:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9259/9378] Replayed ResidualProcesses.EigenspacePolarReconstruction
+warning: ResidualProcesses/EigenspacePolarReconstruction.lean:87:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [9261/9378] Replayed ResidualProcesses.GaussianProjectedDirections
+warning: ResidualProcesses/GaussianProjectedDirections.lean:18:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GaussianProjectedDirections.direction_measurable`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9264/9378] Replayed ResidualProcesses.OmittedSlopeFRankLaw
+warning: ResidualProcesses/OmittedSlopeFRankLaw.lean:70:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9271/9378] Replayed ResidualProcesses.ScaleRankStability
+warning: ResidualProcesses/ScaleRankStability.lean:32:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankStability.array_measurable`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ScaleRankStability.lean:43:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankStability.comparison_error_subset`:
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9273/9378] Replayed ResidualProcesses.ScaleRankMonotonicity
+warning: ResidualProcesses/ScaleRankMonotonicity.lean:14:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankMonotonicity.primary_marginal`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ScaleRankMonotonicity.lean:28:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankMonotonicity.reference_marginal`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9274/9378] Replayed ResidualProcesses.GaussianRankVariance
+warning: ResidualProcesses/GaussianRankVariance.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9275/9378] Replayed ResidualProcesses.GaussianAbsoluteTail
+warning: ResidualProcesses/GaussianAbsoluteTail.lean:46:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianAbsoluteTail.lean:113:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9276/9378] Replayed ResidualProcesses.RankRounding
+warning: ResidualProcesses/RankRounding.lean:84:25: `Set.setOf_false` has been deprecated: Use `Set.ofPred_false` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵a̵l̵s̵e̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲a̲l̲s̲e̲
+warning: ResidualProcesses/RankRounding.lean:122:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9278/9378] Replayed ResidualProcesses.ScaleRankDistance
+warning: ResidualProcesses/ScaleRankDistance.lean:93:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ResidualProcesses/ScaleRankDistance.lean:98:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ResidualProcesses/ScaleRankDistance.lean:107:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankDistance.primary_rank`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ScaleRankDistance.lean:114:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankDistance.reference_rank_distance`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ScaleRankDistance.lean:143:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/ScaleRankDistance.lean:143:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9279/9378] Replayed ResidualProcesses.ScaleRankProbability
+warning: ResidualProcesses/ScaleRankProbability.lean:32:10: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+warning: ResidualProcesses/ScaleRankProbability.lean:33:6: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+warning: ResidualProcesses/ScaleRankProbability.lean:47:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9280/9378] Replayed ResidualProcesses.ScaleRankPower
+warning: ResidualProcesses/ScaleRankPower.lean:46:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankPower.primary_count`:
+  [Fintype J]
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9286/9378] Replayed ResidualProcesses.OmittedSlopeGrowth
+warning: ResidualProcesses/OmittedSlopeGrowth.lean:84:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ResidualProcesses/OmittedSlopeGrowth.lean:84:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9289/9378] Replayed ResidualProcesses.OmittedSlopeCandidateMoments
+warning: ResidualProcesses/OmittedSlopeCandidateMoments.lean:83:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9290/9378] Replayed ResidualProcesses.MovingCrossedCandidate
+warning: ResidualProcesses/MovingCrossedCandidate.lean:25:0: automatically included section variable(s) unused in theorem `ResidualProcesses.MovingCrossedCandidate.log_penalty_bounds`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9292/9378] Replayed ResidualProcesses.MovingNoiseNormalization
+warning: ResidualProcesses/MovingNoiseNormalization.lean:28:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/MovingNoiseNormalization.lean:35:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9296/9378] Replayed ResidualProcesses.OmittedSlopeConditional
+warning: ResidualProcesses/OmittedSlopeConditional.lean:35:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeConditional.lean:36:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9299/9378] Replayed ResidualProcesses.OmittedSlopeDiagnosticLaw
+warning: ResidualProcesses/OmittedSlopeDiagnosticLaw.lean:41:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeDiagnosticLaw.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9300/9378] Replayed ResidualProcesses.OmittedSlopeFit
+warning: ResidualProcesses/OmittedSlopeFit.lean:63:0: automatically included section variable(s) unused in theorem `ResidualProcesses.OmittedSlopeFit.conditional_diagnostic`:
+  [Nontrivial L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9307/9378] Replayed ResidualProcesses.ConditionalFiniteUnion
+warning: ResidualProcesses/ConditionalFiniteUnion.lean:25:13: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  tendsto_finset_̵s̵S̲um
+warning: ResidualProcesses/ConditionalFiniteUnion.lean:52:13: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  tendsto_finset_̵s̵S̲um
+⚠ [9315/9378] Replayed ResidualProcesses.ProjectedRadialProcess
+warning: ResidualProcesses/ProjectedRadialProcess.lean:76:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9316/9378] Replayed ResidualProcesses.ProjectedPrimaryStatistic
+warning: ResidualProcesses/ProjectedPrimaryStatistic.lean:52:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedPrimaryStatistic.lean:60:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedPrimaryStatistic.lean:61:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedPrimaryStatistic.lean:80:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedPrimaryStatistic.lean:81:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9319/9378] Replayed ResidualProcesses.ProjectedCalibration
+warning: ResidualProcesses/ProjectedCalibration.lean:102:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedCalibration.lean:103:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedCalibration.lean:107:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedCalibration.lean:110:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedCalibration.lean:111:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9320/9378] Replayed ResidualProcesses.ProjectedScaleKernel
+warning: ResidualProcesses/ProjectedScaleKernel.lean:19:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedScaleKernel.statistics_measurable`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/ProjectedScaleKernel.lean:59:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedScaleKernel.lean:67:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedScaleKernel.lean:68:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedScaleKernel.lean:85:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedScaleKernel.lean:86:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ProjectedScaleKernel.lean:106:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ProjectedScaleKernel.reference_measurable`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9321/9378] Replayed ResidualProcesses.GeneralScaleKernel
+warning: ResidualProcesses/GeneralScaleKernel.lean:32:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GeneralScaleKernel.primary_transform_measurable`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/GeneralScaleKernel.lean:93:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralScaleKernel.lean:101:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralScaleKernel.lean:102:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralScaleKernel.lean:139:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralScaleKernel.lean:140:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GeneralScaleKernel.lean:163:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GeneralScaleKernel.reference_transform_measurable`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9322/9378] Replayed ResidualProcesses.ConditionalSizeBound
+warning: ResidualProcesses/ConditionalSizeBound.lean:140:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ConditionalSizeBound.lean:145:37: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp_apply, statistic, Bool.false_eq_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/ConditionalSizeBound.lean:155:37: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp_apply, statistic, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/ConditionalSizeBound.lean:225:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9323/9378] Replayed ResidualProcesses.GaussianContractionRemainder
+warning: ResidualProcesses/GaussianContractionRemainder.lean:57:52: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [GaussianLinear.linearProcess, MonotoneWeightGeometry.coefficient, transpose_map_apply,
+    PiLp.smul_apply, smul_eq_mul, mul_assoc, ← Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ResidualProcesses/GaussianContractionRemainder.lean:115:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9324/9378] Replayed ResidualProcesses.GeneralDiagnosticCoupling
+warning: ResidualProcesses/GeneralDiagnosticCoupling.lean:37:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/GeneralDiagnosticCoupling.lean:41:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/GeneralDiagnosticCoupling.lean:71:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9325/9378] Replayed ResidualProcesses.GaussianContractionContinuity
+warning: ResidualProcesses/GaussianContractionContinuity.lean:101:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianContractionContinuity.lean:138:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/GaussianContractionContinuity.lean:171:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9326/9378] Replayed ResidualProcesses.ScaleRankGrowing
+warning: ResidualProcesses/ScaleRankGrowing.lean:144:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/ScaleRankGrowing.lean:152:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/ScaleRankGrowing.lean:217:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9327/9378] Replayed ResidualProcesses.ScaleRankLaw
+warning: ResidualProcesses/ScaleRankLaw.lean:35:0: automatically included section variable(s) unused in theorem `ResidualProcesses.ScaleRankLaw.product_draw_law`:
+  [Nonempty J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9328/9378] Replayed ResidualProcesses.IndependentReferenceKernel
+warning: ResidualProcesses/IndependentReferenceKernel.lean:25:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/IndependentReferenceKernel.lean:125:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9329/9378] Replayed ResidualProcesses.VectorReferenceKernel
+warning: ResidualProcesses/VectorReferenceKernel.lean:25:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/VectorReferenceKernel.lean:103:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9330/9378] Replayed ResidualProcesses.ScaleUnconditionalCalibration
+warning: ResidualProcesses/ScaleUnconditionalCalibration.lean:40:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/ScaleUnconditionalCalibration.lean:103:40: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9331/9378] Replayed ResidualProcesses.GeneralScaleCalibration
+warning: ResidualProcesses/GeneralScaleCalibration.lean:133:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9333/9378] Replayed ResidualProcesses.ContainedCalibration
+warning: ResidualProcesses/ContainedCalibration.lean:108:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/ContainedCalibration.lean:124:67: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9334/9378] Replayed ResidualProcesses.DataDrivenQuantile
+warning: ResidualProcesses/DataDrivenQuantile.lean:33:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ResidualProcesses/DataDrivenQuantile.lean:37:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9337/9378] Replayed ResidualProcesses.OrthogonalFixedCalibration
+warning: ResidualProcesses/OrthogonalFixedCalibration.lean:336:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/OrthogonalFixedCalibration.lean:353:67: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9338/9378] Replayed ResidualProcesses.DimensionRadialCalibration
+warning: ResidualProcesses/DimensionRadialCalibration.lean:61:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DimensionRadialCalibration.lean:93:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DimensionRadialCalibration.lean:296:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/DimensionRadialCalibration.lean:428:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/DimensionRadialCalibration.lean:591:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DimensionRadialCalibration.lean:607:67: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DimensionRadialCalibration.lean:704:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/DimensionRadialCalibration.lean:720:67: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9339/9378] Replayed ResidualProcesses.SphericalRankCalibration
+warning: ResidualProcesses/SphericalRankCalibration.lean:39:69: `Set.setOf_mem_eq` has been deprecated: Use `Set.ofPred_mem_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵m̵e̵m̵_̵e̵q̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲m̲e̲m̲_̲e̲q̲
+⚠ [9340/9378] Replayed ResidualProcesses.SphericalCalibration
+warning: ResidualProcesses/SphericalCalibration.lean:57:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/SphericalCalibration.lean:58:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/SphericalCalibration.lean:88:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/SphericalCalibration.lean:98:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/SphericalCalibration.lean:34:53: Variable name `htpos` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htpos
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9345/9378] Replayed ResidualProcesses.FittedGridConsistency
+warning: ResidualProcesses/FittedGridConsistency.lean:260:0: automatically included section variable(s) unused in theorem `ResidualProcesses.FittedGridConsistency.grid_consistency_of_secondary`:
+  [DecidableEq q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9346/9378] Replayed ResidualProcesses.GeneralWhitenerGram
+warning: ResidualProcesses/GeneralWhitenerGram.lean:38:0: automatically included section variable(s) unused in theorem `ResidualProcesses.GeneralWhitenerGram.whitener_transpose_mul`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9347/9378] Replayed ResidualProcesses.WorkingNoiseConsistency
+warning: ResidualProcesses/WorkingNoiseConsistency.lean:66:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ResidualProcesses/WorkingNoiseConsistency.lean:66:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9348/9378] Replayed ResidualProcesses.InternalBlindness
+warning: ResidualProcesses/InternalBlindness.lean:137:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/InternalBlindness.lean:153:67: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9366/9378] Replayed ResidualProcesses.OmittedSlopeFRankLimit
+warning: ResidualProcesses/OmittedSlopeFRankLimit.lean:57:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeFRankLimit.lean:60:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/OmittedSlopeFRankLimit.lean:61:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9368/9378] Replayed ResidualProcesses.RadialGeneralConditioning
+warning: ResidualProcesses/RadialGeneralConditioning.lean:481:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralConditioning.lean:524:40: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralConditioning.lean:557:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralConditioning.lean:566:2: syntax 'Lean.Parser.Tactic.rwaAtLegacyLocation' has been deprecated: use `rw [...] at ... <;> assumption` instead
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: ResidualProcesses/RadialGeneralConditioning.lean:605:44: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralConditioning.lean:681:35: `zero_le'` has been deprecated: Use `zero_le` instead
+
+Hint: Replace the deprecated name:
+  zero_le'̵
+warning: ResidualProcesses/RadialGeneralConditioning.lean:762:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralConditioning.lean:847:35: `zero_le'` has been deprecated: Use `zero_le` instead
+
+Hint: Replace the deprecated name:
+  zero_le'̵
+warning: ResidualProcesses/RadialGeneralConditioning.lean:882:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9369/9378] Replayed ResidualProcesses.RadialGeneralCalibration
+warning: ResidualProcesses/RadialGeneralCalibration.lean:88:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RadialGeneral.primaryKernel_apply`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/RadialGeneralCalibration.lean:160:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralCalibration.lean:276:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9370/9378] Replayed ResidualProcesses.RadialGeneralFdd
+warning: ResidualProcesses/RadialGeneralFdd.lean:45:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RadialGeneral.blClass_nonempty`:
+  [MeasurableSpace E]
+  [OpensMeasurableSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace E] [OpensMeasurableSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/RadialGeneralFdd.lean:109:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RadialGeneral.gram_posSemidef`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/RadialGeneralFdd.lean:125:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RadialGeneral.normal_tight`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/RadialGeneralFdd.lean:153:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RadialGeneral.mulVec_norm_le`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/RadialGeneralFdd.lean:291:35: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralFdd.lean:418:0: automatically included section variable(s) unused in theorem `ResidualProcesses.RadialGeneral.processMatrix_gram`:
+  [DecidableEq J]
+  [DecidableEq T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] [DecidableEq T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ResidualProcesses/RadialGeneralFdd.lean:540:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralFdd.lean:585:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9371/9378] Replayed ResidualProcesses.RadialGeneralFunctional
+warning: ResidualProcesses/RadialGeneralFunctional.lean:98:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralFunctional.lean:122:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralFunctional.lean:252:43: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralFunctional.lean:356:37: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralFunctional.lean:424:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralFunctional.lean:523:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9372/9378] Replayed ResidualProcesses.RadialGeneralSecondary
+warning: ResidualProcesses/RadialGeneralSecondary.lean:158:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralSecondary.lean:224:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralSecondary.lean:274:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralSecondary.lean:277:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralSecondary.lean:144:22: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ResidualProcesses/RadialGeneralSecondary.lean:311:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralSecondary.lean:373:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralSecondary.lean:401:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9373/9378] Replayed ResidualProcesses.RadialGeneralStatistics
+warning: ResidualProcesses/RadialGeneralStatistics.lean:57:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralStatistics.lean:88:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:175:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ResidualProcesses/RadialGeneralStatistics.lean:205:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:215:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:280:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:708:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:812:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:856:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:900:21: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ResidualProcesses/RadialGeneralStatistics.lean:957:37: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [9377/9378] Built ResidualProcesses (4.3s)
+Build completed successfully (9378 jobs).
+Axiom audit passed for all 4057 project theorems.
+Only propext, Classical.choice, and Quot.sound are permitted.
+PROOF_MAP.md: 2475 mapped theorems audited; all 38 labels of the paper and supplement mapped.
+Environment axiom audit passed for 7864 project declarations.
+check exit 0

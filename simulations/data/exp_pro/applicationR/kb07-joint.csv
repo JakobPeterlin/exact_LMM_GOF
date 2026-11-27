@@ -1,0 +1,11 @@
+fit,model,processes,columns,KS,CvM
+ML,intercepts,O+O_subj+O_item,15,0.003,0.004
+REML,intercepts,O+O_subj+O_item,15,0.003,0.004
+ML,item slope,O+O_item+O_subj,15,0.69,0.518
+REML,item slope,O+O_item+O_subj,15,0.691,0.515
+ML,subject and item slopes,O+O_subj+O_item,15,0.397,0.255
+REML,subject and item slopes,O+O_subj+O_item,15,0.401,0.254
+ML,"item slopes, all factors",O+O_item+O_subj,15,0.544,0.365
+REML,"item slopes, all factors",O+O_item+O_subj,15,0.545,0.367
+ML,"maximal, zero correlations",O,5,0.061,0.057
+REML,"maximal, zero correlations",O,5,0.061,0.056

@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Fits and diagnostics of the nested education study: fitted parameters, log-likelihood, singular fit, residual dimension $r=n-\rank[\bm X,\bm Z]$, radial factor $d$, the exact test of $F$ with the offset $\bm c_F$ ($F_E$; CvM, indicator weights I and data-driven scale D) and the relative component of $\bm c_F$ outside $\operatorname{ran}(\bm\Pi)$, the identity $\bm A_F\bm R=\bm R$ of Proposition~\ref{prop:exact-F} in floating point.}
+\label{tab:egsingle-fits}
+\begin{tabular}{@{}lrrcrrccr@{}}
+\toprule
+Model & par. & log-lik. & sing. & $r$ & $d$ & $F_E$ (I) & $F_E$ (D) & $\bm c_F$ outside \\
+\midrule
+Intercepts & 8 & -8350.4 & no & 5508 & 1.000 & 0.001 & 0.001 & 2e-14 \\
+Slopes & 12 & -8144.3 & no & 3788 & 0.993 & 0.001 & 0.001 & 6e-15 \\
+Slopes, year$^2$ & 13 & -8078.5 & no & 3787 & 0.994 & 0.001 & 0.001 & 1e-14 \\
+Grade means, covariates & 20 & -7980.7 & no & 3783 & 0.992 & 0.013 & 0.010 & 2e-14 \\
++ grade $\times$ low income & 25 & -7970.5 & no & 3779 & 0.992 & 0.007 & 0.019 & 1e-14 \\
++ grade $\times$ race & 35 & -7961.3 & no & 3771 & 0.993 & 0.002 & 0.005 & 1e-14 \\
++ child curvature & 38 & -7879.3 & yes & 2059 & 0.979 & 0.005 & 0.015 & 1e-14 \\
+\bottomrule
+\end{tabular}
+\end{table}

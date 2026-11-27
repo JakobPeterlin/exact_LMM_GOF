@@ -1,0 +1,369 @@
+\section{Details of the simulation study}
+\label{sec:si-simulations}
+
+\subsection{Designs}
+Table~\ref{tab:designs} lists the five designs of Section~\ref{M-sec:simulations}
+of the paper and their fitted random structures under the null. The crossed
+group counts were $m_1=\operatorname{round}(\sqrt n)$ and
+$m_2=\operatorname{round}(n/m_1)$; factors 1, 2 and 3 refer to the generating
+design, not to the order of fitted terms. Every test in the Gaussian-error study reported here is the exact test:
+the projected processes by Theorem~\ref{M-thm:exact-main} with $\bm c_a=\bm0$,
+and $F$ with the offset $\bm c_F$ and the symmetric-root whitener. The
+projected processes of the single-level and five-centre designs, where $x_2$
+has no random slope, differ from those of the one-level construction
+($\bm R\bm y\ne\bm P\bm y$); Table~\ref{tab:projection-compare} compares
+the two. We evaluate Gaussian draws on the same random vectors.
+
+\begin{table}[ht]
+\caption{The five designs and their fitted random structures under the null;
+$\bm R\bm y=\bm P\bm y$ when both covariates have a random slope at some level.}
+\label{tab:designs}
+\centering\small
+\begin{tabular}{@{}p{.13\textwidth}p{.30\textwidth}p{.27\textwidth}p{.22\textwidth}@{}}
+\toprule
+Design & Groups for $n$ observations & Random coefficients & $\bm R\bm y=\bm P\bm y$ under $H_0$\\
+\midrule
+single-level & $n/10$ subjects & subject $(1,x_1)$ & no ($x_2$; $\rank\bm Z=0.2n$)\\
+nested & $n/5$ subjects in $n/50$ centres & subject $(1,x_1)$, centre $(1,x_2)$ & yes ($\rank\bm Z=0.42n$)\\
+crossed & $\approx\sqrt n$ subjects $\times$ $\approx\sqrt n$ items & subject $(1,x_1)$, item $(1,x_2)$ & yes ($\rank\bm Z\approx4\sqrt n$)\\
+five-centre & $n/10$ subjects in 5 centres & subject $(1,x_1)$, centre $(1)$ & no ($x_2$)\\
+three-level & $n/10$ subjects in $n/50$ centres, $\times$ $\approx\sqrt n$ items & subject $(1,x_1)$, centre $(1,x_2)$, item $(1)$ & yes ($\rank\bm Z\approx0.22n$)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:processes-example} shows the four processes of two
+simulated data sets of the nested design, each fitted with one term missing
+(Section~\ref{M-sec:model} of the paper): the omitted quadratic term shows
+most clearly along the fixed-prediction ordering, the omitted centre slope along
+the projected orderings, above all the centre ordering.
+\begin{figure}[tb]
+\centering
+\IfFileExists{figures/processes-example.pdf}{\includegraphics[width=\textwidth]{figures/processes-example.pdf}}{}
+\caption{Processes of two simulated data sets from the nested design
+(subjects within centres, $n=16\,000$, one simulated data set drawn by the
+simulation code), with indicator weights, ML fits and $B=999$: (a) a
+quadratic mean term present in the data is omitted from the fit; (b) the
+centre slope is omitted from the fit. Black lines are the observed
+processes and grey bands the pointwise 2.5\% and 97.5\% quantiles of the
+secondary processes, Gaussian draws for $F$ and rotations for
+the projected processes, whose radial factors lie between 0.97 and 1.02
+here. CvM $p$-values: (a) $F$ 0.001, $O$ 0.014, $O_1$ 0.002, $O_2$ 0.103;
+(b) $F$ 0.712, $O$ 0.001, $O_1$ 0.014, $O_2$ 0.003. A path leaving the band
+is not itself a rejection.}
+\label{fig:processes-example}
+\end{figure}
+
+\subsection{Computation of the statistics}
+With $\bm V=\bm I+\bm Z_\Lambda\bm Z_\Lambda^{\mathsf T}$, where
+$\bm Z_\Lambda=\bm Z\bm L$ and $\bm L$ is the triangular relative covariance
+factor of the fit, and the Cholesky factor
+$\bm U^{\mathsf T}\bm U=\bm I+\bm Z_\Lambda^{\mathsf T}\bm Z_\Lambda$ of the
+mixed-model equations, the matrix
+$\bm Q_\Lambda=\bm I+\bm Z_\Lambda(\bm I+\bm U)^{-1}\bm Z_\Lambda^{\mathsf T}$
+satisfies $\bm Q_\Lambda^{\mathsf T}\bm Q_\Lambda=\bm V$; the structured
+factor of the one-level implementation, $F_{\rm Ch}$ below, is
+$\bm Q_\Lambda^{-\mathsf T}$, of the form $\bm I+\bm Z\bm\Theta\bm Z^{\mathsf T}$,
+so that it acts as the identity on $\operatorname{col}(\bm Z)^\perp$. The
+whitener of $F$ is the symmetric root $\widehat{\bm V}^{-1/2}$, computed
+from the eigendecomposition of the random-effect Gram matrix of each
+connected component of the grouping graph, so that no $n\times n$ matrix is
+formed (the constructor \texttt{LMM\_P1} of the package with the option
+\texttt{whitening=:symmetric}; the defaults \texttt{LMM} and
+\texttt{whitening=:cholesky} are the one-level construction with the
+structured factor). The projection $\bm R$ is applied as
+$\bm R\bm v=\bm P\bm v-\bm P\bm X(\bm X^{\mathsf T}\bm P\bm X)^+\bm X^{\mathsf T}
+\bm P\bm v$, with $\bm P\bm v=\bm v-\bm Z\bm Z^+\bm v$ computed through the
+blocked Cholesky factor of $\bm Z^{\mathsf T}\bm Z$ and the rank-$p$
+correction through the pivoted Cholesky factor of $\bm X^{\mathsf T}\bm P\bm X$;
+the marks of Gaussian draws for the projected processes are $\bm R\bm\xi_b$,
+and those of rotations $d\sqrt r\,\bm R\bm\xi_b/\|\bm R\bm\xi_b\|$ with
+$r=n-\rank[\bm X,\bm Z]$, the rank taken from a column-pivoted QR
+factorisation of $[\bm X,\bm Z]$ by counting the diagonal entries of the
+triangular factor above $10^{-9}$ times the largest one; $r$ enters the
+rotations through $d\sqrt r$. If the central range of a process's
+ordering values is zero, the implementation uses the full range for the
+relative scales, and if that is also zero, indicator weights; these
+fallbacks are functions of the fitted information. The seed of a replicate
+is a function of the design, $n$ and the replicate only, so all hypotheses
+of a design use the same data sets and the results do not depend on the
+numbers of workers and threads.
+Every cell has 1000 replicates, so the Monte Carlo standard error of a rate
+is 0.007 at 0.05 and at most 0.016; all 84\,000 ML fits completed, and singular fits were retained (at $n=250$ under the null hypothesis 0.28 of the fits in the single-level design, 0.66 in the nested, 0.48 in the crossed, 0.36 in the five-centre and 0.65 in the three-level design). A process whose weight vectors all lie in $\operatorname{col}[\bm X,\bm Z]$ is identically zero for the primary and every secondary path; the application scripts report such a process as vanishing (the dashes of Table~\ref{tab:kb07-main}), and no cell of the study contains one.
+
+\input{sections/si-rotation-check.tex}
+
+\subsection{The exact tests}
+\label{sec:si-exact-sim}
+Every test of the study is the exact test of Theorem~\ref{M-thm:exact-main}:
+the package's Gaussian draws $\bm\xi_b$, $b=1,\ldots,999$, are projected by
+$\bm R$ and rescaled to the length $d\sqrt r$ of the observed projected
+residual, which gives the secondary marks of the projected processes, and
+the offset $\bm c_F$ is added for $F$; the orderings, the scales, the KS
+and CvM statistics and the $p$-value rules are the package's
+(\texttt{scripts/exact1\_lib.jl} and \texttt{scripts/exact1.jl} of the
+simulation folder; the fitted model, the ML fit, $r=n-\rank[\bm X,\bm Z]$
+and $d$ are recorded for every replicate). The 28 scenarios of
+Table~\ref{tab:designs} are run at $n=250$, $1000$ and $4000$ with 1000
+replicates each, with the seeds of the archived study with Gaussian draws, so the first 1000 replicates are paired. The package's $p$-values from Gaussian draws are computed on the same random vectors and kept for comparison; for the projected processes the two calibrations differ only by the radial rescaling, and Table~\ref{tab:exact-F-main} compares the two calibrations of $F$. The two calibrations agree in 98.6\% of 1.84 million decisions (1\,836\,000), counted over the Gaussian-error cells of both archived grids, including the intercept-only grid, every process, replicate and sample size with both statistics and the indicator and minimum-$p$ columns, a decision being the comparison of a $p$-value with 0.05; for $F$ the agreement is 0.967, 0.959 and 0.957 at the three sample sizes, and the mean difference between the exact and the Gaussian $F$ $p$-values (CvM, minimum-$p$ rule) lies between $-0.004$ and $+0.008$ over the designs and sample sizes (\texttt{scripts/exact1\_raw\_numbers.jl}). Tables~\ref{tab:exact-single}--\ref{tab:exact-three}
+give the complete null and power results of the exact tests, and
+Figure~\ref{fig:overview} every alternative of every design.
+Table~\ref{tab:projection-compare} compares, on the replicates of the
+archived study with Gaussian draws, the marks projected off $[\bm X,\bm Z]$ used
+here with the marks projected off $\bm Z$ alone of the one-level paper.
+\IfFileExists{tables/projection-compare.tex}{\input{tables/projection-compare.tex}}{}
+\IfFileExists{tables/exact-single.tex}{\input{tables/exact-single.tex}}{}
+\IfFileExists{tables/exact-nested.tex}{\input{tables/exact-nested.tex}}{}
+\IfFileExists{tables/exact-crossed.tex}{\input{tables/exact-crossed.tex}}{}
+\IfFileExists{tables/exact-finite.tex}{\input{tables/exact-finite.tex}}{}
+\IfFileExists{tables/exact-three.tex}{\input{tables/exact-three.tex}}{}
+\begin{figure}[htbp]
+\centering
+\IfFileExists{figures/simulation-overview-CvM.pdf}{\includegraphics[width=\textwidth]{figures/simulation-overview-CvM.pdf}}{}
+\caption{CvM rejection rates of the exact tests against $n$ for every
+design (rows) and alternative (columns), indicator weights (dashed) and
+the minimum-$p$ rule (solid); 1000 replicates per point.}
+\label{fig:overview}
+\end{figure}
+
+
+
+\FloatBarrier
+\subsection{Calibrations along the residual dimension}
+\label{sec:si-small-r}
+The study of Section~\ref{M-sec:sim-small-r} of the paper has one grouping
+factor, subjects, with random intercepts of variance one, standard
+Gaussian errors and independent standard Gaussian covariates
+$x_1,\ldots,x_{p-1}$; the fixed mean is $1+\sum_jx_j$. In the short series
+each of $m\in\{6,12,25,50,100,200,400\}$ subjects has three observations
+and a random slope on $x_1$ with standard deviation 0.75, independent of
+the intercept, and $p=2$; the fitted covariance of intercept and slope is
+unstructured, $\rank[\bm X,\bm Z]=2m$ and $r=m$. With twenty fixed effects
+each of $m\in\{8,10,20,40,80,160,320\}$ subjects has five observations and
+a random intercept, $p=20$ and $r=4m-19$. With fixed effects in proportion
+the design is the same with $p=m$ fixed columns for
+$m\in\{5,10,20,40,80,160\}$, one for every five observations, and
+$r=3m+1$. Under the alternative the mean has the additional term
+$\beta_q\eta^2$ with $\eta=(p-1)^{-1/2}\sum_jx_j$, where $\beta_q=0.3$ in
+the short series and $0.15$ otherwise; these values were chosen in a pilot
+of 300 replicates so that the power rises from near the level to near one
+along each sequence. The null and the alternative data of a replicate
+share every random draw.
+
+Each of the 20 cells has 10\,000 replicates under each hypothesis. Every
+data set is fitted by ML and by REML, and both fits use the same $B=999$
+Gaussian vectors $\bm\xi_b$. Write $T(\bm v)$ for a KS or CvM statistic of
+a projected process computed with the marks $\bm v$ at the fitted ordering
+and scales; it is positively homogeneous in $\bm v$. The three
+calibrations compare
+\begin{align*}
+ \text{E:}\quad & T(\bm R\bm y)/\|\bm R\bm y\|
+   &&\text{with}\quad T(\bm R\bm\xi_b)/\|\bm R\bm\xi_b\|,\\
+ G_{\rm r}\text{:}\quad & \sqrt r\,T(\bm R\bm y)/\|\bm R\bm y\|
+   &&\text{with}\quad T(\bm R\bm\xi_b),\\
+ G_{\widehat\sigma}\text{:}\quad & T(\bm R\bm y)/\widehat\sigma
+   &&\text{with}\quad T(\bm R\bm\xi_b).
+\end{align*}
+E is the exact test of Theorem~\ref{M-thm:exact-main}, $G_{\rm r}$ the
+calibration of \citet{asymptoticcalibration} and $G_{\widehat\sigma}$ that
+of \eqref{M-eq:secondary-main}; the $p$-values of $G_{\widehat\sigma}$ for
+$O$ coincide with those of the package in every replicate. No fit failed,
+and singular fits are retained (\texttt{scripts/small\_r.jl},
+\texttt{scripts/small\_r\_lib.jl} and \texttt{scripts/small\_r\_tables.jl}
+of the simulation folder).
+
+Table~\ref{tab:small-r-null} gives the null rejection rates of
+$O_\varnothing$ and $O$, and Table~\ref{tab:small-r-power} the rates under
+the alternative. Over the 20 cells the rotations of $O$ at the single
+scale $c=1$ have mean CvM rejection rates 0.0102, 0.0501 and 0.1001 at the
+levels 0.01, 0.05 and 0.10, and the sums of their squared standardised
+deviations from the level are 15.9, 14.0 and 13.0 on 20 degrees of
+freedom; with the minimum-$p$ rule the mean at 0.05 is 0.0498. Over both
+fits, both processes, both statistics and all seven scale rules, the 1120
+rotation rates at 0.05 lie between 0.043 and 0.056. The rates of E and of
+$G_{\rm r}$ for the ML and the REML fit of a cell differ by at most 0.002.
+
+The conservatism of $G_{\rm r}$ is not specific to the statistic, the
+weights or the level. For $O$ at $r=6$, 12 and 25 in the short series it
+rejects 0.3\%, 2.0\% and 3.5\% of the null samples with KS and the
+minimum-$p$ rule, and 0.3\%, 1.8\% and 3.2\% with CvM and indicator
+weights. With CvM and the minimum-$p$ rule its rates at the level 0.10 are
+4.5\%, 7.2\% and 8.2\%, and at the level 0.01 they are below 0.1\% at
+$r=6$ and 12 and 0.4\% at $r=25$. The file
+\texttt{data/exp\_pro/small\_r/rates.csv} of the simulation folder has
+every cell.
+\IfFileExists{tables/small-r-null.tex}{\input{tables/small-r-null.tex}}{}
+\IfFileExists{tables/small-r-power.tex}{\input{tables/small-r-power.tex}}{}
+
+\subsection{Power at moderate sample sizes and localisation}
+Table~\ref{tab:power-n1000-4000} gives the CvM rejection rates of the exact
+tests in the nested and crossed designs at $n=1000$ and 4000 against every
+alternative. In this study, under a correct model some $O_l$ rejects in
+0.07--0.12 of the replicates with two grouping factors, about the rate of two
+nearly independent tests at level 0.05, and in 0.12--0.16 with three, and some process among $F$, $O$ and the $O_l$ rejects in 0.09--0.24
+of the replicates (\texttt{scripts/exact1\_raw\_numbers.jl}). The joint
+minimum-$p$ tests over the processes of Section~\ref{M-sec:sim-detection}
+of the paper are computed from the same statistics: the minimum-$p$ rule
+\eqref{M-eq:minp-main} applied to the columns of all processes at one
+scale, or of all processes and the five finite scales, with the
+projected processes alone (\texttt{jointO}) or with $F_E$ as well
+(\texttt{joint}); Theorem~\ref{M-thm:exact-main} and Proposition~\ref{M-prop:finite-rank-main} give their size, also when $F_E$ is included: given $\mathcal H$ the $F_E$ and the projected statistics are functions of the same draw $\bm\xi_b$, the offset $\bm c_F$ being $\mathcal H$-measurable, so the $B+1$ rows of the combined statistic matrix are exchangeable. Table~\ref{tab:joint} gives the family-wise rates of the separate tests and the rejection rates of the two joint tests in every design, with indicator weights (I: the minimum-$p$ rule over the processes at the indicator scale) and with the minimum-$p$ rule (D: over the processes and the five finite scales). Under a correct model the joint tests reject in 0.035--0.066 of the replicates in all 15 design-by-$n$ cells and both columns, against 0.09--0.24 for the uncorrected family. Under the alternatives at $n=4000$ the all-joint test with the minimum-$p$ rule rejects the omitted subject slope in 0.35 of the nested and 0.56 of the crossed replicates ($O_1$ alone with the minimum-$p$ rule: 0.48 and 0.69, Table~\ref{tab:power-n1000-4000}), the omitted centre or item slope in 0.60 and 0.58 ($O_2$: 0.71 and 0.70), the omitted quadratic term in 0.37 and 0.69 ($F_E$: 0.61 and 0.82) and both omitted slopes in 0.80 and 0.80 ($O_1$ and $O_2$: 0.59--0.69); in the three-level design it rejects the omitted slopes in 0.38, 0.62 and 0.73 (one, the other, both) and in the five-centre design the omitted subject slope in 0.52. The $O$-joint test, which leaves $F_E$ out, is more powerful against the omitted slopes by 0.02--0.04 and has little power against the quadratic term (0.14 and 0.24), so the all-joint test is the one to use when the fixed part is in question. In the single-level design $O$ and $O_1$ coincide, so its $O$-joint columns repeat the $O_1$ test.
+\IfFileExists{tables/joint.tex}{\input{tables/joint.tex}}{}
+Table~\ref{tab:localisation} gives the joint behaviour of the factor-specific exact tests under alternatives in this study (\texttt{scripts/exact1\_localisation.jl}): under an omitted slope the correct factor alone rejects, with the minimum-$p$ rule, in 0.18--0.36 of the replicates at $n=1000$ and 0.44--0.67 at $n=4000$ in the nested and crossed designs, and a wrong factor alone in at most 0.06.
+\IfFileExists{tables/power-n1000-4000.tex}{\input{tables/power-n1000-4000.tex}}{}
+\IfFileExists{tables/localisation.tex}{\input{tables/localisation.tex}}{}
+Table~\ref{tab:author-extra-weak-slopes} gives the rejection rates of the exact tests at $n=4000$ when the omitted subject slope has a small standard deviation (0, 0.1, 0.25 and 0.5; the rows at 0.75 are the slope-1 cells of Tables~\ref{tab:exact-nested} and~\ref{tab:exact-crossed}), computed with the machinery of the study on 1000 replicates per row (\texttt{scripts/exact1.jl grids=W}, \texttt{scripts/exact1\_weak\_table.jl}): a slope of standard deviation 0.25 is invisible in the nested design and barely visible in the crossed one, and the factor-specific test of the other factor stays at its size throughout.
+\IfFileExists{tables/author-extra-weak-slopes.tex}{\input{tables/author-extra-weak-slopes.tex}}{}
+
+\subsection{The two whiteners of the fixed-part process}
+Table~\ref{tab:whitener-compare} compares, on the first 1000 replicates of
+the nested and crossed designs at $n=250$ and 1000 and the first 300 at
+$n=4000$, with the same secondary draws, the fixed-part process whitened by
+the symmetric root ($F$, the paper's choice) with the structured factor of
+the one-level implementation ($F_{\rm Ch}$); the comparison was run with the
+same draws for both, so differences between the two columns are paired.
+Under the
+null hypothesis and under the omitted subject slope the two have the same
+size in both designs (differences at most 0.014, within the paired standard
+error), and in the nested design they also have the same power against the
+omitted quadratic term and reach the same decision in at least 97\% of the
+replicates. In the crossed design the two processes differ replicate by
+replicate (mean absolute difference of the $p$-values 0.08--0.26) and the
+symmetric root is the more powerful against the omitted quadratic term:
+0.28 against 0.20 at $n=1000$ and 0.80 against 0.57 at $n=4000$ with
+indicator weights, 0.29 against 0.17 and 0.82 against 0.54 with the
+minimum-$p$ rule. The two whiteners differ by an orthogonal rotation of
+the marks; in the crossed design the structured factor mixes the marks
+across subjects and items and so blurs the drift along the fixed-prediction
+ordering, whereas the symmetric root is the whitener nearest the identity.
+The symmetric root is moreover a function of $\widehat{\bm V}$ alone, which
+a relabelling of the groups leaves unchanged, and the unique symmetric
+positive-definite whitener: the structured factor, a Cholesky factor in
+random-effect space, changes when the groups of a connected component are
+relabelled, because the Cholesky factor of a permuted Gram matrix is not
+the permuted factor (relabelling the items of the \texttt{kb07} data of
+Section~\ref{sec:si-kb07} moved its $F$ $p$-values by up to 0.12,
+the symmetric root's by the Monte Carlo noise of the draws only).
+The price of the symmetric root is an eigendecomposition of the largest
+connected component of the grouping graph (the package diagonalises the
+components separately): Table~\ref{tab:whitener-timing} times both
+whiteners on one replicate of every design. The test itself costs the same
+with either, 6--63 times the ML fit at $B=999$ (from the unrounded
+timings); the construction of the
+symmetric root is negligible where the components are small (the
+single-level, nested and crossed designs, at most 716 columns) and grows
+cubically with the component, to 1.9 seconds in the five-centre design and
+84 seconds, against 0.06 for the structured factor, in the three-level
+design at $n=32\,000$, where the crossed item factor joins all 7859
+random-effect columns into one component. For a single analysis the
+symmetric root is affordable in every design of the study and is the
+whitener of $F$; the structured factor is the choice for a simulation study
+at the largest sizes, which is how the three-level cells at $n\ge16\,000$
+were run.
+\IfFileExists{tables/whitener-compare.tex}{\input{tables/whitener-compare.tex}}{}
+\IfFileExists{tables/whitener-timing.tex}{\input{tables/whitener-timing.tex}}{}
+
+\subsection{Benchmark against tests that name the alternative}
+The process columns of Table~\ref{tab:benchmark} and of the paper's Table~\ref{M-tab:benchmark-main} are the exact tests of this study (the minimum-$p$ CvM entries of Tables~\ref{tab:exact-nested} and~\ref{tab:exact-crossed}); the Wald and likelihood-ratio tests use the same replicates.
+Table~\ref{tab:benchmark} compares, on the 1000 replicates of the nested and crossed designs at $n=1000$ and 4000, the exact tests $F_E$, $O_E$ and the factor-specific tests with the CvM minimum-$p$ rule with the tests a practitioner would use if the alternative were known: the Wald $z$-test of
+the $x_1^2$ coefficient in the fitted model augmented by $x_1^2$, and the
+likelihood-ratio test of one additional correlated random slope for the factor
+that lacks it, with the boundary-corrected reference
+$\frac12\chi^2_k+\frac12\chi^2_{k+1}$. The targeted tests are far more powerful (the RESET-type test below is not tabulated); the boundary-corrected likelihood-ratio test is conservative in the
+crossed design (sizes 0.029--0.042); and in the nested design the
+likelihood-ratio test of a subject-level slope of $x_2$ also reacts to the
+omitted centre slope of $x_2$ (0.31 and 0.80 at the two sample
+sizes), because a subject slope contains the centre slope,
+whereas the factor-specific processes mainly reject along the ordering of
+the factor with the omitted slope in these designs. A RESET-type test, which augments the fitted model by the squares and cubes of the centred fixed-part fitted values and refers twice the log-likelihood gain to $\chi^2_2$, had on 2000 replicates of the benchmark run the same size as $F$ with Gaussian draws (0.040--0.062 against 0.045--0.053 under the null hypothesis and the omitted slopes), power 0.21 and 0.68 against the omitted quadratic term in the nested design and 0.27 and 0.79 in the crossed design at $n=1000$ and 4000, and stayed at its size under the omitted slopes; against $F_E$ with indicator weights on this study's replicates (0.18 and 0.57 in the nested design, 0.28 and 0.80 in the crossed one, Table~\ref{tab:exact-F-main}) it is the more powerful test in the nested design and equal in the crossed one.
+\IfFileExists{tables/benchmark.tex}{\input{tables/benchmark.tex}}{}
+
+\subsection{A factorial design with few covariate patterns}
+Table~\ref{tab:factorial} reports a crossed layout of the kind of the
+application: $S$ subjects crossed with $I$ items, one binary factor
+$a_{si}=(-1)^{s+i}$ balanced within subjects and within items, data
+$y=1+0.2a+b_{0s}+b_{1s}a+c_{0i}+c_{1i}a+\epsilon$ with standard deviations
+$1$, $0.5$, $0.7$, $\tau$ and $1$, the ML fit
+$y\sim1+a+(1+a\mid\mathrm{subj})+(1\mid\mathrm{item})$ with the item slope
+omitted, and the correct fit with $(1+a\mid\mathrm{item})$ at $\tau=0.5$;
+1000 replicates per cell and $B=999$. The factor-specific process of a grouping factor
+whose fitted random part spans $[1,a]$ is identically zero for the primary
+and every secondary process at every scale, because every weight vector is
+constant on the (group, $a$) cells and lies in $\operatorname{col}(\bm Z)$;
+the $F$ process is identically zero as well: its weight vectors lie in
+$\operatorname{col}(\bm X)$, and in this balanced layout
+$\operatorname{col}(\bm X)$ is an invariant subspace of $\widehat{\bm V}$
+(the subject factorial spans $[\bm 1,\bm a]$ and $\bm a$ is balanced within
+subjects and items), so that the symmetric root maps
+$\operatorname{col}(\bm X)$ into itself and
+$\bm X^{\mathsf T}\bm M=\bm0$; the structured factor of the one-level
+implementation, which is not a function of $\widehat{\bm V}$, gave a
+nonzero but equally uninformative $F$ in the earlier run (the three missing
+cells of \texttt{kb07} break the balance, which is why its $F$ $p$-values
+in Table~\ref{tab:kb07-main} are not degenerate). In the
+$56\times32$ layout, the size of \texttt{kb07}, $O_{\rm item}$ rejected in
+80--84\% of the replicates at $\tau=0.25$ and in at least 99.8\% at
+$\tau\ge0.5$.
+\IfFileExists{tables/factorial.tex}{\input{tables/factorial.tex}}{}
+
+\subsection{Further comparisons}
+A REML companion study (18 scenarios, $n\in\{250,1000,4000,16000\}$, 1000
+replicates per cell, Gaussian draws) gave mean null
+rejection rates of 0.049 and 0.049 for the two rules and CvM power means at
+$n=16000$ within 0.005 of the ML values. With $t_3$ or centred exponential
+random effects and Gaussian errors, the null rejection rates of all
+processes at $n=250$--4000 lay between 0.040 and 0.068 ($t_3$) and between
+0.038 and 0.059 (exponential) over 96 cells each (2000 replicates per cell, the symmetric root for $F$ with Gaussian draws), as Corollary~\ref{M-cor:blind-main}
+predicts for the projected processes. A fully refitted parametric bootstrap
+with 199 draws agreed with Gaussian draws in 90--100\% of the
+decisions on 100--300 replicates per cell, with the largest disagreements
+at $n=250$ in the nested design, where half the fits and three quarters of
+the bootstrap refits are singular. These three sensitivity studies use the same designs.
+
+The comparisons with Gaussian draws use the designs of \citet{asymptoticcalibration}.
+All exact tests and the paired fixed-part comparisons reported here are
+computed by the scripts and retained results in this paper's simulation folder.
+
+\subsection{The exact calibration of the fixed-part process}
+\label{sec:si-exact-F}
+Theorem~\ref{M-thm:exact-main} of the paper calibrates $F$ exactly with
+$\bm c_a=\bm c_F$: the primary marks are $\bm c_F+\widehat\sigma^{-1}\bm R\bm y$
+and the secondary marks $\bm c_F+d\sqrt r\,\bm R\bm\xi_b/\|\bm R\bm\xi_b\|$
+(Proposition~\ref{prop:exact-F}). Tables~\ref{tab:exact-F-main}
+and~\ref{tab:exact-F-stress} compare this test, $F_E$, with the $F$ test with Gaussian draws and, in the stress designs, with the fixed-prediction process $O_\varnothing$ ($\bm c_a=\bm0$: ordering $\bm X\widehat{\bm\beta}$, marks $\widehat\sigma^{-1}\bm R\bm y$, covered by the same theorem), on the same data sets and the same draws. The main-study cells are the 1000 replicates of this study at every $n$
+in the five designs, under $H_0$, the omitted $x_1^2$ and the omitted
+slopes (ML, the symmetric root, $B=999$, the six scale columns and the
+minimum-$p$ rule; \texttt{scripts/exact1\_lib.jl}). The Gaussian $F$
+$p$-values are the package's. The exact ones were computed from the
+package's draws $\bm\xi_b$: the offset
+$\bm c_F=\bm e_F-\widehat\sigma^{-1}\bm R\bm y$ from the package's primary $F$
+marks $\bm e_F$, with $\bm R$ from an orthonormal basis of $[\bm X,\bm Z]$
+(its component outside $\operatorname{ran}(\bm\Pi)$ was below
+$2\cdot10^{-14}$ in relative norm in every replicate, the identity
+$\bm A_F\bm R=\bm R$ of Proposition~\ref{prop:exact-F}), the draws
+$\bm R\bm\xi_b$ rescaled to the observed length, and the statistics by the
+package's kernels as in the exact $O$ comparison above. \paragraph{Omitted-slope stress designs.}\label{sec:fg-stress}
+There are 992 observations per replicate. The nested design has 31 outer
+groups, four inner groups per outer group and eight observations per inner
+group. The fit retains both intercepts and omits the outer slope in $x_2$.
+The complete crossing has 32 subjects and 31 items. The fit retains the
+subject intercept and $x_1$ slope and the item intercept, and omits the
+item slope in $x_2$. Variants replace Gaussian noise and coefficients by
+standardised $t_5$ draws or assign the two labels independently. Each
+omitted slope has standard deviation three. The mean alternative adds a
+centred quadratic in $x_1+x_2$ with standard deviation 0.25. The local
+stress script fixes the seeds and fits. For each design we used 1000 null
+and 500 alternative replicates, the full observed-value grid and $B=999$.
+
+Against the omitted quadratic term, $F_E$ has the power of $F$ in the crossed design (0.815 against 0.803 at $n=4000$ with the minimum-$p$ rule) and less in the nested design (0.606 against 0.647; 0.565 against 0.665 with indicator weights; Table~\ref{tab:exact-F-main}): five observations per subject with a fitted slope in $x_1$ leave little of a quadratic in $x_1$ outside the fitted span. The $O_\varnothing$ columns of the same table isolate the offset, since $O_\varnothing$ uses the same ordering, marks and draws without $\bm c_F$: at $n=4000$ with the minimum-$p$ rule the power falls from 0.606 to 0.494 in the nested design, from 0.731 to 0.700 in the single-level, from 0.755 to 0.704 in the five-centre and from 0.721 to 0.676 in the three-level design, and it does not fall in the crossed design (0.815 against 0.830); at $n=1000$ the differences have the same signs and are smaller (0.191 against 0.156 in the nested design), and the null rates of the two tests agree. The offset $\bm c_F=\widehat\sigma^{-1}\bm A_F\bm\Pi\bm y$ is the whitened image of the within-span part of $\bm y$, the fitted mean and the predicted random effects, and is fixed given $\mathcal H$: the primary process and every secondary process contain it, and in the quadratic CvM functional it acts through its cross term with the path of the projected marks. What it recovers is thus not a signal of its own but the alignment, along the fixed-prediction ordering, between the projected residual and the within-span residual that the projection removes. In the designs with subjects of five or ten observations the fitted subject slopes in $x_1$ absorb part of an omitted quadratic in $x_1$, so the two are aligned, and the offset adds the more the smaller the subjects; in the crossed design, whose subjects have about $\sqrt n$ observations, the projected residual keeps the quadratic almost entirely and there is little to recover.
+Under the omitted slope of factor 2 in the main study all three tests stay near the nominal level along the fixed-prediction ordering, whereas $O_2$ rejects in 0.26--0.39 of the nested and 0.22--0.28 of the crossed replicates at $n=1000$ and in 0.47--0.71 and 0.53--0.70 at $n=4000$ (Table~\ref{tab:power-n1000-4000}). In the stress designs the omitted slope
+has standard deviation 3 and multiplies $x_2$, which varies within the
+fitted groups, so it lies outside the fitted span and
+Corollary~\ref{M-cor:blind-main} does not apply: $F_E$ rejects a correct
+fixed mean in 0.59--0.64 of the replicates, $O_\varnothing$ in 0.61--0.68
+and $F$ in 0.53--0.57, and adding mean curvature increases rejection further. Here the fixed mean
+alone does not determine the law of the projected residual direction.
+The local scripts \texttt{exact\_F\_stress.jl} and
+\texttt{exact\_F\_aggregate.py} give the stress replicates and rates.
+\IfFileExists{tables/exact-F-main.tex}{\input{tables/exact-F-main.tex}}{}
+\IfFileExists{tables/exact-F-stress.tex}{\input{tables/exact-F-stress.tex}}{}

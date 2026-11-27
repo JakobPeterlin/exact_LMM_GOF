@@ -1,0 +1,39 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Null rejection rates at $\alpha=0.05$ along the residual dimension $r$ (Section~\ref{sec:si-small-r}; CvM with the minimum-$p$ rule, $B=999$, 10\,000 replicates per row). E: rotations; $G_{\rm r}$: Gaussian draws with the marks divided by the residual standard deviation $\|\bm R\bm y\|/\sqrt r$; $G_{\widehat\sigma}$: Gaussian draws with the marks divided by $\widehat\sigma$ of the ML or of the REML fit. Situations: short series with a random slope, twenty fixed effects ($p=20$) and fixed effects in proportion ($p=n/5$). E and $G_{\rm r}$ are those of the ML fit. $\bar d$ is the mean radial factor and sing.\ the share of singular fits, both for ML. The Monte Carlo standard error is 0.002 at 0.05 and at most 0.005.}
+\label{tab:small-r-null}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrcc cccc cccc@{}}
+\toprule
+ & & & & & & \multicolumn{4}{c}{$O_\varnothing$} & \multicolumn{4}{c}{$O$} \\
+\cmidrule(lr){7-10}\cmidrule(lr){11-14}
+ & & & & & & & & \multicolumn{2}{c}{$G_{\widehat\sigma}$} & & & \multicolumn{2}{c}{$G_{\widehat\sigma}$} \\
+\cmidrule(lr){9-10}\cmidrule(lr){13-14}
+Situation & $n$ & $p$ & $r$ & $\bar d$ & sing. & E & $G_{\rm r}$ & ML & REML & E & $G_{\rm r}$ & ML & REML \\
+\midrule
+Short series & 18 & 2 & 6 & 1.069 & 0.67 & 0.050 & 0.006 & 0.043 & 0.034 & 0.050 & 0.005 & 0.045 & 0.033 \\
+ & 36 & 2 & 12 & 1.013 & 0.36 & 0.050 & 0.027 & 0.037 & 0.035 & 0.052 & 0.025 & 0.035 & 0.035 \\
+ & 75 & 2 & 25 & 0.999 & 0.08 & 0.051 & 0.040 & 0.043 & 0.043 & 0.051 & 0.038 & 0.041 & 0.042 \\
+ & 150 & 2 & 50 & 0.998 & 0.01 & 0.048 & 0.044 & 0.043 & 0.043 & 0.047 & 0.039 & 0.040 & 0.040 \\
+ & 300 & 2 & 100 & 0.999 & 0.00 & 0.046 & 0.043 & 0.044 & 0.044 & 0.051 & 0.046 & 0.048 & 0.048 \\
+ & 600 & 2 & 200 & 1.000 & 0.00 & 0.048 & 0.046 & 0.047 & 0.047 & 0.050 & 0.047 & 0.048 & 0.048 \\
+ & 1200 & 2 & 400 & 1.000 & 0.00 & 0.049 & 0.048 & 0.048 & 0.049 & 0.048 & 0.048 & 0.048 & 0.048 \\
+\addlinespace[2pt]
+$p=20$ & 40 & 20 & 13 & 1.531 & 0.08 & 0.048 & 0.029 & 0.357 & 0.031 & 0.050 & 0.028 & 0.356 & 0.031 \\
+ & 50 & 20 & 21 & 1.357 & 0.04 & 0.053 & 0.039 & 0.233 & 0.039 & 0.051 & 0.039 & 0.239 & 0.040 \\
+ & 100 & 20 & 61 & 1.138 & 0.00 & 0.047 & 0.043 & 0.097 & 0.043 & 0.048 & 0.044 & 0.106 & 0.044 \\
+ & 200 & 20 & 141 & 1.062 & 0.00 & 0.052 & 0.051 & 0.071 & 0.051 & 0.051 & 0.049 & 0.073 & 0.050 \\
+ & 400 & 20 & 301 & 1.030 & 0.00 & 0.051 & 0.051 & 0.061 & 0.051 & 0.050 & 0.050 & 0.061 & 0.050 \\
+ & 800 & 20 & 621 & 1.015 & 0.00 & 0.054 & 0.053 & 0.058 & 0.053 & 0.053 & 0.053 & 0.057 & 0.053 \\
+ & 1600 & 20 & 1261 & 1.007 & 0.00 & 0.045 & 0.046 & 0.048 & 0.046 & 0.048 & 0.048 & 0.049 & 0.048 \\
+\addlinespace[2pt]
+$p=n/5$ & 25 & 5 & 16 & 1.113 & 0.10 & 0.051 & 0.034 & 0.075 & 0.034 & 0.052 & 0.033 & 0.080 & 0.034 \\
+ & 50 & 10 & 31 & 1.128 & 0.01 & 0.047 & 0.039 & 0.092 & 0.039 & 0.050 & 0.040 & 0.093 & 0.040 \\
+ & 100 & 20 & 61 & 1.138 & 0.00 & 0.050 & 0.047 & 0.101 & 0.047 & 0.050 & 0.046 & 0.103 & 0.045 \\
+ & 200 & 40 & 121 & 1.144 & 0.00 & 0.052 & 0.049 & 0.112 & 0.050 & 0.051 & 0.049 & 0.113 & 0.049 \\
+ & 400 & 80 & 241 & 1.146 & 0.00 & 0.049 & 0.048 & 0.115 & 0.048 & 0.050 & 0.049 & 0.111 & 0.049 \\
+ & 800 & 160 & 481 & 1.147 & 0.00 & 0.044 & 0.044 & 0.107 & 0.043 & 0.046 & 0.045 & 0.108 & 0.045 \\
+\bottomrule
+\end{tabular}
+\end{table}

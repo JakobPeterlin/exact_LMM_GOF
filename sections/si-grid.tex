@@ -1,0 +1,44 @@
+\section{Statistics on the fitted-value grid}
+\label{sec:si-grid}\label{sec:implemented-statistics}
+The implementation evaluates each path only at the fitted ordering
+values. For indicator weights this recovers the whole-line supremum and
+the empirical integral exactly, including when fitted values are tied.
+For smooth weights the grid and whole-line statistics can differ. This
+section gives the exact identities and the condition under which a grid
+maximum approximates a supremum.
+
+Write $u_i=\widehat y_{n,i}^a$,
+$Q_n(t)=n^{-1}\sum_i1\{u_i\le t\}$, and define
+\begin{equation}
+ K_n(w)=\max_{1\le i\le n}|w(u_i)|,\qquad
+ C_n(w)=\frac1n\sum_{i=1}^n w(u_i)^2=\int w^2\,dQ_n.
+ \label{eq:implemented-statistics}
+\end{equation}
+The statistics in \eqref{M-eq:statistics-main} of the paper are $K_n(w)$
+and $C_n(w)^{1/2}$, with the process already normalised by $n^{-1/2}$.
+Taking the square root of $C_n$ preserves single-scale and minimum-$p$
+ranks, including ties. Smoothing changes $w$, not $Q_n$.
+In particular, $Q_n$ is not the smooth cdf $\widehat F_{n,\lambda}^a$.
+
+\begin{lemma}[Exact indicator statistics with ties]
+\label{lem:implemented-indicator}
+Let $n\ge1$, $u_1\le\cdots\le u_n$, $r_i\in\R$, and
+$w(t)=\sum_i r_i1\{u_i\le t\}$. Put
+$e(j)=\max\{i:u_i=u_j\}$ and $g_j=\sum_{i\le e(j)}r_i$.
+Then $g_j=w(u_j)$,
+\[
+ \sup_{t\in\R}|w(t)|=\max_j|g_j|,\qquad
+ \int w^2\,dQ_n=\frac1n\sum_jg_j^2
+ =\frac1n\sum_{v\in\{u_1,\ldots,u_n\}}
+       \#\{j:u_j=v\}\,w(v)^2.
+\]
+The scalar KS and CvM statistics are invariant under a simultaneous
+permutation of orderings and marks; prefix evaluation uses their sorted
+order. For $\delta>0$ and a finite kernel equal to one on $(-\infty,0]$
+and zero on $[\delta,\infty)$, the ordinary prefix at $u_j$ is exact if
+every forward window $\{i\ge j:u_i-u_j<\delta\}$ has cardinality one.
+\end{lemma}
+This is \citet[Supplement, Lemma S22]{asymptoticcalibration}. Its
+Lemma S14 gives the sampled supremum bound under two-sided coverage of
+the target set. A smooth path can attain its maximum between grid points,
+which accounts for condition (P1-G) in the exact-power argument.

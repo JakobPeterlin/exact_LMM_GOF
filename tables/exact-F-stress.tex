@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{The omitted-slope stress designs of Section~\ref{sec:fg-stress} ($n=992$; the omitted slope has standard deviation 3 and multiplies a covariate that varies within the fitted groups, so it lies outside the fitted span): CvM rejection rates at $\alpha=0.05$ with the minimum-$p$ rule under the fixed-mean null (correct fixed mean, omitted slope) and under the mean alternative, of $F$, $F_E$ and $O_\varnothing$ as in Table~\ref{tab:exact-F-main} on the full observed-value grid with $B=999$ (1000 and 500 replicates). Leading zeros are omitted.}
+\label{tab:exact-F-stress}
+\begin{tabular}{@{}l rrr rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{fixed-mean null} & \multicolumn{3}{c}{mean alternative} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+design & $F$ & $F_E$ & $O_\varnothing$ & $F$ & $F_E$ & $O_\varnothing$ \\
+\midrule
+nested, between-group & .545 & .593 & .630 & .780 & .828 & .838 \\
+crossed, between-item & .525 & .588 & .606 & .796 & .850 & .860 \\
+crossed, $t_5$ & .573 & .639 & .677 & .792 & .832 & .860 \\
+crossed, unbalanced & .553 & .641 & .670 & .786 & .848 & .874 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,53 @@
+\begingroup
+\AtBeginEnvironment{longtable}{\scriptsize\renewcommand{\arraystretch}{1}}
+\setlength{\tabcolsep}{1.7pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{@{}llr rrrrrr rrrrrr@{}}
+\caption{The exact test of the projected processes with the marks $\bm P\bm y$ of the one-level construction (P: $\bm P=\bm I-\bm Z\bm Z^+$, the offset $\bm c_O=\widehat\sigma^{-1}\bm P\bm M\bm\Pi\bm y$ of Theorem~\ref{M-thm:exact-main} added to the observed and to every secondary mark vector) and with the marks $\bm R\bm y$ of the paper (R): CvM rejection rates at $\alpha=0.05$ and $n=4000$ on the first 1000 replicates and draws of the main study of the companion paper (ML fits, $B=999$), with indicator weights and the minimum-$p$ rule. The two coincide, $\bm R\bm y=\bm P\bm y$, in the nested, crossed and three-level designs under $H_0$ and under the omitted $x_1^2$, where both random slopes are fitted, and differ otherwise. Hypotheses and processes as in the main study of the companion paper; Monte Carlo standard error at most 0.016; leading zeros are omitted in the cells.}
+\label{tab:projection-compare}\\
+\toprule
+ & & & \multicolumn{6}{c}{indicator weights} & \multicolumn{6}{c}{minimum-$p$ rule} \\
+\cmidrule(lr){4-9}\cmidrule(lr){10-15}
+ & & & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}
+design & hypothesis & $n$ & P & R & P & R & P & R & P & R & P & R & P & R \\
+\midrule
+\endfirsthead
+\caption[]{Continued.}\\
+\toprule
+ & & & \multicolumn{6}{c}{indicator weights} & \multicolumn{6}{c}{minimum-$p$ rule} \\
+\cmidrule(lr){4-9}\cmidrule(lr){10-15}
+ & & & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}
+design & hypothesis & $n$ & P & R & P & R & P & R & P & R & P & R & P & R \\
+\midrule
+\endhead
+\midrule
+\multicolumn{15}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+single-level & $H_0$ & 4000 & .040 & .040 & .040 & .040 & -- & -- & .046 & .042 & .046 & .042 & -- & -- \\* \\
+ & $x_1^2$ & 4000 & .104 & .106 & .104 & .106 & -- & -- & .206 & .208 & .206 & .208 & -- & -- \\* \\
+ & slope 1 & 4000 & .326 & .322 & .326 & .322 & -- & -- & .602 & .610 & .602 & .610 & -- & -- \\
+\midrule
+nested & $H_0$ & 4000 & .050 & .050 & .064 & .064 & .052 & .052 & .050 & .050 & .056 & .056 & .042 & .042 \\* \\
+ & $x_1^2$ & 4000 & .050 & .050 & .096 & .096 & .094 & .094 & .100 & .100 & .152 & .152 & .208 & .208 \\* \\
+ & slope 1 & 4000 & .142 & .150 & .250 & .242 & .060 & .062 & .284 & .290 & .470 & .478 & .074 & .076 \\* \\
+ & slope 2 & 4000 & .206 & .212 & .080 & .076 & .476 & .486 & .454 & .516 & .076 & .074 & .660 & .706 \\
+\midrule
+crossed & $H_0$ & 4000 & .054 & .054 & .042 & .042 & .056 & .056 & .046 & .046 & .050 & .050 & .054 & .054 \\* \\
+ & $x_1^2$ & 4000 & .060 & .060 & .152 & .152 & .088 & .088 & .072 & .072 & .316 & .316 & .126 & .126 \\* \\
+ & slope 1 & 4000 & .134 & .134 & .508 & .508 & .054 & .056 & .180 & .180 & .680 & .680 & .054 & .054 \\* \\
+ & slope 2 & 4000 & .120 & .120 & .052 & .052 & .560 & .560 & .172 & .170 & .050 & .052 & .718 & .714 \\
+\midrule
+five-centre & $H_0$ & 4000 & .046 & .050 & .040 & .046 & .058 & .054 & .046 & .036 & .036 & .036 & .058 & .042 \\* \\
+ & $x_1^2$ & 4000 & .094 & .096 & .100 & .096 & .236 & .226 & .168 & .168 & .208 & .190 & .360 & .366 \\* \\
+ & slope 1 & 4000 & .216 & .220 & .346 & .350 & .078 & .082 & .462 & .464 & .622 & .622 & .088 & .082 \\
+\midrule
+three-level & $H_0$ & 4000 & .046 & .046 & .058 & .058 & .032 & .032 & .038 & .038 & .054 & .054 & .040 & .040 \\* \\
+ & $x_1^2$ & 4000 & .048 & .048 & .110 & .110 & .098 & .098 & .058 & .058 & .280 & .280 & .262 & .262 \\* \\
+ & slope 1 & 4000 & .068 & .070 & .302 & .304 & .090 & .088 & .124 & .122 & .542 & .544 & .114 & .118 \\* \\
+ & slope 2 & 4000 & .100 & .098 & .080 & .082 & .466 & .480 & .128 & .126 & .096 & .096 & .746 & .752 \\* \\
+\end{longtable}
+\endgroup

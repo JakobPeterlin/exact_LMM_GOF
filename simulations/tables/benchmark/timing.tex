@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Wall-clock times in seconds of one complete test on a single thread (Apple M2 Ultra; Julia 1.12, Accelerate BLAS): the four processes, both statistics, indicator weights, the five relative scales and the minimum-$p$ rule, $B=999$ Gaussian secondary processes; ML fits, one replicate each, after a warm-up run. $q$ is the number of random-effect columns. ``fit'' is the ML fit (MixedModels.jl); ``struct.'' the package's model structures (the blocked Cholesky factorizations and $\bm X^{\mathsf T}\widehat{\bm V}^{-1}\bm X$), of which ``Chol.\,$S$'' is the structured factorization $\bm S=\bm I+\bm Z_\lambda^{\mathsf T}\bm Z_\lambda$ behind the $F$ whitening; ``whiten'' the whitening of the $B+1$ pseudo-residuals in the random-effect space; ``test'' the remainder of the test (draws, projections, marks, all scales, statistics, $p$-values); ``excl.'' = struct.\ + test is the test without the fit and ``incl.'' includes the fit.}
+\label{tab:timing}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Case & $n$ & $q$ & fit & struct. & Chol.\,$S$ & whiten & test & excl. & incl. \\
+\midrule
+kb07, intercepts & 1789 & 88 & 0.003 & 0.001 & 0.000 & 0.000 & 0.099 & 0.100 & 0.102 \\
+nested, H0 & 4000 & 1760 & 0.029 & 0.005 & 0.001 & 0.004 & 0.252 & 0.257 & 0.286 \\
+nested, H0 & 32000 & 14080 & 0.237 & 0.036 & 0.010 & 0.033 & 2.157 & 2.193 & 2.430 \\
+crossed, H0 & 4000 & 252 & 0.014 & 0.002 & 0.000 & 0.001 & 0.237 & 0.239 & 0.254 \\
+crossed, H0 & 32000 & 716 & 0.096 & 0.012 & 0.003 & 0.005 & 2.052 & 2.064 & 2.160 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,241 @@
+\section{Setting and conditions for the power results}
+\label{sec:setting}\label{sec:si-conditions}
+
+The power argument compares a growing primary statistic with secondary
+statistics that remain bounded in probability. This section supplies the
+notation and conditions for that comparison. Unless explicitly stated
+otherwise, secondary processes in Sections~\ref{sec:setting}--\ref{sec:si-detection}
+use the Gaussian draws of Section~\ref{M-sec:gaussian-approx}
+of the paper. The exact tests are treated in
+Sections~\ref{sec:exact-power} and~\ref{sec:exact-power-extension},
+where the secondary statistics are bounded for every data set.
+
+The assumptions have distinct roles. Conditions (M1)--(M2) describe the
+Gaussian model and its oracle processes. Conditions (S0), (S1) and (P0)
+control the secondary processes from Gaussian draws even under alternatives;
+the exact tests do not need them. Conditions
+(P1)--(P3) ensure that a nonzero mean signal survives random fluctuations
+and parameter estimation; (P1-G) ensures that the fitted-value grid sees
+that signal. None of these asymptotic conditions is needed for the
+finite-sample results of Sections~\ref{sec:si-exact}
+and~\ref{sec:exact-power}.
+
+\paragraph{Notation.}
+We retain the notation of the paper and add the sample-size index where
+needed, as in $\bm X_n$, $\bm Z_n$, $\bm R_n$ and $W_n^a$.
+The labels $a\in\lab=\{F,O,O_1,\ldots,O_L,O_\varnothing\}$ identify processes;
+the superscript $\#$ denotes a secondary draw. The ideal $p$-value
+$p_n^a$ uses the full secondary law, whereas
+$\widehat p_n^a$ in \eqref{M-eq:mc-main} uses $B$ Monte Carlo draws.
+The root Cram\'er--von Mises statistic on the fitted grid is
+$C_n(w)^{1/2}$, as in the paper.
+
+\subsection{Model, orderings and Gaussian draws}
+\label{sec:model}\label{sec:processes}\label{sec:tests}
+Use the design and the Gaussian working model of Section~\ref{M-sec:model},
+with fixed dimensions, full column rank for $X_n$, and nested or crossed
+random effects (M1)--(M2) as in \citet[Supplement, Sections S1 and S4]{asymptoticcalibration}.
+All probabilities condition on a fixed design or integrate over the given
+design distribution. For indicator paths use outer probability in the
+supremum norm. The fixed-part marks use $B^F=V^{-1/2}$ and projected
+marks use $B^{O_S}=R$. In particular,
+\begin{equation}
+ R_nX_n=0,\quad R_nZ_n=0,\quad R_nH_{n,S}=0.
+ \label{eq:P-annihilates}
+\end{equation}
+For weights $w(t)=\Sigf{\widehat{\bm y}_n^a}{t}$ and a fresh Gaussian
+vector $\xi$, put $e^\#=\widehat\sigma\widehat V_n^{1/2}\xi$. Gaussian draws
+re-estimate the fixed effects at the fitted working covariance:
+\begin{equation}
+ \widehat W_n^{a\#}=\frac{w(t)^\mathsf T\widehat B^a
+ [e^\#-X_n(\widehat\beta^\#-\widehat\beta)]}{\sqrt n\,\widehat\sigma}.
+ \label{eq:secondary-process}
+\end{equation}
+Its leading term is $W_n^{a\#}=w(t)^\mathsf T\widehat B^a\widehat V_n^{1/2}\xi/\sqrt n$.
+Write $T_{\rm KS}(W)=\sup_t|W(t)|$ and
+\begin{equation}
+ T_{\rm CvM}(W)=\{\int W^2\,d\widehat F_n^a\}^{1/2}.
+ \label{eq:test-statistics}
+\end{equation}
+The implemented statistics instead use the fitted grid.
+Here $p_n^a$ is the conditional upper tail of the secondary statistic at the observed
+statistic; its Monte Carlo version is \eqref{M-eq:mc-main}.
+Under Gaussian sampling the oracle projected marks are independent of
+the oracle ordering; their covariance is $R$, while the whitened marks
+have identity covariance. The projection contraction gives the increment
+bound below. These identities are proved in
+\citet[Supplement, Lemmas S2 and S3 and Section S4]{asymptoticcalibration}.
+
+\subsection{Conditions on the secondary processes from Gaussian draws}
+\label{sec:secondary}
+
+Write $\Es$ and $\Prs$ for expectation and probability over $\bm\xi_n$ in
+\eqref{eq:secondary-process} only, with all other randomness held fixed; any
+quantity that is not a function of $\bm\xi_n$, in particular the observed
+data, is a constant under $\Es$.  Write $o_{p,\#}(1)$ for convergence to zero in outer probability
+under this conditional law.  Define the fitted analogues of the ordering
+distribution, kernel, semimetric and coefficient function,
+\begin{equation}
+\begin{aligned}
+ \widehat F_n^a(t)
+ &=\frac1n\bm1^{\mathsf T}\Sigf{\widehat{\bm y}_n^a}{t},&
+ \widehat K_n^a(s,t)
+ &=\frac1n\Sigf{\widehat{\bm y}_n^a}{s}^{\mathsf T}
+   \widehat{\bm B}_n^a\widehat{\bm V}_n(\widehat{\bm B}_n^a)^{\mathsf T}
+   \Sigf{\widehat{\bm y}_n^a}{t},\\
+ \widehat\rho_{n,a}^2(s,t)
+ &=\widehat K_n^a(s,s)+\widehat K_n^a(t,t)-2\widehat K_n^a(s,t),&
+ \widehat{\bm A}_n^a(t)
+ &=\frac1{\widehat\sigma n}\bm X_n^{\mathsf T}
+   (\widehat{\bm B}_n^a)^{\mathsf T}\Sigf{\widehat{\bm y}_n^a}{t}.
+\end{aligned}
+\label{eq:fitted-quantities}
+\end{equation}
+The coefficient function $\widehat{\bm A}_n^a$ measures the effect of
+re-estimating the fixed effects. With
+$\bm S_n^\#=\sqrt n(\widehat{\bm\beta}^{\#}-\widehat{\bm\beta})$,
+the secondary path has the exact decomposition
+\begin{equation}
+ \widehat W_n^{a\#}(t)=W_n^{a\#}(t)
+ -\widehat{\bm A}_n^a(t)^{\mathsf T}\bm S_n^\#.
+ \label{eq:secondary-identity}
+\end{equation}
+For projected processes the correction is zero because $\bm R_n\bm X_n=\bm0$.
+Conditional on the data, $W_n^{a\#}$ is
+centered Gaussian with covariance $\widehat K_n^a$, and
+$\widehat\rho_{n,a}$ is its increment semimetric.  The universal modulus
+bound persists: for $F$,
+$\widehat{\bm B}_n^F\widehat{\bm V}_n(\widehat{\bm B}_n^F)^{\mathsf T}=\bm I_n$,
+and for $O_S$, $\bm R_n\widehat{\bm V}_n\bm R_n=\bm R_n$, so
+\begin{equation}
+ \widehat\rho_{n,a}^2(s,t)\le\widehat F_n^a(t)-\widehat F_n^a(s)
+ \qquad(s\le t).
+ \label{eq:universal-modulus-secondary}
+\end{equation}
+
+The next two conditions make the Gaussian draw well defined and control
+the size of its fixed-effect correction. Together with the coefficient
+bound (P0), they keep secondary statistics bounded in probability.
+
+\assumptionheading{(S0) Feasible fitted covariance.}
+$\Pr\{\widehat\sigma>0\text{ and every }\widehat{\bm D}_l\text{ is
+nonnegative definite}\}\to1$.
+
+\assumptionheading{(S1) Re-estimated fixed effects.}
+There is a conditionally tight $\bm T_n^\#$ such that
+\begin{equation}
+ \sqrt n(\widehat{\bm\beta}^{\#}-\widehat{\bm\beta})
+ =\bm T_n^\#+o_{p,\#}(1),
+ \label{eq:secondary-linearity}
+\end{equation}
+where conditional tightness means that for every $\varepsilon>0$ there is
+$R<\infty$ with $\Pro\{\Prs(\norm{\bm T_n^\#}>R)>\varepsilon\}\to0$.
+
+Condition (S0) holds for constrained ML and REML, whose estimates lie in
+the parameter space.  For the GLS re-estimate the expansion in (S1) is
+exact, and its conditional covariance is
+$n\widehat\sigma^2(\bm X_n^{\mathsf T}\widehat{\bm V}_n^{-1}\bm X_n)^{-1}$,
+so a bound on the operator norm of this matrix holding with probability
+tending to one gives the conditional tightness. These are sufficient
+conditions for controlling the secondary draws in the power proof; they
+do not by themselves establish asymptotic null calibration. That separate
+comparison of primary and secondary laws is developed in \citet[Supplement, Sections S4--S5]{asymptoticcalibration}.
+
+\subsection{Conditions under alternatives}
+\label{sec:alternative-conditions}
+
+Suppose the fitted model is the one of Section~\ref{sec:model} but the data
+are generated by
+\begin{equation}
+ \bm y_n=\bm\mu_n+\bm\eta_n,\qquad
+ \E{\bm\eta_n\mid\Dn}=\bm0,\qquad
+ \Cov{\bm\eta_n\mid\Dn}=\bm\Omega_n,
+ \label{eq:alternative-model}
+\end{equation}
+where $\Dn$ may now contain additional covariates and $\bm\Omega_n$ is
+positive definite. Under (M2),
+$\bm\mu_n=\bm X_n\bm\beta$ and $\bm\Omega_n=\sigma^2\bm V_n$;
+the alternative model need not have either this mean or this covariance.
+Let
+$\bm\theta_n^*=(\bm\beta_n^*,\sigma_n^*,\bm D_{1,n}^*,\ldots,\bm D_{L,n}^*)$
+be design-measurable pseudo-true parameters, with $\sigma_n^*>0$ and
+nonnegative-definite $\bm D_{l,n}^*$, and denote by $\bm V_n^*$,
+$\bm H_{n,S}^*$, $\bm B_n^{a*}$, $\bm y_n^{a*}$ and $\bm e_n^{a*}$ the
+quantities of Section~\ref{sec:processes} evaluated at $\bm\theta_n^*$,
+with $\bm e_n^*=\bm y_n-\bm X_n\bm\beta_n^*$ in place of $\bm e_n$.  Their
+process
+\[
+ W_n^{a*}(t)=\frac1{\sqrt n}\Sigf{\bm y_n^{a*}}{t}^{\mathsf T}\bm e_n^{a*}
+\]
+is the oracle process at the pseudo-true parameters and its mean function
+is
+\begin{equation}
+ m_n^a(t)=\frac1n\E{\Sigf{\bm y_n^{a*}}{t}^{\mathsf T}\bm e_n^{a*}
+   \Bigm|\Dn}.
+ \label{eq:mean-function}
+\end{equation}
+
+The mean function describes the signal after division of the process by
+$\sqrt n$. Condition (P1) requires a signal that stays away from zero at
+some threshold, (P2) makes random fluctuations negligible there, and
+(P3) ensures that fitting does not erase it. Condition (P0) controls the
+secondary fixed-effect correction. The additional condition (P1-G) is
+needed when a smooth path is evaluated only at fitted values.
+
+\assumptionheading{(P0) Normalized design.}
+$\widehat\sigma^{-1}n^{-1/2}\norm{\widehat{\bm B}_n^a\bm X_n}_{\mathrm{op}}
+=O_p(1)$.
+
+\assumptionheading{(P1) Nonvanishing mean function.}
+There are $c_m>0$ and design-measurable thresholds $t_n$ such that
+$\Pr\{|m_n^a(t_n)|\ge c_m\}\to1$.
+
+\assumptionheading{(P2) Concentration.}
+$n^{-1}\Sigf{\bm y_n^{a*}}{t_n}^{\mathsf T}\bm e_n^{a*}-m_n^a(t_n)\convP0$.
+
+\assumptionheading{(P3) Plug-in.}
+$n^{-1/2}\sup_t|\widehat W_n^a(t)-W_n^{a*}(t)|\convP0$.
+
+\assumptionheading{(P1-G) Visibility on the fitted grid.}
+There are data-measurable grid points
+$g_n\in\{\widehat y_{n,i}^a:i\le n\}$ such that
+$n^{-1/2}|\widehat W_n^a(g_n)-\widehat W_n^a(t_n)|\convP0$.
+
+For $a=F$ the fitted values $\bm y_n^{F*}=\bm X_n\bm\beta_n^*$ are
+design-measurable.  Put
+\[
+ C_n=(\sigma_n^*)^{-2}
+ \norm{(\bm V_n^*)^{-1/2}\bm\Omega_n(\bm V_n^*)^{-1/2}}_{\mathrm{op}}.
+\]
+Since every weight lies in $[0,1]$, the conditional variance of the
+centered quantity in (P2) is at most $C_n/n$.  Thus $C_n=O_p(1)$ is a
+sufficient condition for (P2); more generally, $C_n/n\convP0$ suffices.
+To see this without any moment assumption on $C_n$, condition on the
+design and bound the conditional tail at $\varepsilon>0$ by
+$\min\{1,C_n/(n\varepsilon^2)\}$, whose expectation tends to zero.
+The factor $(\sigma_n^*)^{-2}$ is essential because the pseudo-true scale
+may vary with $n$. Condition (P3) requires the difference between fitted
+and pseudo-true processes to be $o_p(\sqrt n)$, which is negligible relative
+to the signal. It does not require that difference to be $o_p(1)$, as a
+direct replacement of processes in a null limit theorem would.
+
+Condition (P1-G) concerns the implemented statistic $K_n$ of
+\eqref{eq:implemented-statistics} in Section~\ref{sec:implemented-statistics},
+which evaluates a path at the fitted values only.  For $\lambda=\infty$ it is not needed, because
+$K_n(w)=\Tks(w)$ for every indicator path with ordering
+$\widehat{\bm y}_n^a$ (Lemma~\ref{lem:implemented-indicator}).  For a finite
+scale the grid maximum can be smaller than the supremum, and a drift at a
+threshold between fitted values need not be visible on the grid.  The
+condition holds when $t_n$ is itself a fitted value.  More generally,
+$\sigma_\lambda$ is Lipschitz with constant $15\lambda/8$, its derivative
+being $-30\lambda(\lambda x)^2(1-\lambda x)^2$ on $(0,1/\lambda)$, so that
+\[
+ n^{-1/2}|\widehat W_n^a(g)-\widehat W_n^a(t)|
+ \le\tfrac{15}{8}\lambda|g-t|\,\frac1n\sum_{i=1}^n|\widehat e_{n,i}^a|
+ \qquad\text{for all }g,t\in\R,
+\]
+and (P1-G) holds if some fitted values $g_n$ satisfy
+$\lambda|g_n-t_n|\convP0$ and the fitted marks satisfy
+$n^{-1}\sum_i|\widehat e_{n,i}^a|=O_p(1)$; here $\lambda$ may be a fitted
+relative scale.  Given (P3), (P1-G) is equivalent to the same condition for
+$W_n^{a*}$.

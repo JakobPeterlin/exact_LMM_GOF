@@ -1,0 +1,59 @@
+\begin{table}[htbp]\centering\scriptsize\setlength{\tabcolsep}{1.6pt}
+\caption{Localisation in the nested and crossed designs with the exact tests (CvM, $\alpha=0.05$, 1000 replicates per cell, ML fits, $B=999$), with indicator weights (I) and the minimum-$p$ rule (D); the hypotheses are $H_0$, the omitted fixed term $x_1^2$, the omitted random slopes of factor 1, of factor 2 and of both factors, and the omitted factor 2. Joint decisions of the factor-specific tests: ``any'' is the share of replicates in which at least one $O_l$ rejects; ``corr.'' the share in which a correct factor rejects and no wrong factor does; ``wrong'' the share in which a wrong factor rejects and no correct factor does; ``both'' the share in which both factors reject. The correct factor is the one whose random slope is omitted from the fit: factor 1 (subjects) under ``slope 1'', factor 2 (centres or items) under ``slope 2'', both under ``slopes 1, 2'' (where every factor is correct, so ``wrong'' is 0); under $H_0$, under the omitted $x_1^2$ and under the omitted factor 2 (where only $O_1$ exists) no factor is correct and every factor-specific rejection counts as wrong. Sequential reading: $F_E$ rejects (whatever the $O$ tests do); otherwise $O$ rejects and a correct $O_l$ rejects (``$O$,c''); otherwise $O$ rejects and a wrong $O_l$ rejects (``$O$,w''); neither $F_E$ nor $O$ rejects (``none''); the remainder, $O$ rejecting without any $O_l$, is omitted. Leading zeros are omitted.}
+\label{tab:localisation}
+\begin{tabular}{@{}lr rrrr rrrr rrrr rrrr@{}}\toprule
+ & & \multicolumn{8}{c}{factor-specific rejections} & \multicolumn{8}{c}{sequential reading} \\
+\cmidrule(lr){3-10}\cmidrule(lr){11-18}
+ & & \multicolumn{4}{c}{I} & \multicolumn{4}{c}{D} & \multicolumn{4}{c}{I} & \multicolumn{4}{c}{D} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-14}\cmidrule(lr){15-18}
+hypothesis & $n$ & any & corr. & wrong & both & any & corr. & wrong & both & $F_E$ & $O$,c & $O$,w & none & $F_E$ & $O$,c & $O$,w & none \\\midrule
+\multicolumn{18}{@{}l}{\textit{nested design}} \\[1pt]
+\multirow{3}{*}{$H_0$} & 250 & .079 & .000 & .079 & .003 & .070 & .000 & .070 & .002 & .042 & .000 & .007 & .916 & .048 & .000 & .010 & .903 \\
+ & 1000 & .093 & .000 & .093 & .000 & .091 & .000 & .091 & .001 & .041 & .000 & .006 & .919 & .035 & .000 & .008 & .919 \\
+ & 4000 & .097 & .000 & .097 & .005 & .083 & .000 & .083 & .002 & .061 & .000 & .011 & .889 & .056 & .000 & .011 & .899 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{$x_1^2$} & 250 & .091 & .000 & .091 & .003 & .096 & .000 & .096 & .007 & .077 & .000 & .009 & .881 & .075 & .000 & .014 & .877 \\
+ & 1000 & .115 & .000 & .115 & .007 & .126 & .000 & .126 & .009 & .176 & .000 & .009 & .786 & .191 & .000 & .014 & .763 \\
+ & 4000 & .170 & .000 & .170 & .004 & .274 & .000 & .274 & .047 & .565 & .000 & .004 & .414 & .606 & .000 & .003 & .377 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{slope 1} & 250 & .117 & .061 & .054 & .002 & .130 & .076 & .050 & .004 & .040 & .011 & .005 & .898 & .043 & .025 & .007 & .887 \\
+ & 1000 & .187 & .117 & .060 & .010 & .253 & .180 & .058 & .015 & .052 & .017 & .006 & .875 & .052 & .061 & .006 & .845 \\
+ & 4000 & .291 & .228 & .045 & .018 & .516 & .439 & .036 & .041 & .049 & .057 & .005 & .817 & .051 & .202 & .012 & .679 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{slope 2} & 250 & .194 & .145 & .036 & .013 & .233 & .184 & .034 & .015 & .041 & .040 & .007 & .874 & .051 & .066 & .007 & .838 \\
+ & 1000 & .311 & .246 & .051 & .014 & .424 & .364 & .034 & .026 & .049 & .060 & .008 & .842 & .038 & .163 & .009 & .754 \\
+ & 4000 & .504 & .437 & .034 & .033 & .735 & .670 & .022 & .043 & .058 & .139 & .007 & .736 & .056 & .444 & .006 & .467 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{slopes 1, 2} & 250 & .215 & .215 & .000 & .013 & .241 & .241 & .000 & .016 & .041 & .066 & .000 & .852 & .046 & .100 & .000 & .811 \\
+ & 1000 & .373 & .373 & .000 & .034 & .468 & .468 & .000 & .072 & .053 & .105 & .000 & .766 & .049 & .274 & .000 & .616 \\
+ & 4000 & .626 & .626 & .000 & .158 & .842 & .842 & .000 & .405 & .054 & .379 & .000 & .468 & .063 & .733 & .000 & .146 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{level 2} & 250 & .083 & .000 & .083 & .000 & .105 & .000 & .105 & .000 & .046 & .000 & .077 & .877 & .053 & .000 & .097 & .850 \\
+ & 1000 & .114 & .000 & .114 & .000 & .195 & .000 & .195 & .000 & .051 & .000 & .105 & .844 & .044 & .000 & .187 & .769 \\
+ & 4000 & .188 & .000 & .188 & .000 & .440 & .000 & .440 & .000 & .054 & .000 & .178 & .768 & .061 & .000 & .412 & .527 \\
+\midrule
+\multicolumn{18}{@{}l}{\textit{crossed design}} \\[1pt]
+\multirow{3}{*}{$H_0$} & 250 & .095 & .000 & .095 & .000 & .084 & .000 & .084 & .001 & .046 & .000 & .007 & .903 & .046 & .000 & .004 & .913 \\
+ & 1000 & .115 & .000 & .115 & .007 & .117 & .000 & .117 & .002 & .047 & .000 & .004 & .905 & .043 & .000 & .006 & .915 \\
+ & 4000 & .100 & .000 & .100 & .002 & .112 & .000 & .112 & .001 & .053 & .000 & .008 & .905 & .051 & .000 & .007 & .899 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{$x_1^2$} & 250 & .100 & .000 & .100 & .002 & .105 & .000 & .105 & .002 & .101 & .000 & .010 & .854 & .102 & .000 & .005 & .857 \\
+ & 1000 & .136 & .000 & .136 & .006 & .156 & .000 & .156 & .011 & .284 & .000 & .009 & .683 & .298 & .000 & .010 & .662 \\
+ & 4000 & .225 & .000 & .225 & .008 & .391 & .000 & .391 & .044 & .797 & .000 & .003 & .192 & .815 & .000 & .002 & .171 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{slope 1} & 250 & .132 & .083 & .044 & .005 & .153 & .108 & .039 & .006 & .055 & .005 & .002 & .895 & .051 & .005 & .002 & .893 \\
+ & 1000 & .275 & .212 & .053 & .010 & .335 & .272 & .043 & .020 & .046 & .021 & .001 & .896 & .045 & .041 & .002 & .889 \\
+ & 4000 & .521 & .468 & .028 & .025 & .706 & .650 & .015 & .041 & .053 & .072 & .003 & .837 & .059 & .134 & .001 & .787 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{slope 2} & 250 & .142 & .106 & .032 & .004 & .171 & .129 & .038 & .004 & .043 & .010 & .001 & .902 & .044 & .010 & .002 & .906 \\
+ & 1000 & .262 & .216 & .040 & .006 & .313 & .269 & .034 & .010 & .046 & .021 & .002 & .897 & .051 & .041 & .003 & .874 \\
+ & 4000 & .552 & .503 & .023 & .026 & .716 & .663 & .021 & .032 & .050 & .074 & .001 & .841 & .056 & .130 & .003 & .790 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{slopes 1, 2} & 250 & .174 & .174 & .000 & .009 & .218 & .218 & .000 & .012 & .050 & .018 & .000 & .888 & .048 & .022 & .000 & .884 \\
+ & 1000 & .377 & .377 & .000 & .044 & .496 & .496 & .000 & .083 & .043 & .048 & .000 & .868 & .051 & .095 & .000 & .829 \\
+ & 4000 & .735 & .735 & .000 & .250 & .895 & .895 & .000 & .480 & .051 & .218 & .000 & .694 & .059 & .375 & .000 & .554 \\
+\addlinespace[1.5pt]
+\multirow{3}{*}{level 2} & 250 & .042 & .000 & .042 & .000 & .040 & .000 & .040 & .000 & .041 & .000 & .038 & .921 & .043 & .000 & .035 & .922 \\
+ & 1000 & .055 & .000 & .055 & .000 & .058 & .000 & .058 & .000 & .060 & .000 & .053 & .887 & .061 & .000 & .055 & .884 \\
+ & 4000 & .041 & .000 & .041 & .000 & .044 & .000 & .044 & .000 & .065 & .000 & .036 & .899 & .052 & .000 & .040 & .908 \\
+\bottomrule\end{tabular}\end{table}

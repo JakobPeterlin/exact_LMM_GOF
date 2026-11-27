@@ -1,0 +1,30 @@
+\begin{table}[tb]
+\centering
+\caption{Goodness-of-fit $p$-values for \texttt{kb07} (Kolmogorov--Smirnov/Cram\'er--von Mises, $B=999$, ML fits): Gaussian draws for $F$ and the exact test of Theorem~\ref{thm:exact-main} for the projected processes, computed from the same draws. I denotes indicator weights and D the minimum-$p$ rule; par.\ is the number of fitted parameters; the Monte Carlo standard error of a $p$-value is at most 0.016. The primary $p$-value of a model is the CvM entry of its D row (Section~\ref{sec:procedure}).}
+\label{tab:kb07-main}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrcccc@{}}
+\toprule
+Model & Weights & par. & $F^{\dagger}$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ \\
+\midrule
+Intercepts & I & 11 & \textcolor{gray}{0.852/0.838} & 0.001/0.001 & 0.898/0.960 & 0.001/0.001 \\
+ & D &  & \textcolor{gray}{0.837/0.852} & 0.001/0.002 & 0.870/0.826 & 0.001/0.001 \\
+\addlinespace[2pt]
+Item slope (precedent) & I & 13 & \textcolor{gray}{0.261/0.308} & 0.526/0.599 & 0.883/0.959 & 0.865/0.830 \\
+ & D &  & \textcolor{gray}{0.301/0.345} & 0.334/0.222 & 0.925/0.901 & 0.968/0.955 \\
+\addlinespace[2pt]
+Subject and item slopes (precedent) & I & 15 & \textcolor{gray}{0.287/0.332} & 0.253/0.388 & 0.823/0.628 & 0.742/0.855 \\
+ & D &  & \textcolor{gray}{0.319/0.359} & 0.145/0.084 & 0.909/0.746 & 0.953/0.931 \\
+\addlinespace[2pt]
+Item slopes (three main effects) & I & 20 & \textcolor{gray}{0.218/0.244} & 0.695/0.578 & 0.841/0.916 & 0.563/0.679 \\
+ & D &  & \textcolor{gray}{0.247/0.272} & 0.236/0.147 & 0.801/0.736 & 0.759/0.905 \\
+\addlinespace[2pt]
+Maximal, zero correlations & I & 25 & \textcolor{gray}{0.422/0.490} & 0.092/0.098 & \textemdash & \textemdash \\
+ & D &  & \textcolor{gray}{0.461/0.535} & 0.061/0.057 & \textemdash & \textemdash \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+$^{\dagger}$With the saturated fixed part there is no fixed-part departure for $F$ to detect: its weight vectors lie in $\operatorname{col}(\bm X)$, so that given the fitted information the $F$ path is a deterministic offset and these $p$-values, printed in grey, carry no information. Dashes denote identically zero factor-specific processes: the maximal random factorial spans all grouping-level by factor-cell indicators.
+\end{minipage}
+\end{table}

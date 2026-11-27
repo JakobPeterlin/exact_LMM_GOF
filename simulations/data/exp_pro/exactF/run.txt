@@ -1,0 +1,12 @@
+Aggregated 2026-10-21 11:14; alpha = 0.05.
+Main-study cells: the first replicates of the paper's study (seed 20260925; 1000 at n <= 1000, 500 at n = 4000),
+ML, P1 projection, symmetric root, B = 999, full observed-value grid, the six scale columns and the minimum-p rule.
+Methods: F_gaussian = the package's working-Gaussian F test; F_exact = Theorem 4 with c_a = c_F (offset plus the
+package's draws projected by R and rescaled to the observed length); O_F = the same draws without the offset
+(projected marks, fixed-part ordering). Stress cells: the data streams of f_g/stress.jl (base seed 2026102017),
+1000 fixed-mean null and 500 mean-alternative replicates; F_study and F_G_study are the stored rates of that
+study (41 quantile positions, B = 399, 500/300 replicates). Per-replicate p-values are not stored.
+SHA256 56217c1dc3b3be5f218715bca377f7b663c28a0eb0c001630eea773d8da11e5f scripts/exact_F_power.jl
+SHA256 91a9b614b03fb1244349d2aba98e4f7e9978e5cc08eaecd0297ffd9fdc0136d7 scripts/exact_F_stress.jl
+SHA256 026c0a1d27df131893f2616c8969b6732f3d7eb2d6155ce28f398be6f6cc2526 scripts/exact_F_aggregate.py
+SHA256 f2cba85047cf26719bbb2c0b64d050dd74c2fdebe30d4cc54cf6181bc84b85c8 scripts/exact_lib.jl

@@ -1,0 +1,11 @@
+model,fit,n,r,d,rank_XZ,singular,dof
+intercepts,REML,1789,1695,1.0000002340161043,94,false,11
+item slope,ML,1789,1665,1.001828418119878,124,false,13
+intercepts,ML,1789,1695,1.0020517741658037,94,false,11
+item slope,REML,1789,1665,1.0000385939337544,124,false,13
+subject and item slopes,REML,1789,1611,1.0000509566533213,178,false,15
+"item slopes, all factors",REML,1789,1603,1.0008629175447412,186,false,20
+"maximal, zero correlations",ML,1789,1149,1.0049139665778213,640,true,25
+"maximal, zero correlations",REML,1789,1149,1.0051809320346765,640,true,25
+subject and item slopes,ML,1789,1611,1.0018605657140875,178,false,15
+"item slopes, all factors",ML,1789,1603,1.0023463003951938,186,false,20

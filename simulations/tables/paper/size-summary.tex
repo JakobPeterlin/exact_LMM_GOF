@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\caption{Null rejection rates across both statistics. Gaussian secondary processes: all processes and all sample sizes, 5000 replicates per cell. Exact test of Theorem~\ref{thm:exact-main}: the $O$-type processes at $n=250$, $1000$ and $4000$, computed from the same draws by rescaling on the first 1000 replicates (Supplementary Information, Tables~\ref{S-tab:exact-simulation} and~\ref{S-tab:exact-ks}; each Gaussian entry summarises 48--80 cells and each exact entry 12--24); over the same cells the Gaussian rates range from 0.031 to 0.067 and the exact ones from 0.030 to 0.069, with Monte Carlo standard error 0.007 against 0.003 for the Gaussian columns of the full study, which is why the exact ranges are wider. Each entry is minimum / median / maximum over cells.}
+\label{tab:size-summary}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}\toprule
+ & \multicolumn{2}{c}{Gaussian secondary processes} & \multicolumn{2}{c}{Exact test}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Design & Indicator & Minimum-$p$ & Indicator & Minimum-$p$ \\\midrule
+single-level & 0.046 / 0.049 / 0.057 & 0.043 / 0.050 / 0.058 & 0.046 / 0.055 / 0.062 & 0.043 / 0.051 / 0.055 \\
+nested & 0.042 / 0.049 / 0.056 & 0.042 / 0.049 / 0.054 & 0.039 / 0.047 / 0.062 & 0.030 / 0.048 / 0.057 \\
+crossed & 0.044 / 0.050 / 0.056 & 0.042 / 0.049 / 0.055 & 0.040 / 0.051 / 0.063 & 0.040 / 0.050 / 0.069 \\
+five-centre & 0.042 / 0.049 / 0.057 & 0.043 / 0.048 / 0.056 & 0.038 / 0.050 / 0.057 & 0.042 / 0.050 / 0.055 \\
+three-level & 0.044 / 0.049 / 0.055 & 0.042 / 0.048 / 0.057 & 0.039 / 0.050 / 0.062 & 0.031 / 0.052 / 0.060 \\
+\bottomrule\end{tabular}
+\end{table}

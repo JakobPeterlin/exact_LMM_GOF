@@ -1,0 +1,50 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{CvM rejection rates at $\alpha=0.05$ of the $F$, $O$, $O_1$ and $O_2$ tests with indicator weights ($\lambda=\infty$) and with the data-driven scale (minimum-$p$ rule over $\lambda=c/I$, $c\in\{1,2,10,100,1000\}$) at $n=1000$ and $n=4000$ for all alternatives of the nested and crossed designs; ML fits, $B=999$, 5000 replicates per cell (Monte Carlo standard error at most 0.007). $O_1$ indexes subjects, $O_2$ clusters (nested) or items (crossed); there is no $O_2$ process when level 2 is omitted from the fit.}
+\label{tab:power-n1000-4000}
+\begin{tabular}{@{}llr rrrr rrrr@{}}
+\toprule
+ & & & \multicolumn{4}{c}{indicator weights} & \multicolumn{4}{c}{data-driven scale} \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-11}
+design & hypothesis & $n$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ & $F$ & $O$ & $O_{1}$ & $O_{2}$ \\
+\midrule
+\multirow{12}{*}{nested} & \multirow{2}{*}{omitted $x_1^2$} & 1000 & 0.227 & 0.050 & 0.058 & 0.062 & 0.216 & 0.063 & 0.067 & 0.079 \\
+ &  & 4000 & 0.680 & 0.058 & 0.084 & 0.078 & 0.664 & 0.090 & 0.148 & 0.171 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 1} & 1000 & 0.053 & 0.083 & 0.115 & 0.064 & 0.055 & 0.118 & 0.173 & 0.067 \\
+ &  & 4000 & 0.051 & 0.145 & 0.264 & 0.067 & 0.055 & 0.309 & 0.498 & 0.078 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 2} & 1000 & 0.053 & 0.117 & 0.062 & 0.246 & 0.053 & 0.183 & 0.062 & 0.327 \\
+ &  & 4000 & 0.054 & 0.198 & 0.065 & 0.448 & 0.054 & 0.413 & 0.066 & 0.638 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slopes, levels 1, 2} & 1000 & 0.053 & 0.181 & 0.131 & 0.239 & 0.057 & 0.337 & 0.200 & 0.310 \\
+ &  & 4000 & 0.053 & 0.495 & 0.316 & 0.448 & 0.058 & 0.824 & 0.581 & 0.640 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted $x_1^2$ and slope, level 1} & 1000 & 0.230 & 0.147 & 0.261 & 0.089 & 0.226 & 0.232 & 0.383 & 0.105 \\
+ &  & 4000 & 0.687 & 0.382 & 0.762 & 0.146 & 0.681 & 0.662 & 0.921 & 0.199 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted level 2} & 1000 & 0.052 & 0.107 & 0.107 & -- & 0.051 & 0.167 & 0.167 & -- \\
+ &  & 4000 & 0.050 & 0.179 & 0.179 & -- & 0.056 & 0.373 & 0.373 & -- \\
+\midrule
+\multirow{12}{*}{crossed} & \multirow{2}{*}{omitted $x_1^2$} & 1000 & 0.189 & 0.048 & 0.076 & 0.066 & 0.155 & 0.050 & 0.098 & 0.069 \\
+ &  & 4000 & 0.585 & 0.065 & 0.139 & 0.096 & 0.523 & 0.076 & 0.296 & 0.131 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 1} & 1000 & 0.051 & 0.059 & 0.212 & 0.053 & 0.050 & 0.066 & 0.294 & 0.052 \\
+ &  & 4000 & 0.052 & 0.117 & 0.502 & 0.050 & 0.050 & 0.162 & 0.689 & 0.050 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slope, level 2} & 1000 & 0.049 & 0.065 & 0.048 & 0.220 & 0.043 & 0.075 & 0.049 & 0.283 \\
+ &  & 4000 & 0.054 & 0.117 & 0.048 & 0.528 & 0.053 & 0.158 & 0.047 & 0.705 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted slopes, levels 1, 2} & 1000 & 0.046 & 0.102 & 0.210 & 0.211 & 0.043 & 0.135 & 0.291 & 0.282 \\
+ &  & 4000 & 0.055 & 0.277 & 0.492 & 0.521 & 0.056 & 0.426 & 0.681 & 0.696 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted $x_1^2$ and slope, level 1} & 1000 & 0.198 & 0.122 & 0.387 & 0.065 & 0.164 & 0.167 & 0.509 & 0.069 \\
+ &  & 4000 & 0.547 & 0.361 & 0.833 & 0.094 & 0.485 & 0.498 & 0.919 & 0.126 \\
+\addlinespace[2pt]
+ & \multirow{2}{*}{omitted level 2} & 1000 & 0.052 & 0.059 & 0.059 & -- & 0.049 & 0.060 & 0.060 & -- \\
+ &  & 4000 & 0.057 & 0.046 & 0.046 & -- & 0.056 & 0.051 & 0.051 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

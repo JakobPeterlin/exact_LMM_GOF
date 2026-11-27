@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{Goodness-of-fit $p$-values (KS / CvM, $B=999$) of the data set \texttt{radon}, $n=12448$, with indicator weights ($\lambda=\infty$) and with the data-driven $\lambda$ selected from $\{c/I: c = 1, 2, 10, 100, 1000\}$, $I$ the central 90\% range of the ordering values.}
+\label{tab:application-radon}
+\begin{tabular}{llcccc}
+\toprule
+model & weights & $F$ & $O$ & $O_{\mathrm{county}}$ & $O_{\mathrm{state}}$ \\
+\midrule
+\multirow{3}{*}{intercepts} & $\lambda=\infty$ & 0.439 / 0.417 & 0.002 / 0.003 & 0.318 / 0.338 & 0.002 / 0.013 \\
+ & data-driven & 0.439 / 0.417 & 0.002 / 0.002 & 0.316 / 0.350 & 0.002 / 0.022 \\
+ & data-driven, min-$p$ & 0.439 / 0.417 & 0.003 / 0.005 & 0.423 / 0.436 & 0.005 / 0.028 \\
+\midrule
+\multirow{3}{*}{state slope} & $\lambda=\infty$ & 0.408 / 0.380 & 0.029 / 0.183 & 0.086 / 0.079 & 0.182 / 0.203 \\
+ & data-driven & 0.408 / 0.380 & 0.029 / 0.206 & 0.084 / 0.086 & 0.038 / 0.032 \\
+ & data-driven, min-$p$ & 0.408 / 0.380 & 0.053 / 0.202 & 0.106 / 0.115 & 0.036 / 0.033 \\
+\midrule
+\multirow{3}{*}{county slope} & $\lambda=\infty$ & 0.705 / 0.678 & 0.549 / 0.499 & 0.540 / 0.499 & 0.558 / 0.501 \\
+ & data-driven & 0.705 / 0.678 & 0.549 / 0.497 & 0.540 / 0.499 & 0.558 / 0.501 \\
+ & data-driven, min-$p$ & 0.705 / 0.678 & 0.528 / 0.496 & 0.522 / 0.497 & 0.540 / 0.501 \\
+\midrule
+\multirow{3}{*}{county and state slopes} & $\lambda=\infty$ & 0.633 / 0.607 & 0.491 / 0.451 & 0.484 / 0.455 & 0.507 / 0.448 \\
+ & data-driven & 0.633 / 0.607 & 0.491 / 0.450 & 0.484 / 0.455 & 0.506 / 0.453 \\
+ & data-driven, min-$p$ & 0.633 / 0.607 & 0.477 / 0.450 & 0.474 / 0.452 & 0.485 / 0.453 \\
+\bottomrule
+\end{tabular}
+\end{table}

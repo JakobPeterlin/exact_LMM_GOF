@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Diagnostics of the exact conditional representation for the five \texttt{kb07} models (ML fits, $n=1789$): the rank of $\bm Z$, $r=n-\operatorname{rank}[\bm X,\bm Z]$ (so that $\operatorname{rank}[\bm X,\bm Z]=n-r$), the noise ratio $d=\|\bm R\bm y\|/(\widehat\sigma\sqrt r)$; the grid variances $\widehat v$ of condition (PN) with indicator weights (KS: maximum, CvM: average of $n^{-1}\bm s(t)^{\mathsf T}\bm R\bm s(t)$ over the fitted grid, in units of $10^{-2}$) for the three projected processes; and the offset bound $a_n=\max n^{-1/2}|\bm s(t)^{\mathsf T}\bm c_O|$ and the extra-covariance bound $\kappa_n=\max n^{-1}\bm s(t)^{\mathsf T}\bm\Delta_O\bm s(t)$, both maximised over the three $O$-type orderings, the grid points and the six scale columns (indicator weights and $c\in\{1,2,10,100,1000\}$), and $\operatorname{tr}(\bm\Delta_O)$, in units of $10^{-3}$, $10^{-6}$ and $10^{-3}$.}
+\label{tab:kb07-diagnostics}
+\begin{tabular}{@{}lrrr rrr rrr rrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{$10^{2}\widehat v$, KS} & \multicolumn{3}{c}{$10^{2}\widehat v$, CvM} & & & \\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Model & $\operatorname{rank}\bm Z$ & $r$ & $d$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ & $10^{3}a_n$ & $10^{6}\kappa_n$ & $10^{3}\operatorname{tr}\bm\Delta_O$ \\
+\midrule
+Intercepts & 87 & 1695 & 1.002 & 8.3 & 7.6 & 7.5 & 6.5 & 5.9 & 5.8 & 0.57 & 1.10 & 0.06 \\
+Item slope & 118 & 1665 & 1.002 & 7.6 & 7.6 & 4.5 & 5.5 & 5.9 & 2.7 & 1.13 & 0.47 & 0.08 \\
+Subj.\ and item slopes & 172 & 1611 & 1.002 & 6.4 & 4.6 & 4.4 & 4.8 & 2.8 & 2.6 & 0.86 & 1.90 & 0.39 \\
+Item slopes, all & 182 & 1603 & 1.002 & 6.9 & 7.1 & 2.8 & 5.0 & 5.4 & 1.6 & 2.03 & 0.83 & 0.25 \\
+Maximal, zero corr. & 640 & 1149 & 1.005 & 4.3 & 0.0 & 0.0 & 3.1 & 0.0 & 0.0 & 0.00 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+$\bm R$ projects onto $\operatorname{col}[\bm X,\bm Z]^{\perp}$, $\bm P=\bm I-\bm Z\bm Z^{+}$, $\bm c_O=\widehat\sigma^{-1}\bm P\bm M\bm y$ with $\bm M$ the GLS residual map at the fitted covariance, $\bm\Delta_O=\bm\Sigma_O-\bm R$ with $\bm\Sigma_O=\bm P-\bm P\bm X(\bm X^{\mathsf T}\widehat{\bm V}^{-1}\bm X)^{-1}\bm X^{\mathsf T}\bm P$. The $F$ weights are constant on the eight factor cells and lie in $\operatorname{col}(\bm X)$, so the grid variance of $F$ is exactly zero in every model (not shown); in the maximal model the level-specific weight vectors lie in $\operatorname{col}(\bm Z)$ and their grid variances vanish too. Fixed design $\bm X=[\bm 1,\text{contrasts}]$ with effects coding of the three binary factors: $\max_k|\bm Z_{\mathrm{subj}}^{\mathsf T}\bm x_k|=1$ and $\max_k|\bm Z_{\mathrm{item}}^{\mathsf T}\bm x_k|=1$ over the seven contrast columns (0 for a complete balanced design; the three missing cells of the $56\times32$ layout give the departure).
+\end{minipage}
+\end{table}

@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\caption{The item-level process $O_3$ of the three-level design, which Tables~\ref{tab:exact-simulation}, \ref{tab:exact-ks} and~\ref{tab:projection-compare} omit for width (the cells of Table~\ref{M-tab:size-summary} of the paper not shown there): Gaussian (G) and exact (E) rejection rates of the KS and CvM tests at $\alpha=0.05$, and the exact CvM test with the marks $\bm P\bm y$ (P) and $\bm R\bm y$ (R), on the replicates and draws of Table~\ref{tab:exact-simulation}, with indicator weights (I) and the data-driven scale (D). Hypotheses as in Table~\ref{tab:exact-simulation}. Leading zeros are omitted.}
+\label{tab:exact-O3}
+\begin{tabular}{@{}lr rrrr rrrr rrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{KS} & \multicolumn{4}{c}{CvM} & \multicolumn{4}{c}{CvM, exact, P and R marks} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-14}
+ & & \multicolumn{2}{c}{I} & \multicolumn{2}{c}{D} & \multicolumn{2}{c}{I} & \multicolumn{2}{c}{D} & \multicolumn{2}{c}{I} & \multicolumn{2}{c}{D} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+hypothesis & $n$ & G & E & G & E & G & E & G & E & P & R & P & R \\
+\midrule
+\multirow{3}{*}{$H_0$} & 250 & .041 & .039 & .040 & .044 & .047 & .047 & .044 & .045 & .047 & .047 & .045 & .045 \\
+ & 1000 & .051 & .050 & .051 & .051 & .050 & .047 & .054 & .054 & .047 & .047 & .054 & .054 \\
+ & 4000 & .048 & .050 & .046 & .046 & .044 & .046 & .036 & .034 & .046 & .046 & .034 & .034 \\
+\addlinespace[1pt]
+\multirow{3}{*}{$x_1^2$} & 250 & .046 & .045 & .047 & .049 & .056 & .054 & .055 & .054 & .054 & .054 & .054 & .054 \\
+ & 1000 & .079 & .082 & .080 & .080 & .082 & .082 & .076 & .076 & .082 & .082 & .076 & .076 \\
+ & 4000 & .086 & .088 & .128 & .132 & .136 & .132 & .170 & .176 & .132 & .132 & .176 & .176 \\
+\addlinespace[1pt]
+\multirow{3}{*}{slope 1} & 250 & .050 & .047 & .044 & .046 & .046 & .049 & .054 & .053 & .050 & .049 & .050 & .053 \\
+ & 1000 & .062 & .065 & .045 & .047 & .055 & .054 & .053 & .052 & .055 & .054 & .049 & .052 \\
+ & 4000 & .052 & .052 & .052 & .052 & .052 & .052 & .040 & .040 & .052 & .052 & .040 & .040 \\
+\addlinespace[1pt]
+\multirow{3}{*}{slope 2} & 250 & .043 & .044 & .040 & .043 & .057 & .057 & .049 & .050 & .051 & .057 & .044 & .050 \\
+ & 1000 & .050 & .049 & .057 & .055 & .053 & .053 & .055 & .053 & .055 & .053 & .059 & .053 \\
+ & 4000 & .034 & .038 & .036 & .036 & .038 & .040 & .024 & .028 & .038 & .040 & .032 & .028 \\
+\bottomrule
+\end{tabular}
+\end{table}

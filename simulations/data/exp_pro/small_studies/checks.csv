@@ -1,0 +1,14 @@
+study,check,statistic,p
+gasoline,"final: LRT, random end-point slope",0.0025318974104209246,0.9987348522698182
+gasoline,"final: LRT, quadratic end-point term",1.1505287292281992,0.28343849543855626
+gasoline,"final: Wald z, quadratic end-point term",1.0823624750414058,0.27909149545503
+gasoline,"final: LRT, squared fitted value",9.557783912220572,0.001991033267797456
+gasoline,final: smallest fitted value,-0.5041988759230481,NaN
+gasoline,"four: LRT, random end-point slope",0.03851470992583472,0.9809268833541618
+gasoline,"four: LRT, quadratic end-point term",0.9390179168644863,0.3325305363413704
+gasoline,"four: Wald z, quadratic end-point term",0.9777871923243052,0.3281795868263463
+gasoline,"four: LRT, squared fitted value",7.0654624477134575,0.007858402672808537
+gasoline,four: smallest fitted value,-0.20129075851264672,NaN
+rats,"control: LRT, quadratic term",4.7211477399512205,0.029793850310044088
+rats,"thiouracil: LRT, quadratic term",12.12476113938078,0.0004975670417645138
+rats,"thyroxin: LRT, quadratic term",11.491094837969086,0.0006993043197811963

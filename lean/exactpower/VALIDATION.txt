@@ -1,0 +1,47 @@
+Validation of the exact-power extension (16 November 2026, after the audit
+of assumed hypotheses)
+=========================================================================
+
+Command, run from the paper folder on 16 November 2026 (10:24 CET):
+
+  python3 lean/exactpower/check_proofs.py \
+    --paper-lean ../paper/Lean
+
+Result: exit status 0.
+
+  PASS base sources: 234 imported base modules identical
+  PASS EPPower
+  PASS EPRootCvm
+  PASS EPMoment
+  PASS EPSup
+  PASS EPSupTransfer
+  PASS EPAssembly
+  PASS EPKolmogorov
+  PASS EPJoint
+  PASS EPMeanIndependence
+  PASS EPTightness
+  PASS EPAudit
+  PASS axiom audit: 11 modules, 181 named declarations; axioms used:
+       Classical.choice, Quot.sound, propext
+  Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0,
+        commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+
+The --paper-lean project is a separate copy of the base library with the
+same pinned toolchain and Mathlib revision and a build cache; the script
+verified that the transitive closure of the 234 base modules imported by the
+extension has byte-identical sources there and in this paper's
+lean/ResidualProcesses.  No sorry, admit or axiom declaration occurs in the
+eleven modules.  The cited theorems of the supremum case
+(EP.SudakovFerniqueBM, EP.SudakovFerniqueFinite, EP.GaussianPoincare) are
+definitions of propositions used as hypotheses (of EP.sup_moment,
+EP.sup_moment_comparable, EP.sup_moment_lintegral, EP.power_bound_sup,
+EP.sup_moment_finite, EP.sup_moment_seq, EP.ks_moment, EP.power_bound_finite
+and EP.power_bound_ks), not axioms.  Module EPAudit (16 November 2026)
+proves that they hold on R^1 and that the hypothesis bundles of the main
+theorems can be satisfied (README.txt, section "Audit of assumed hypotheses
+(16 November 2026)").
+
+Full output and SHA-256 hashes of the checked sources:
+../../validation/lean-exactpower-20261116-audit.txt
+(earlier runs: ../../validation/lean-exactpower-20261115-round2.txt, ten
+modules; ../../validation/lean-exactpower-20261115.txt, seven modules)

@@ -1,0 +1,209 @@
+\section{Details of the applications}
+\label{sec:si-application}
+
+\subsection{The two small studies}
+\label{sec:si-small-studies}
+
+\paragraph{Data.}
+The gasoline data are the data frame \texttt{petrol} of the R package
+\texttt{MASS} \citep{Venables2002}, read through \texttt{RDatasets.jl},
+with the four covariates centred as in that book: the specific gravity,
+the vapour pressure and the ASTM 10\% point of the crude, which are
+constant within a crude, and the end point of the distillation. The R
+package \texttt{nlme} holds the same data as \texttt{Gasoline}. The rat
+weights of \citet{Box1950} are taken as distributed with
+\citet{Fitzmaurice2011}, which is also the copy in the R package
+\texttt{heplots}. The copy in the R package \texttt{faraway} differs for
+one thiouracil animal (116 and 140 in the last two weeks instead of 114
+and 138) and is not used.
+
+\paragraph{Computation.}
+\texttt{scripts/small\_studies.jl} fits every model by ML and by REML. From
+one set of $B=99\,999$ Gaussian vectors per fit it computes the rotation
+tests of $O$, $O_\varnothing$ and $F$, the joint minimum-$p$ test over the
+columns of $F_E$ and $O$ at the five finite scales, and the two Gaussian
+calibrations of $O$ and $O_\varnothing$ defined in
+Section~\ref{sec:si-small-r}. The $p$-values of $O$ at the scale
+$\widehat\sigma$ equal those of the package exactly.
+Table~\ref{tab:small-studies-si} gives the results for all models.
+
+\paragraph{Gasoline yield.}
+\citet[Section~10.1]{Venables2002} first fit a mixed model with all four
+covariates and then the one with the ASTM 10\% point and the end point,
+which the paper uses. Both have $r=21$ and the same projected residual; they differ in the
+fitted ordering and in $\widehat\sigma$. The results agree: with four
+covariates the joint test gives $p=0.012$, and $O$ gives 0.010, 0.018 and
+0.014 under the three calibrations (CvM). For the model of the paper and
+for the model with four covariates, the likelihood-ratio statistic of a random
+end-point slope is 0.003 and 0.039, the likelihood-ratio $p$-value of a
+quadratic end-point term is 0.28 and 0.33, that of the squared fitted
+value is 0.002 and 0.008, and the smallest fitted yield is $-0.5\%$ and
+$-0.2\%$.
+
+Leaving out one of the 32 runs at a time and repeating the tests with
+$B=9999$ gives, for the model of the paper, exact $p$-values of $O$ between 0.001
+and 0.031, Gaussian ones between 0.007 and 0.052 at the residual scale and
+between 0.005 and 0.040 at the scale $\widehat\sigma$, and joint
+$p$-values between 0.002 and 0.045. In one of the 32 reduced data sets the
+rotations reject at the 5\% level and Gaussian draws at the residual scale
+do not. With four covariates the four ranges are 0.002--0.027,
+0.008--0.045, 0.008--0.035 and 0.002--0.036.
+
+\paragraph{Rat growth.}
+Fitting the three treatment groups separately gives each group its own
+variance components. One model for the 27 rats, with a line for each
+treatment and a common covariance of the random intercept and slope, has
+$r=81$: its joint test gives $p=0.021$, and $O$ gives 0.059 by rotations
+and 0.064 by Gaussian draws. With a quadratic term for each treatment
+($r=78$) the joint test gives 0.070. In the separate fits the
+likelihood-ratio statistics of the quadratic term are 4.7, 12.1 and 11.5
+for controls, thiouracil and thyroxin. The linear model of the controls
+is the borderline case: its joint test gives 0.070 with CvM and 0.043
+with KS, and for $O_\varnothing$ the exact CvM $p$-value is 0.050 against
+0.057 from Gaussian draws.
+
+\IfFileExists{tables/small-studies-si.tex}{\input{tables/small-studies-si.tex}}{}
+
+\subsection{A crossed response-time experiment}
+\label{sec:si-kb07}
+This application has a large residual dimension and crossed factors. It
+shows the joint test and the orderings along single factors; rotations
+and Gaussian draws agree here.
+
+The second experiment of \citet{Kronmuller2007}, analysed by
+\citet{Barr2013} and \citet{Bates2015} and distributed as \texttt{kb07}
+with \texttt{MixedModels.jl}, contains 1789 response times of 56 subjects
+crossed with 32 items, three of the $56\times32$ cells missing. We model
+the logarithm of the truncated response time with the full factorial of
+three binary experimental factors, speaker, precedent and cognitive load,
+which vary within subjects and within items, and fit five models that
+differ only in their random part by ML (Table~\ref{tab:kb07-main};
+$B=999$). The radial factors lie between 1.002 and 1.005, so rotations
+and Gaussian draws agree to within 0.01 for every projected entry
+(Table~\ref{tab:kb07-gaussian}), and REML fits lead to the same
+conclusions (Table~\ref{tab:kb07-reml}).
+
+\begin{table}[htbp]
+\centering
+\caption{Goodness-of-fit $p$-values for \texttt{kb07} (Kolmogorov--Smirnov/Cram\'er--von Mises, $B=999$, ML fits, minimum-$p$ rule over the five scales): the exact tests of Theorem~\ref{M-thm:exact-main} of the paper for the projected processes, and the joint test of Corollary~\ref{M-cor:joint-main} over the nondegenerate projected processes and the five scales, all from the same rotations. par.\ is the number of fitted parameters; the Monte Carlo standard error of a $p$-value is at most 0.016. Indicator weights and Gaussian draws are in Table~\ref{tab:kb07-gaussian}.}
+\label{tab:kb07-main}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrcccc@{}}
+\toprule
+Model & par. & $O$ & $O_{\mathrm{subj}}$ & $O_{\mathrm{item}}$ & Joint \\
+\midrule
+Intercepts & 11 & 0.001/0.002 & 0.870/0.826 & 0.001/0.001 & 0.003/0.004 \\
+Item slope (precedent) & 13 & 0.334/0.222 & 0.925/0.901 & 0.968/0.955 & 0.690/0.518 \\
+Subject and item slopes (precedent) & 15 & 0.145/0.084 & 0.909/0.746 & 0.953/0.931 & 0.397/0.255 \\
+Item slopes (three main effects) & 20 & 0.236/0.147 & 0.801/0.736 & 0.759/0.905 & 0.544/0.365 \\
+Maximal, zero correlations & 25 & 0.061/0.057 & \textemdash & \textemdash & 0.061/0.057 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+$F_E$ is not shown. The fixed factorial is saturated over the eight observed combinations of the experimental factors, so the weight vectors of $F$ lie in $\operatorname{col}(\bm X)$ and the $F_E$ statistics of the primary and of every secondary process coincide ($p=1$): no departure of the fixed part is detectable, as in any factorial design with few covariate patterns (Section~\ref{sec:si-simulations}). Dashes denote identically zero factor-specific processes: the maximal random factorial spans the indicators of every combination of a group with the experimental factors. The joint test of that model uses $O$ alone.
+\end{minipage}
+\end{table}
+
+The joint test rejects the random-intercept model (CvM $p=0.004$, KS
+$0.003$) and none of the four larger models (CvM $0.518$, $0.255$,
+$0.365$ and $0.057$). For the random-intercept model the single orderings
+then show where the departure lies: $O$ and $O_{\rm item}$ reject,
+whereas $O_{\rm subj}$ does not (Figure~\ref{fig:kb07-exact-main};
+further scales in Figure~\ref{fig:kb07}). Adding an item slope for
+precedent removes these rejections, in agreement with the final model of
+\citet[Sections~3.1.4--3.1.5]{Bates2015}. This identifies a useful
+revision from a pattern visible along the item ordering, not the item
+slope as the unique source of the departure. The maximal zero-correlation
+model is singular; its factor-specific processes vanish because their
+weight vectors lie in the random-design span, which is lost diagnostic
+information rather than evidence of fit, and its $p$-values lie just
+above 0.05. The projected residuals are mildly right-skewed
+(Figure~\ref{fig:kb07-qq}).
+
+All models use the same data, so the later nonrejections are descriptive
+checks: choosing the next model by the last $p$-value is a selection step
+that the tests do not account for. In factorial designs with few
+covariate patterns, the common case in such experiments, these processes
+cannot check the fixed part at all, because the saturated factorial puts
+every weight vector of $F$ in the fixed-effect span
+(Section~\ref{sec:si-simulations}). Departures along the projected
+orderings can inform the random-structure question of \citet{Barr2013},
+but do not select a unique random-slope model.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/kb07-exact-processes.pdf}
+\caption{Projected processes for the \texttt{kb07} random-intercept model
+($n=1789$, ML fit, indicator weights). Dark lines are primary processes;
+grey lines are 40 secondary paths from the $B=999$ rotations, shared
+across the three orderings. Tied thresholds are accumulated together.
+The overall and item orderings show departures, while the subject
+ordering does not. These paths illustrate the conditional law;
+the displayed collection is not an acceptance band. Table~\ref{tab:kb07-main}
+reports the tests with the minimum-$p$ rule.}
+\label{fig:kb07-exact-main}
+\end{figure}
+
+\paragraph{Details.}
+The response time is \texttt{rt\_trunc} in the \texttt{kb07} data of
+\texttt{MixedModels.jl}, and the factors use effects coding. The five models of Table~\ref{tab:kb07-main} are: crossed
+subject and item intercepts; an added item precedent slope; precedent slopes
+for subjects and items; item slopes for the three main effects with subject
+intercepts; and all factor main effects and interactions as subject and item
+slopes with zero correlations. The first four fits are nonsingular, the
+maximal one is singular.
+
+Table~\ref{tab:kb07-gaussian} compares, for the projected processes,
+Gaussian draws with the exact test of Theorem~\ref{M-thm:exact-main}
+of the paper, computed from the same draws by rescaling, and
+Table~\ref{tab:kb07-reml} repeats the analysis of Table~\ref{tab:kb07-main} with
+REML fits; the conclusions are unchanged. The exact test of $F$ is
+degenerate for every model of this experiment: the saturated factorial
+puts the weight vectors of $F$ in $\operatorname{col}(\bm X)$, so the
+statistics of the primary and secondary processes coincide and
+$p=1$; with indicator weights the ties are exact in floating point
+(\texttt{scripts/kb07\_exactF.jl}), with the smooth scales rounding noise
+of order $10^{-13}$ breaks them and the resulting $p$-values carry no
+information, which is why Table~\ref{tab:kb07-main} has no $F_E$ entries. The joint
+test of that table applies the minimum-$p$ rule to the columns of all
+nondegenerate projected processes and the five finite scales, with the
+rotations of the single-process entries
+(\texttt{scripts/kb07\_joint.jl}, which also checks that it reproduces
+those entries). With REML fits its KS/CvM $p$-values are 0.003/0.004,
+0.691/0.515, 0.401/0.254, 0.545/0.367 and 0.061/0.056 for the five models,
+against 0.003/0.004, 0.690/0.518, 0.397/0.255, 0.544/0.365 and 0.061/0.057
+with ML fits. Figure~\ref{fig:kb07} shows the
+processes of the random-intercept model, and Figure~\ref{fig:kb07-qq}
+the normal quantile plot of the standardised projected residuals
+$(\bm R\bm y)_i/(\widehat\sigma R_{ii}^{1/2})$ of the random-intercept model
+($n=1789$, $r=1695$, $R_{ii}$ between 0.946 and 0.948): they are mildly right-skewed, with skewness 0.44, kurtosis 3.24 and 0.56\% of the residuals beyond $\pm3$, a departure of the kind a log-transformed response
+time leaves and far from the errors of the sensitivity study.
+
+\IfFileExists{tables/kb07-gaussian.tex}{\input{tables/kb07-gaussian.tex}}{}
+\IfFileExists{tables/kb07-reml.tex}{\input{tables/kb07-reml.tex}}{}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/kb07-intercepts-processes.pdf}
+\caption{Processes for the \texttt{kb07} random-intercept model with indicator
+weights (top) and the minimum-$p$ rule over the scales (bottom; $c=2$, 2, 1
+and 1 selected
+by the CvM rule for $F$, $O$, $O_{\rm subj}$ and $O_{\rm item}$). Black lines are the primary processes and grey bands the
+pointwise 2.5\% and 97.5\% quantiles of the secondary processes, so a path
+leaving the band is not itself a rejection; Table~\ref{tab:kb07-main} gives
+the tests. The $F$ panel has eight ordering values and is uninformative here
+(Table~\ref{tab:kb07-main}); its band is the whitened group-effect component
+that Gaussian draws treat as random and the exact test
+conditions away.}
+\label{fig:kb07}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\IfFileExists{figures/kb07-intercepts-qq.pdf}{\includegraphics[width=.5\textwidth]{figures/kb07-intercepts-qq.pdf}}{}
+\caption{Normal quantile plot of the standardised projected residuals
+$(\bm R\bm y)_i/(\widehat\sigma R_{ii}^{1/2})$ of the \texttt{kb07}
+random-intercept model.}
+\label{fig:kb07-qq}
+\end{figure}

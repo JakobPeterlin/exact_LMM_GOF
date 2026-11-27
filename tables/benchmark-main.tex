@@ -1,0 +1,20 @@
+\begin{table}[tb]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Rejection rates at $\alpha=0.05$ and $n=4000$ of the exact tests ($F_E$, $O_E$ and the factor-specific tests; CvM with the minimum-$p$ rule) against tests that name the alternative, on the same 1000 replicates of the nested and crossed designs (ML fits, $B=999$): the Wald $z$-test of $x_1^2$ added to the fitted model and the likelihood-ratio tests $\mathrm{LRT}_l$ of one additional correlated random slope for factor $l$ with the boundary-corrected reference, computed by the companion paper on these replicates. $^{\dagger}$: the fitted model already contains the slope of that covariate for that factor, so a slope of the other covariate is added; these entries are sizes, or the reaction of the test to a misspecification elsewhere. $n=1000$ and the details are in Table~\ref{S-tab:benchmark}.}
+\label{tab:benchmark-main}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Design & omitted & $F_E$ & $O$ & $O_1$ & $O_2$ & Wald $x_1^2$ & $\mathrm{LRT}_1$ & $\mathrm{LRT}_2$ \\
+\midrule
+nested & nothing ($H_0$) & 0.056 & 0.048 & 0.050 & 0.035 & 0.053 & 0.042$^{\dagger}$ & 0.032$^{\dagger}$ \\
+ & $x_1^2$ & 0.606 & 0.081 & 0.148 & 0.173 & 0.986 & 0.043$^{\dagger}$ & 0.032$^{\dagger}$ \\
+ & subject slope & 0.051 & 0.280 & 0.480 & 0.077 & 0.064 & 0.997 & 0.148$^{\dagger}$ \\
+ & centre slope & 0.056 & 0.507 & 0.065 & 0.713 & 0.052 & 0.801$^{\dagger}$ & 1.000 \\
+\addlinespace[2pt]
+crossed & nothing ($H_0$) & 0.051 & 0.051 & 0.055 & 0.058 & 0.050 & 0.032$^{\dagger}$ & 0.042$^{\dagger}$ \\
+ & $x_1^2$ & 0.815 & 0.068 & 0.304 & 0.131 & 0.998 & 0.030$^{\dagger}$ & 0.043$^{\dagger}$ \\
+ & subject slope & 0.059 & 0.163 & 0.691 & 0.056 & 0.061 & 1.000 & 0.041$^{\dagger}$ \\
+ & item slope & 0.056 & 0.159 & 0.053 & 0.695 & 0.050 & 0.031$^{\dagger}$ & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

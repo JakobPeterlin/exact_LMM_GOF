@@ -1,0 +1,52 @@
+\subsection{Rotation and numerical refitting}
+\label{sec:si-rotation-check}
+
+This check targets the fitted invariance underlying the conditional
+theorem, rather than repeating a rejection-rate study. In each of two
+layouts we generate 50 independent data sets for ML and another 50 for
+REML. The small-rank layout has four groups of three observations and
+zero true random-effect covariance. The boundary layout has six groups
+of five observations, a random-intercept standard deviation of one and
+zero random-slope variance. Both have independent uniform $(-1,1)$
+covariates $x_1,x_2$, mean $1+x_1+x_2$, and independent standard Gaussian
+errors. We fit an unstructured random intercept and $x_1$ slope in each
+group; the fixed part includes both covariates. The residual ranks are
+three and seventeen, respectively.
+
+Let $\bm Q$ have orthonormal columns spanning
+$\operatorname{ran}(\bm R)$. For each original fit we form three independent
+responses
+\[
+ \bm y^*=\bm\Pi\bm y+
+ \|\bm R\bm y\|\,\bm Q\bm z/\|\bm z\|,
+ \qquad \bm z\sim N_r(\bm0,\bm I_r),
+\]
+and refit with the package's default optimiser settings. All 200 original
+fits and 600 refits completed; 171 original fits were singular. For
+scalars we report $|a^*-a|/(1+|a|)$ and for vectors the corresponding
+supremum-norm ratio. Across all rotations, the fitted-span component and
+residual length changed by at most $1.2\times10^{-15}$ and the residual
+quadratic evaluated at the original fitted covariance and fixed effects
+by at most $2.2\times10^{-15}$. Table~\ref{tab:rotation-refit} separates
+these algebraic checks from the changes after numerical reoptimisation.
+
+\begin{table}[ht]
+\centering\small
+\caption{Numerical rotation/refit check. Singular counts refer to the 50
+original fits in each row. The last four columns are maximum relative
+changes over 150 rotations, with the scaling defined in the text.}
+\label{tab:rotation-refit}
+\input{tables/rotation-refit.tex}
+\end{table}
+
+The largest ordering change was $1.45\times10^{-4}$; the largest
+deviance change was $3.98\times10^{-7}$. These are finite-precision
+optimisation effects, not violations of the likelihood identity. The
+theorem still requires an invariant fitting rule; this experiment does
+not certify arbitrary optimisers or exact floating-point equality.
+Calibration itself holds the fit fixed and does not perform these
+refits. The reproducible script is
+\texttt{simulations/scripts/rewrite\_rotation\_check.jl} in the
+repository of the paper; seeds, all 600 comparisons and optimiser return
+codes are retained in
+\texttt{simulations/data/exp\_pro/rewrite\_rotation/}.

@@ -1,0 +1,34 @@
+\begin{table}[htbp]
+\centering
+\caption{Goodness-of-fit $p$-values (KS / CvM, $B=999$) of the data set \texttt{egsingle}, $n=7230$, with indicator weights ($\lambda=\infty$) and with the data-driven $\lambda$ selected from $\{c/I: c = 1, 2, 10, 100, 1000\}$, $I$ the central 90\% range of the ordering values.}
+\label{tab:application-egsingle}
+\begin{tabular}{llcccc}
+\toprule
+model & weights & $F$ & $O$ & $O_{\mathrm{child}}$ & $O_{\mathrm{school}}$ \\
+\midrule
+\multirow{3}{*}{intercepts} & $\lambda=\infty$ & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+ & data-driven & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+ & data-driven, min-$p$ & 0.001 / 0.002 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+\midrule
+\multirow{3}{*}{slopes} & $\lambda=\infty$ & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+ & data-driven & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+ & data-driven, min-$p$ & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+\midrule
+\multirow{3}{*}{slopes + year$^2$} & $\lambda=\infty$ & 0.001 / 0.001 & 0.001 / 0.001 & 0.002 / 0.001 & 0.001 / 0.001 \\
+ & data-driven & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 & 0.001 / 0.001 \\
+ & data-driven, min-$p$ & 0.001 / 0.002 & 0.001 / 0.001 & 0.002 / 0.001 & 0.001 / 0.001 \\
+\midrule
+\multirow{3}{*}{grade means + covariates} & $\lambda=\infty$ & 0.045 / 0.056 & 0.001 / 0.001 & 0.001 / 0.001 & 0.211 / 0.172 \\
+ & data-driven & 0.044 / 0.058 & 0.001 / 0.001 & 0.001 / 0.001 & 0.197 / 0.132 \\
+ & data-driven, min-$p$ & 0.079 / 0.076 & 0.001 / 0.001 & 0.001 / 0.001 & 0.148 / 0.017 \\
+\midrule
+\multirow{3}{*}{grade $\times$ race + covariates} & $\lambda=\infty$ & 0.099 / 0.120 & 0.001 / 0.001 & 0.001 / 0.001 & 0.557 / 0.352 \\
+ & data-driven & 0.089 / 0.119 & 0.001 / 0.001 & 0.001 / 0.001 & 0.545 / 0.352 \\
+ & data-driven, min-$p$ & 0.148 / 0.181 & 0.001 / 0.001 & 0.001 / 0.001 & 0.249 / 0.156 \\
+\midrule
+\multirow{3}{*}{\dots + child curvature} & $\lambda=\infty$ & 0.077 / 0.089 & 0.007 / 0.007 & 0.204 / 0.033 & 0.438 / 0.212 \\
+ & data-driven & 0.070 / 0.088 & 0.006 / 0.007 & 0.093 / 0.015 & 0.434 / 0.223 \\
+ & data-driven, min-$p$ & 0.113 / 0.138 & 0.011 / 0.003 & 0.010 / 0.003 & 0.226 / 0.128 \\
+\bottomrule
+\end{tabular}
+\end{table}

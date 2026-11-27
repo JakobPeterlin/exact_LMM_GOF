@@ -1,0 +1,9 @@
+Completed 2026-10-30T13:37:24.313; Julia 1.12.7; elapsed_seconds=28.681440830230713
+50 independent datasets per layout and fit type; ML and REML use separate seeds; three rotations per fit.
+Small-rank: 4 groups x 3 rows, true random covariance zero; boundary: 6 groups x 5 rows, true random intercept SD=1, slope SD=0.
+Both: independent U(-1,1) x1/x2, fixed mean=1+x1+x2, iid N(0,1) errors; fit an unstructured random intercept/x1 slope.
+Rotations hold the projection onto col[X,Z] and residual length fixed. Refits use default optimizer settings.
+Errors are relative to 1+the original absolute value/supremum norm; this is a numerical check, not a Monte Carlo size assertion.
+Successful rotation rows=600; failed datasets=0; no failures replaced.
+SHA256 cf9197326e081559d91378ab224ccad4ef48945bf10d1f9f141d222680e90aa7 rewrite_rotation_check.jl
+SHA256 3b08e01caf5636a11c000fb92978c5c2521d06d2b7d291399609c2395521a9fa Manifest.toml

@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Goodness-of-fit $p$-values (KS / CvM, $B=999$, ML fits) of the data set \texttt{radon}, $n=12\,448$, with indicator weights ($\lambda=\infty$) and with the data-driven scale (minimum-$p$ rule over $\lambda=c/I$, $c\in\{1,2,10,100,1000\}$): the Gaussian construction for $F$ and the exact test of Theorem~\ref{M-thm:exact-main} of the paper for the $O$-type processes. The radial factors $d$ of the four models are 1.001, 1.001, 1.002, 1.002.}
+\label{tab:application-radon}
+\begin{tabular}{llcccc}
+\toprule
+model & weights & $F$ & $O$ & $O_{\mathrm{county}}$ & $O_{\mathrm{state}}$ \\
+\midrule
+\multirow{2}{*}{intercepts} & $\lambda=\infty$ & 0.439 / 0.417 & 0.001 / 0.001 & 0.321 / 0.235 & 0.001 / 0.009 \\
+ & data-driven & 0.439 / 0.417 & 0.003 / 0.003 & 0.398 / 0.298 & 0.003 / 0.018 \\
+\midrule
+\multirow{2}{*}{state slope} & $\lambda=\infty$ & 0.408 / 0.380 & 0.029 / 0.180 & 0.086 / 0.080 & \textemdash \\
+ & data-driven & 0.408 / 0.380 & 0.054 / 0.203 & 0.105 / 0.114 & \textemdash \\
+\midrule
+\multirow{2}{*}{county slope} & $\lambda=\infty$ & 0.705 / 0.678 & 0.831 / 0.773 & 0.886 / 0.789 & 0.833 / 0.792 \\
+ & data-driven & 0.705 / 0.678 & 0.831 / 0.773 & 0.838 / 0.779 & 0.841 / 0.791 \\
+\midrule
+\multirow{2}{*}{county and state slopes} & $\lambda=\infty$ & 0.633 / 0.607 & 0.831 / 0.773 & 0.886 / 0.791 & 0.833 / 0.792 \\
+ & data-driven & 0.633 / 0.607 & 0.832 / 0.773 & 0.838 / 0.779 & 0.841 / 0.790 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+\begin{table}[tb]\centering\footnotesize
+\caption{Prediction leverage and residual shape of the seven models of the education study: the maximal and the median leverage $\ell_i=\sum_jH_{ij}^2$ of the fitted random structure ($\bm H=\widehat{\bm C}\widehat{\bm V}^{-1}$, the share of its own error that an observation\textquotesingle s prediction carries), the maximal hat value $h_n=\max_i\Pi_{ii}$ of the fitted design, the residual dimension $r=\rank\bm R$, and the skewness and kurtosis (3 for a Gaussian law) of the standardised projected residuals $\bm R\bm y/\widehat\sigma$. A hat value of one belongs to a child with two measurements and a fitted random slope, whose projected residuals vanish.}
+\label{tab:egsingle-leverage}
+\begin{tabular}{@{}lrccccc@{}}\toprule
+Model & par. & $\max_i\ell_i$ & median $\ell_i$ & $h_n$ & $r$ & skew / kurtosis \\\midrule
+Intercepts & 8 & 0.32 & 0.17 & 0.50 & 5508 & 0.21 / 4.2 \\
+Slopes & 12 & 0.42 & 0.20 & 1.00 & 3788 & 0.37 / 4.6 \\
+Slopes, year$^2$ & 13 & 0.43 & 0.20 & 1.00 & 3787 & 0.23 / 4.5 \\
+Grade means, covariates & 20 & 0.43 & 0.20 & 1.00 & 3783 & 0.16 / 4.5 \\
++ grade $\times$ low income & 25 & 0.43 & 0.20 & 1.00 & 3779 & 0.16 / 4.5 \\
++ grade $\times$ race & 35 & 0.43 & 0.20 & 1.00 & 3771 & 0.16 / 4.5 \\
++ child curvature & 38 & 0.47 & 0.21 & 1.00 & 2059 & 0.10 / 6.3 \\
+\bottomrule\end{tabular}\end{table}

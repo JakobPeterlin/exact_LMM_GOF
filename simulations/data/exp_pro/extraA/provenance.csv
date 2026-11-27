@@ -1,0 +1,12 @@
+study,host,julia,threads,files,first_date,last_date,max_rss_GiB
+robust,Cube.mef.uni-lj.si,1.12.7,1,2880,2026-10-08T22:25:55.938,2026-10-08T23:21:40.511,NaN
+robust,Cube.mef.uni-lj.si,1.12.7,2,60,2026-10-08T22:48:07.018,2026-10-08T23:09:03.226,NaN
+stress,Cube.mef.uni-lj.si,1.12.7,1,560,2026-10-09T00:10:27.146,2026-10-09T00:43:33.290,NaN
+mult,Cube.mef.uni-lj.si,1.12.7,1,256,2026-10-09T10:43:48.228,2026-10-09T10:51:24.487,NaN
+proj,Cube.mef.uni-lj.si,1.12.7,1,120,2026-10-09T11:12:46.776,2026-10-09T11:16:17.576,NaN
+robust_pts,Cube.mef.uni-lj.si,1.12.7,1,2940,2026-10-09T17:09:32.516,2026-10-09T18:06:07.066,NaN
+mult_pts,Cube.mef.uni-lj.si,1.12.7,1,256,2026-10-09T18:09:17.302,2026-10-09T18:16:08.364,NaN
+robust_pts3,Cube.mef.uni-lj.si,1.12.7,1,2940,2026-10-09T20:07:05.967,2026-10-09T21:12:23.727,NaN
+mult_pts3,Cube.mef.uni-lj.si,1.12.7,1,256,2026-10-09T21:15:54.295,2026-10-09T21:23:46.622,NaN
+lrt,Cube.mef.uni-lj.si,1.12.7,1,640,2026-10-08T23:25:31.076,2026-10-09T00:07:21.317,NaN
+boot,Cube.mef.uni-lj.si,1.12.7,1,280,2026-10-09T00:36:17.511,2026-10-09T00:53:18.444,NaN

@@ -1,0 +1,141 @@
+model,method,statistic,weights,p
+intercepts,F_gaussian,KS,indicator,0.852
+intercepts,F_gaussian,CvM,indicator,0.838
+intercepts,F_gaussian,KS,c=1,0.876
+intercepts,F_gaussian,CvM,c=1,0.89
+intercepts,F_gaussian,KS,c=2,0.82
+intercepts,F_gaussian,CvM,c=2,0.827
+intercepts,F_gaussian,KS,c=10,0.848
+intercepts,F_gaussian,CvM,c=10,0.834
+intercepts,F_gaussian,KS,c=100,0.852
+intercepts,F_gaussian,CvM,c=100,0.838
+intercepts,F_gaussian,KS,c=1000,0.852
+intercepts,F_gaussian,CvM,c=1000,0.838
+intercepts,F_gaussian,KS,minp,0.837
+intercepts,F_gaussian,CvM,minp,0.852
+intercepts,F_exact,KS,indicator,0.001
+intercepts,F_exact,CvM,indicator,1.0
+intercepts,F_exact,KS,c=1,0.001
+intercepts,F_exact,CvM,c=1,0.76
+intercepts,F_exact,KS,c=2,0.001
+intercepts,F_exact,CvM,c=2,0.987
+intercepts,F_exact,KS,c=10,0.001
+intercepts,F_exact,CvM,c=10,1.0
+intercepts,F_exact,KS,c=100,0.001
+intercepts,F_exact,CvM,c=100,1.0
+intercepts,F_exact,KS,c=1000,0.001
+intercepts,F_exact,CvM,c=1000,1.0
+intercepts,F_exact,KS,minp,0.001
+intercepts,F_exact,CvM,minp,0.964
+item slope,F_gaussian,KS,indicator,0.261
+item slope,F_gaussian,CvM,indicator,0.308
+item slope,F_gaussian,KS,c=1,0.321
+item slope,F_gaussian,CvM,c=1,0.371
+item slope,F_gaussian,KS,c=2,0.283
+item slope,F_gaussian,CvM,c=2,0.308
+item slope,F_gaussian,KS,c=10,0.304
+item slope,F_gaussian,CvM,c=10,0.309
+item slope,F_gaussian,KS,c=100,0.261
+item slope,F_gaussian,CvM,c=100,0.308
+item slope,F_gaussian,KS,c=1000,0.261
+item slope,F_gaussian,CvM,c=1000,0.308
+item slope,F_gaussian,KS,minp,0.301
+item slope,F_gaussian,CvM,minp,0.345
+item slope,F_exact,KS,indicator,0.001
+item slope,F_exact,CvM,indicator,0.001
+item slope,F_exact,KS,c=1,0.001
+item slope,F_exact,CvM,c=1,0.001
+item slope,F_exact,KS,c=2,0.001
+item slope,F_exact,CvM,c=2,0.001
+item slope,F_exact,KS,c=10,1.0
+item slope,F_exact,CvM,c=10,0.001
+item slope,F_exact,KS,c=100,0.001
+item slope,F_exact,CvM,c=100,0.001
+item slope,F_exact,KS,c=1000,0.001
+item slope,F_exact,CvM,c=1000,0.001
+item slope,F_exact,KS,minp,0.002
+item slope,F_exact,CvM,minp,0.001
+subject and item slopes,F_gaussian,KS,indicator,0.287
+subject and item slopes,F_gaussian,CvM,indicator,0.332
+subject and item slopes,F_gaussian,KS,c=1,0.336
+subject and item slopes,F_gaussian,CvM,c=1,0.405
+subject and item slopes,F_gaussian,KS,c=2,0.305
+subject and item slopes,F_gaussian,CvM,c=2,0.326
+subject and item slopes,F_gaussian,KS,c=10,0.317
+subject and item slopes,F_gaussian,CvM,c=10,0.33
+subject and item slopes,F_gaussian,KS,c=100,0.287
+subject and item slopes,F_gaussian,CvM,c=100,0.332
+subject and item slopes,F_gaussian,KS,c=1000,0.287
+subject and item slopes,F_gaussian,CvM,c=1000,0.332
+subject and item slopes,F_gaussian,KS,minp,0.319
+subject and item slopes,F_gaussian,CvM,minp,0.359
+subject and item slopes,F_exact,KS,indicator,1.0
+subject and item slopes,F_exact,CvM,indicator,0.001
+subject and item slopes,F_exact,KS,c=1,0.001
+subject and item slopes,F_exact,CvM,c=1,0.001
+subject and item slopes,F_exact,KS,c=2,0.001
+subject and item slopes,F_exact,CvM,c=2,0.001
+subject and item slopes,F_exact,KS,c=10,1.0
+subject and item slopes,F_exact,CvM,c=10,0.001
+subject and item slopes,F_exact,KS,c=100,1.0
+subject and item slopes,F_exact,CvM,c=100,0.001
+subject and item slopes,F_exact,KS,c=1000,1.0
+subject and item slopes,F_exact,CvM,c=1000,0.001
+subject and item slopes,F_exact,KS,minp,0.002
+subject and item slopes,F_exact,CvM,minp,0.001
+"item slopes, all factors",F_gaussian,KS,indicator,0.218
+"item slopes, all factors",F_gaussian,CvM,indicator,0.244
+"item slopes, all factors",F_gaussian,KS,c=1,0.267
+"item slopes, all factors",F_gaussian,CvM,c=1,0.319
+"item slopes, all factors",F_gaussian,KS,c=2,0.238
+"item slopes, all factors",F_gaussian,CvM,c=2,0.248
+"item slopes, all factors",F_gaussian,KS,c=10,0.254
+"item slopes, all factors",F_gaussian,CvM,c=10,0.244
+"item slopes, all factors",F_gaussian,KS,c=100,0.218
+"item slopes, all factors",F_gaussian,CvM,c=100,0.244
+"item slopes, all factors",F_gaussian,KS,c=1000,0.218
+"item slopes, all factors",F_gaussian,CvM,c=1000,0.244
+"item slopes, all factors",F_gaussian,KS,minp,0.247
+"item slopes, all factors",F_gaussian,CvM,minp,0.272
+"item slopes, all factors",F_exact,KS,indicator,1.0
+"item slopes, all factors",F_exact,CvM,indicator,0.001
+"item slopes, all factors",F_exact,KS,c=1,0.001
+"item slopes, all factors",F_exact,CvM,c=1,0.001
+"item slopes, all factors",F_exact,KS,c=2,0.001
+"item slopes, all factors",F_exact,CvM,c=2,0.001
+"item slopes, all factors",F_exact,KS,c=10,1.0
+"item slopes, all factors",F_exact,CvM,c=10,0.001
+"item slopes, all factors",F_exact,KS,c=100,1.0
+"item slopes, all factors",F_exact,CvM,c=100,0.001
+"item slopes, all factors",F_exact,KS,c=1000,1.0
+"item slopes, all factors",F_exact,CvM,c=1000,0.001
+"item slopes, all factors",F_exact,KS,minp,0.002
+"item slopes, all factors",F_exact,CvM,minp,0.001
+"maximal, zero correlations",F_gaussian,KS,indicator,0.422
+"maximal, zero correlations",F_gaussian,CvM,indicator,0.49
+"maximal, zero correlations",F_gaussian,KS,c=1,0.488
+"maximal, zero correlations",F_gaussian,CvM,c=1,0.617
+"maximal, zero correlations",F_gaussian,KS,c=2,0.425
+"maximal, zero correlations",F_gaussian,CvM,c=2,0.487
+"maximal, zero correlations",F_gaussian,KS,c=10,0.449
+"maximal, zero correlations",F_gaussian,CvM,c=10,0.483
+"maximal, zero correlations",F_gaussian,KS,c=100,0.422
+"maximal, zero correlations",F_gaussian,CvM,c=100,0.49
+"maximal, zero correlations",F_gaussian,KS,c=1000,0.422
+"maximal, zero correlations",F_gaussian,CvM,c=1000,0.49
+"maximal, zero correlations",F_gaussian,KS,minp,0.461
+"maximal, zero correlations",F_gaussian,CvM,minp,0.535
+"maximal, zero correlations",F_exact,KS,indicator,1.0
+"maximal, zero correlations",F_exact,CvM,indicator,0.001
+"maximal, zero correlations",F_exact,KS,c=1,0.001
+"maximal, zero correlations",F_exact,CvM,c=1,0.001
+"maximal, zero correlations",F_exact,KS,c=2,0.001
+"maximal, zero correlations",F_exact,CvM,c=2,0.001
+"maximal, zero correlations",F_exact,KS,c=10,1.0
+"maximal, zero correlations",F_exact,CvM,c=10,0.001
+"maximal, zero correlations",F_exact,KS,c=100,1.0
+"maximal, zero correlations",F_exact,CvM,c=100,0.001
+"maximal, zero correlations",F_exact,KS,c=1000,1.0
+"maximal, zero correlations",F_exact,CvM,c=1000,0.001
+"maximal, zero correlations",F_exact,KS,minp,0.003
+"maximal, zero correlations",F_exact,CvM,minp,0.001

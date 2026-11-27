@@ -1,0 +1,20 @@
+\begin{table}[tb]
+\centering
+\footnotesize
+\caption{Two constructed null cases in which the Gaussian construction (G) of the $O$ test with $R$ marks fails and the exact test (E) does not: sizes at $\alpha=0.05$ over 2000 replicates (ML fits, $B=999$, indicator weights I and the data-driven scale D), with the mean and the 5\% and 95\% quantiles of the radial factor $d=\|\bm R\bm y\|/(\widehat\sigma\sqrt r)$ and the share of singular fits. Many fixed effects: $n=100$ in 20 subjects of 5 with a random intercept and $p=20$; small residual dimension: $n=150$ in 50 subjects of 3 with random intercept and slope, $p=2$, $r=50$. Monte Carlo standard error at the nominal level 0.005.}
+\label{tab:gaussian-failure}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{KS} & \multicolumn{2}{c}{CvM} & & & & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Case & Weights & G & E & G & E & $r$ & $\bar d$ (5\%, 95\% quantiles) & sing. \\
+\midrule
+Many fixed effects & I & 0.117 & 0.048 & 0.110 & 0.054 & 61 & 1.138 (1.130, 1.143) & 0.00 \\
+ & D & 0.112 & 0.054 & 0.111 & 0.057 &  &  &  \\
+\addlinespace[2pt]
+Small residual dimension & I & 0.038 & 0.045 & 0.037 & 0.048 & 50 & 0.997 (0.911, 1.071) & 0.01 \\
+ & D & 0.037 & 0.044 & 0.032 & 0.043 &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

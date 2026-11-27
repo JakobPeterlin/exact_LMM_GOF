@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Gaussian (G) and exact (E) sizes of the KS tests of the $O$-type processes at $\alpha=0.05$ under $H_0$ in the simulation designs at $n=250$, $1000$ and $4000$, computed as in Table~\ref{tab:exact-simulation} on the same replicates and draws; the item-level process $O_3$ of the three-level design is in Table~\ref{tab:exact-O3}. Leading zeros are omitted.}
+\label{tab:exact-ks}
+\begin{tabular}{@{}lr rrrrrr rrrrrr@{}}
+\toprule
+ & & \multicolumn{6}{c}{indicator weights} & \multicolumn{6}{c}{data-driven scale} \\
+\cmidrule(lr){3-8}\cmidrule(lr){9-14}
+ & & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} & \multicolumn{2}{c}{$O$} & \multicolumn{2}{c}{$O_1$} & \multicolumn{2}{c}{$O_2$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+design & $n$ & G & E & G & E & G & E & G & E & G & E & G & E \\
+\midrule
+\multirow{3}{*}{single-level} & 250 & .058 & .056 & .058 & .056 & -- & -- & .050 & .051 & .050 & .051 & -- & -- \\
+ & 1000 & .044 & .044 & .044 & .044 & -- & -- & .052 & .047 & .052 & .047 & -- & -- \\
+ & 4000 & .038 & .038 & .038 & .038 & -- & -- & .042 & .048 & .042 & .048 & -- & -- \\
+\midrule
+\multirow{3}{*}{nested} & 250 & .060 & .062 & .048 & .047 & .042 & .041 & .058 & .057 & .038 & .042 & .044 & .044 \\
+ & 1000 & .052 & .049 & .048 & .051 & .046 & .045 & .052 & .054 & .045 & .050 & .047 & .048 \\
+ & 4000 & .040 & .040 & .050 & .050 & .046 & .048 & .040 & .042 & .050 & .050 & .048 & .048 \\
+\midrule
+\multirow{3}{*}{crossed} & 250 & .044 & .047 & .038 & .040 & .051 & .053 & .045 & .047 & .046 & .049 & .039 & .042 \\
+ & 1000 & .055 & .057 & .044 & .047 & .055 & .058 & .047 & .045 & .048 & .046 & .055 & .056 \\
+ & 4000 & .054 & .054 & .052 & .052 & .050 & .050 & .060 & .058 & .050 & .048 & .050 & .050 \\
+\midrule
+\multirow{3}{*}{five-centre} & 250 & .044 & .046 & .056 & .057 & .043 & .041 & .047 & .048 & .040 & .045 & .047 & .045 \\
+ & 1000 & .045 & .045 & .048 & .048 & .037 & .038 & .033 & .036 & .046 & .048 & .047 & .048 \\
+ & 4000 & .056 & .056 & .038 & .034 & .052 & .056 & .050 & .052 & .044 & .044 & .046 & .044 \\
+\midrule
+\multirow{3}{*}{three-level} & 250 & .058 & .058 & .046 & .050 & .052 & .053 & .055 & .052 & .052 & .057 & .052 & .050 \\
+ & 1000 & .052 & .052 & .058 & .059 & .053 & .056 & .050 & .053 & .055 & .053 & .059 & .059 \\
+ & 4000 & .052 & .050 & .050 & .050 & .038 & .036 & .026 & .026 & .046 & .046 & .048 & .050 \\
+\bottomrule
+\end{tabular}
+\end{table}
