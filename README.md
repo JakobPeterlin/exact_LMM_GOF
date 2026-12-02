@@ -6,7 +6,7 @@ This repository holds the sources of the paper and of its Supplementary Informat
 
 The paper concerns cumulative residual tests for fitted linear mixed models, which sum residuals in the order of a fitted prediction and compare their path with simulated paths. It gives a calibration that is exact at every sample size: under independent homoscedastic Gaussian errors, the residual projected off all fixed and random design columns has a uniform direction, given its length and the response component inside the design span, so that rotating the projected residual reproduces the conditional law of the observed path. The paper also gives a finite-sample power bound, compares rotations with Gaussian draws in simulations with 6 to 1261 residual degrees of freedom, and analyses two small classical data sets.
 
-The asymptotic theory of these tests, with Gaussian draws and unit multipliers, is developed in the companion paper, "Asymptotic calibration of projected residual processes in multilevel linear mixed models", whose repository is <https://github.com/JakobPeterlin/multi_level_LMM_GOF>.
+The asymptotic theory of these tests, with Gaussian draws and unit multipliers, is developed in the companion paper, "Asymptotic calibration of projected residual processes in multilevel linear mixed models" ([arXiv:2611.40802](https://arxiv.org/abs/2611.40802)), whose repository is <https://github.com/JakobPeterlin/multi_level_LMM_GOF>.
 
 ## Layout
 
@@ -65,9 +65,7 @@ The Data availability section of the paper states no licence for these data sets
 
 ## How to cite
 
-Peterlin, J. (2026). *Exact conditional calibration of residual processes in linear mixed models*. Preprint. Code and Lean proofs: <https://github.com/JakobPeterlin/exact_LMM_GOF>.
-
-The identifier of the preprint will be added here when it is assigned.
+Peterlin, J. (2026). *Exact conditional calibration of residual processes in linear mixed models*. arXiv:2611.40832. <https://arxiv.org/abs/2611.40832>. Code and Lean proofs: <https://github.com/JakobPeterlin/exact_LMM_GOF>.
 
 ## Licence
 

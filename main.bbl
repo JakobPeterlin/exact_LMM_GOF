@@ -101,7 +101,8 @@ Pan Z, Lin DY (2005) Goodness-of-fit methods for generalized linear mixed
 
 \bibitem[{Peterlin(2026)}]{asymptoticcalibration}
 Peterlin J (2026) Asymptotic calibration of projected residual processes in
-  multilevel linear mixed models, companion manuscript
+  multilevel linear mixed models.
+  \href{https://arxiv.org/abs/2611.40802}{arXiv:2611.40802}
 
 \bibitem[{Peterlin et~al.(2023)Peterlin, Kej{\v z}ar, and Blagus}]{LMMpaper}
 Peterlin J, Kej{\v z}ar N, Blagus R (2023) Correct specification of design
